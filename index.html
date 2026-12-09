@@ -6,72 +6,66 @@
   <title>Notícias Webne</title>
   <meta name="description" content="Notícias Webne: as últimas notícias de Portugal e do mundo.">
   <style>
-    :root {
-      --fundo: #f6f7fb; --cartao: #ffffff; --texto: #16202e; --suave: #5b6676;
-      --azul: #1f4fd8; --verde: #1f9d55; --castanho: #7a4a2b; --amarelo: #f2b705;
-    }
+    :root { --fundo:#f6f7fb; --cartao:#ffffff; --texto:#16202e; --suave:#5b6676; --azul:#1f4fd8; --verde:#1f9d55; --castanho:#7a4a2b; --amarelo:#f2b705; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
-    header {
-      background: var(--cartao); padding: 18px 16px 14px; border-bottom: 4px solid transparent;
-      border-image: linear-gradient(90deg, var(--azul) 25%, var(--verde) 25% 50%, var(--castanho) 50% 75%, var(--amarelo) 75%) 1;
+    body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.5; }
+    header { background:var(--cartao); padding:18px 16px 14px; border-bottom:4px solid transparent;
+      border-image: linear-gradient(90deg,var(--azul) 25%,var(--verde) 25% 50%,var(--castanho) 50% 75%,var(--amarelo) 75%) 1; }
+    header h1 { margin:0; font-size:2.6rem; line-height:1.1; }
+    header h1 a { color:var(--azul); text-decoration:none; }
+    header p { margin:6px 0 0; color:var(--suave); font-size:1.1rem; }
+    nav { display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px; max-width:900px; margin:0 auto; }
+    nav a { flex:none; padding:7px 14px; border-radius:999px; background:var(--cartao); color:var(--texto); text-decoration:none; font-size:.9rem; border:1px solid #e4e8f0; }
+    nav a:nth-child(1), nav a:nth-child(5) { background:var(--azul); color:#fff; border-color:var(--azul); }
+    nav a:nth-child(2) { background:var(--verde); color:#fff; border-color:var(--verde); }
+    nav a:nth-child(3) { background:var(--castanho); color:#fff; border-color:var(--castanho); }
+    nav a:nth-child(4) { background:var(--amarelo); color:#16202e; border-color:var(--amarelo); }
+    main { max-width:900px; margin:0 auto; padding:8px 16px 32px; }
+    h2 { font-size:1.15rem; margin:22px 0 10px; }
+
+    .destaques { display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; scroll-snap-type:x mandatory; }
+    .destaque { flex:none; width:210px; height:270px; border-radius:20px; position:relative; overflow:hidden; scroll-snap-align:start; background:var(--img,linear-gradient(160deg,#3b6fe0,#1b2f6b)) center/cover; display:flex; align-items:flex-end; }
+    .destaque::after { content:""; position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,.65),transparent 60%); }
+    .destaque span { position:relative; color:#fff; font-weight:600; padding:14px; z-index:2; }
+
+    .grelha { display:grid; grid-template-columns:1fr; gap:14px; }
+    .noticia { background:var(--cartao); border-radius:18px; overflow:hidden; box-shadow:0 1px 3px rgba(20,32,46,.08); }
+    .foto { height:170px; background:var(--img,linear-gradient(135deg,#7aa2ff,#3c57c4)) center/cover; }
+    .noticia div.texto { padding:14px 16px 18px; }
+    .noticia h3 { margin:0 0 6px; font-size:1.1rem; line-height:1.3; }
+    .noticia p { margin:0; color:var(--suave); font-size:.95rem; }
+    .data { font-size:.8rem; color:var(--suave); margin-bottom:4px; }
+
+    .contacto { max-width:900px; margin:0 auto; padding:8px 16px 24px; }
+    .contacto .cartao { background:var(--cartao); border-radius:18px; padding:22px 16px; text-align:center; box-shadow:0 1px 3px rgba(20,32,46,.08); }
+    .contacto h2 { margin:0 0 6px; }
+    .contacto p { margin:0 0 14px; color:var(--suave); }
+    .contacto .botoes { display:flex; flex-direction:column; gap:10px; max-width:420px; margin:0 auto; }
+    .contacto .botoes a { display:block; padding:13px 16px; border-radius:999px; color:#fff; text-decoration:none; font-weight:600; }
+    .contacto .botoes a:focus-visible { outline:3px solid var(--amarelo); outline-offset:2px; }
+    .contacto .email { background:var(--azul); }
+    .contacto .whatsapp { background:var(--verde); }
+
+    .pagina { display:none; max-width:760px; margin:0 auto; padding:24px 16px 32px; }
+    .pagina:target { display:block; }
+    body:has(.pagina:target) .home { display:none; }
+    .pagina h1 { font-size:1.8rem; line-height:1.25; margin:0 0 6px; }
+    .pagina h2 { font-size:1.2rem; margin:26px 0 8px; }
+    .pagina p, .pagina li { color:#2b3748; }
+    .pagina a { color:var(--azul); }
+    .pagina .upd { color:var(--suave); font-size:.85rem; }
+    .pagina .voltar { display:inline-block; margin-bottom:14px; text-decoration:none; font-weight:600; }
+
+    @media (min-width:700px) {
+      .grelha { grid-template-columns:repeat(2,1fr); }
+      .noticia.grande { grid-column:span 2; }
+      .noticia.grande .foto { height:280px; }
+      .contacto .botoes { flex-direction:row; }
+      .contacto .botoes a { flex:1; }
     }
-    header h1 { margin: 0; font-size: 2.6rem; line-height: 1.1; }
-    header h1 a { color: var(--azul); text-decoration: none; }
-    header p { margin: 6px 0 0; color: var(--suave); font-size: 1.1rem; }
-    nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 4px; max-width: 900px; margin: 0 auto; }
-    nav a { flex: none; padding: 7px 14px; border-radius: 999px; background: var(--cartao); color: var(--texto); text-decoration: none; font-size: .9rem; border: 1px solid #e4e8f0; }
-    nav a:nth-child(1), nav a:nth-child(5) { background: var(--azul); color: #fff; border-color: var(--azul); }
-    nav a:nth-child(2) { background: var(--verde); color: #fff; border-color: var(--verde); }
-    nav a:nth-child(3) { background: var(--castanho); color: #fff; border-color: var(--castanho); }
-    nav a:nth-child(4) { background: var(--amarelo); color: #16202e; border-color: var(--amarelo); }
-    main { max-width: 900px; margin: 0 auto; padding: 8px 16px 32px; }
-    h2 { font-size: 1.15rem; margin: 22px 0 10px; }
-
-    .destaques { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
-    .destaque { flex: none; width: 210px; height: 270px; border-radius: 20px; position: relative; overflow: hidden; scroll-snap-align: start; background: var(--img, linear-gradient(160deg, #3b6fe0, #1b2f6b)) center / cover; display: flex; align-items: flex-end; }
-    .destaque::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), transparent 60%); }
-    .destaque span { position: relative; color: #fff; font-weight: 600; padding: 14px; z-index: 2; }
-
-    .grelha { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    .noticia { background: var(--cartao); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
-    .foto { height: 170px; background: var(--img, linear-gradient(135deg, #7aa2ff, #3c57c4)) center / cover; }
-    .noticia div.texto { padding: 14px 16px 18px; }
-    .noticia h3 { margin: 0 0 6px; font-size: 1.1rem; line-height: 1.3; }
-    .noticia p { margin: 0; color: var(--suave); font-size: .95rem; }
-    .data { font-size: .8rem; color: var(--suave); margin-bottom: 4px; }
-
-    .contacto { max-width: 900px; margin: 0 auto; padding: 8px 16px 24px; }
-    .contacto .cartao { background: var(--cartao); border-radius: 18px; padding: 22px 16px; text-align: center; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
-    .contacto h2 { margin: 0 0 6px; }
-    .contacto p { margin: 0 0 14px; color: var(--suave); }
-    .contacto .botoes { display: flex; flex-direction: column; gap: 10px; max-width: 420px; margin: 0 auto; }
-    .contacto .botoes a { display: block; padding: 13px 16px; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; }
-    .contacto .botoes a:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }
-    .contacto .email { background: var(--azul); }
-    .contacto .whatsapp { background: var(--verde); }
-
-    /* Páginas internas (Sobre, Privacidade, Termos) */
-    .pagina { display: none; max-width: 760px; margin: 0 auto; padding: 24px 16px 32px; }
-    .pagina:target { display: block; }
-    body:has(.pagina:target) .home { display: none; }
-    .pagina h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
-    .pagina h2 { font-size: 1.2rem; margin: 26px 0 8px; }
-    .pagina p, .pagina li { color: #2b3748; }
-    .pagina a { color: var(--azul); }
-    .pagina .upd { color: var(--suave); font-size: .85rem; }
-    .pagina .voltar { display: inline-block; margin-bottom: 14px; text-decoration: none; font-weight: 600; }
-
-    @media (min-width: 700px) {
-      .grelha { grid-template-columns: repeat(2, 1fr); }
-      .noticia.grande { grid-column: span 2; }
-      .noticia.grande .foto { height: 280px; }
-      .contacto .botoes { flex-direction: row; }
-      .contacto .botoes a { flex: 1; }
-    }
-    footer { text-align: center; padding: 24px 16px 32px; color: var(--suave); font-size: .9rem; }
-    footer .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin-bottom: 10px; }
-    footer .links a { color: var(--azul); text-decoration: none; }
+    footer { text-align:center; padding:24px 16px 32px; color:var(--suave); font-size:.9rem; }
+    footer .links { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 16px; margin-bottom:10px; }
+    footer .links a { color:var(--azul); text-decoration:none; }
   </style>
 </head>
 <body>
@@ -93,10 +87,10 @@
     <main>
       <h2>Destaques</h2>
       <div class="destaques">
-        <a class="destaque" style="--img: linear-gradient(160deg,#3b6fe0,#16346b)"><span>Título do destaque um</span></a>
-        <a class="destaque" style="--img: linear-gradient(160deg,#35b86a,#0d4d2a)"><span>Título do destaque dois</span></a>
-        <a class="destaque" style="--img: linear-gradient(160deg,#a8714a,#4a2a14)"><span>Título do destaque três</span></a>
-        <a class="destaque" style="--img: linear-gradient(160deg,#f7cf3d,#b88a00)"><span>Título do destaque quatro</span></a>
+        <a class="destaque" style="--img:linear-gradient(160deg,#3b6fe0,#16346b)"><span>Título do destaque um</span></a>
+        <a class="destaque" style="--img:linear-gradient(160deg,#35b86a,#0d4d2a)"><span>Título do destaque dois</span></a>
+        <a class="destaque" style="--img:linear-gradient(160deg,#a8714a,#4a2a14)"><span>Título do destaque três</span></a>
+        <a class="destaque" style="--img:linear-gradient(160deg,#f7cf3d,#b88a00)"><span>Título do destaque quatro</span></a>
       </div>
 
       <h2>Hoje</h2>
@@ -110,7 +104,7 @@
           </div>
         </article>
         <article class="noticia">
-          <div class="foto" style="--img: linear-gradient(135deg,#f7cf3d,#d9a000)"></div>
+          <div class="foto" style="--img:linear-gradient(135deg,#f7cf3d,#d9a000)"></div>
           <div class="texto">
             <div class="data">Hoje</div>
             <h3>Segunda notícia de exemplo</h3>
@@ -118,7 +112,7 @@
           </div>
         </article>
         <article class="noticia">
-          <div class="foto" style="--img: linear-gradient(135deg,#35b86a,#1b7a43)"></div>
+          <div class="foto" style="--img:linear-gradient(135deg,#35b86a,#1b7a43)"></div>
           <div class="texto">
             <div class="data">Hoje</div>
             <h3>Terceira notícia de exemplo</h3>
@@ -145,17 +139,14 @@
     <a class="voltar" href="#">← Voltar ao início</a>
     <h1>Sobre nós</h1>
     <p>O <strong>Notícias Webne</strong> é um portal de notícias online dedicado a levar informação clara, atualizada e confiável aos nossos leitores.</p>
-
     <h2>Nossa missão</h2>
     <p>Informar com responsabilidade, de forma acessível e sem sensacionalismo, ajudando as pessoas a entender os fatos que impactam o seu dia a dia.</p>
-
     <h2>O que encontra aqui</h2>
     <ul>
       <li>Notícias atuais de Portugal e do mundo.</li>
       <li>Reportagens e matérias explicativas.</li>
       <li>Conteúdo organizado por assunto, fácil de ler no telemóvel.</li>
     </ul>
-
     <h2>Nossos princípios</h2>
     <ul>
       <li><strong>Veracidade:</strong> verificamos as informações antes de publicar.</li>
@@ -163,10 +154,8 @@
       <li><strong>Correção:</strong> erros são corrigidos assim que identificados.</li>
       <li><strong>Independência:</strong> o conteúdo editorial não é influenciado por anunciantes.</li>
     </ul>
-
     <h2>Publicidade</h2>
     <p>O site é mantido com a exibição de anúncios, como os do Google AdSense. Isso permite-nos continuar a produzir conteúdo gratuito.</p>
-
     <h2>Fale connosco</h2>
     <p>Sugestões, correções ou pautas: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
   </section>
@@ -177,14 +166,12 @@
     <h1>Política de Privacidade</h1>
     <p class="upd">Última atualização: 9 de dezembro de 2026</p>
     <p>Esta Política de Privacidade explica como o <strong>Notícias Webne</strong> (https://noticiaswebne.com) recolhe, usa e protege as informações dos visitantes, em conformidade com a legislação aplicável de proteção de dados pessoais.</p>
-
     <h2>1. Informações que recolhemos</h2>
     <p>Não exigimos registo para ler o nosso conteúdo. Podemos recolher:</p>
     <ul>
       <li><strong>Dados fornecidos por si:</strong> nome e e-mail, quando nos contacta.</li>
       <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo, páginas visitadas, data e hora de acesso e origem do acesso.</li>
     </ul>
-
     <h2>2. Como usamos as informações</h2>
     <ul>
       <li>Responder a mensagens e pedidos.</li>
@@ -192,35 +179,26 @@
       <li>Gerar estatísticas de audiência.</li>
       <li>Exibir anúncios.</li>
     </ul>
-
     <h2>3. Cookies</h2>
     <p>Cookies são pequenos ficheiros guardados no seu dispositivo. Usamos cookies para lembrar preferências, analisar o tráfego e exibir publicidade. Pode bloquear ou apagar cookies nas definições do navegador, mas algumas funções do site podem ser afetadas.</p>
-
     <h2>4. Publicidade e Google AdSense</h2>
     <p>Utilizamos o Google AdSense para exibir anúncios. O Google e os seus parceiros usam cookies para apresentar anúncios com base nas suas visitas a este e a outros sites.</p>
     <ul>
       <li>Pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Definições de anúncios do Google</a>.</li>
       <li>Saiba mais em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
     </ul>
-
     <h2>5. Links para outros sites</h2>
     <p>O nosso conteúdo pode conter links para sites de terceiros. Não somos responsáveis pelas práticas de privacidade desses sites e recomendamos a leitura das respetivas políticas.</p>
-
     <h2>6. Partilha de dados</h2>
     <p>Não vendemos os seus dados pessoais. Podemos partilhá-los apenas com prestadores de serviço necessários ao funcionamento do site (alojamento, análise e publicidade) ou quando exigido por lei.</p>
-
     <h2>7. Os seus direitos</h2>
     <p>Pode solicitar a qualquer momento: confirmação de tratamento, acesso, correção, eliminação dos seus dados, informações sobre partilha e retirada de consentimento.</p>
-
     <h2>8. Segurança</h2>
     <p>Adotamos medidas técnicas razoáveis para proteger os seus dados, incluindo ligação segura via HTTPS. Nenhum método de transmissão pela internet é totalmente seguro.</p>
-
     <h2>9. Crianças</h2>
     <p>O nosso site não se destina a menores de 13 anos e não recolhemos intencionalmente dados de crianças.</p>
-
     <h2>10. Alterações a esta política</h2>
     <p>Podemos atualizar esta política periodicamente. A data da última atualização estará sempre no topo desta página.</p>
-
     <h2>11. Contacto</h2>
     <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
   </section>
@@ -231,37 +209,26 @@
     <h1>Termos de Uso</h1>
     <p class="upd">Última atualização: 9 de dezembro de 2026</p>
     <p>Ao aceder ao <strong>Notícias Webne</strong> (https://noticiaswebne.com), concorda com os termos abaixo. Se não concordar, pedimos que não utilize o site.</p>
-
     <h2>1. Uso do site</h2>
     <p>O site destina-se à leitura de notícias e informações de caráter geral. Compromete-se a usá-lo de forma lícita, sem prejudicar o funcionamento do site ou o acesso de outros utilizadores.</p>
-
     <h2>2. Propriedade intelectual</h2>
     <p>Textos, imagens, logótipos e demais conteúdos do site são protegidos por direitos de autor. É proibida a reprodução total ou parcial sem autorização prévia, exceto citações breves com indicação da fonte e link para a matéria original.</p>
-
     <h2>3. Precisão das informações</h2>
     <p>Procuramos publicar informações corretas e atualizadas, mas não garantimos que o conteúdo esteja livre de erros ou omissões. O conteúdo tem caráter informativo e não substitui aconselhamento profissional (jurídico, médico, financeiro, etc.).</p>
-
     <h2>4. Links externos</h2>
     <p>O site pode conter links para páginas de terceiros. Não controlamos nem somos responsáveis pelo conteúdo ou pelas políticas desses sites.</p>
-
     <h2>5. Publicidade</h2>
     <p>O site exibe anúncios de terceiros, como o Google AdSense. Não nos responsabilizamos pelo conteúdo dos anúncios nem por transações realizadas com os anunciantes.</p>
-
     <h2>6. Limitação de responsabilidade</h2>
     <p>O Notícias Webne não se responsabiliza por danos diretos ou indiretos decorrentes do uso do site ou da impossibilidade de o utilizar, incluindo interrupções, falhas técnicas ou decisões tomadas com base no conteúdo publicado.</p>
-
     <h2>7. Privacidade</h2>
     <p>O tratamento de dados pessoais está descrito na nossa <a href="#privacidade">Política de Privacidade</a>.</p>
-
     <h2>8. Correções e remoção de conteúdo</h2>
     <p>Se identificar um erro ou considerar que algum conteúdo viola direitos, contacte-nos para analisarmos e corrigirmos ou removermos o material.</p>
-
     <h2>9. Alterações aos termos</h2>
     <p>Podemos alterar estes termos a qualquer momento. O uso continuado do site após as mudanças significa que aceita a versão atualizada.</p>
-
     <h2>10. Legislação aplicável</h2>
     <p>Estes termos são regidos pela legislação aplicável no país do responsável pelo site. Eventuais conflitos serão resolvidos no foro competente do local do responsável pelo site.</p>
-
     <h2>11. Contacto</h2>
     <p><a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
   </section>
@@ -275,5 +242,76 @@
     </div>
     <p>Notícias Webne, 2026</p>
   </footer>
-</body>
-  </html>
+
+  <!-- ============ ASSISTENTE (FAQ) ============ -->
+<script>
+(function () {
+  var EMAIL = "desmaelpedro@gmail.com";
+  var WHATS = "https://wa.me/258857466140";
+
+  var FAQ = [
+    { k: ["contacto","contato","contactar","falar","telefone","email","e-mail","whatsapp","numero"],
+      a: "Pode falar connosco por e-mail ou WhatsApp. Respondemos assim que possível.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL], ["Falar no WhatsApp", WHATS]] },
+    { k: ["anunciar","anuncio","publicidade","publicitar","parceria","patrocinio","patrocinar"],
+      a: "Para anunciar ou propor uma parceria, envie-nos uma mensagem com os detalhes da sua proposta.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL + "?subject=Publicidade"], ["WhatsApp", WHATS]] },
+    { k: ["enviar noticia","sugerir","sugestao","pauta","denuncia","tenho uma noticia","informacao para publicar"],
+      a: "Tem uma notícia ou sugestão? Envie-nos o assunto, os factos e, se tiver, fotos ou links. Analisamos tudo antes de publicar.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL + "?subject=Sugestão de notícia"], ["WhatsApp", WHATS]] },
+    { k: ["erro","corrigir","correcao","errado","incorreto","desatualizado","retificar"],
+      a: "Obrigado por avisar. Diga-nos qual é a notícia e o que está errado, para corrigirmos o mais depressa possível.",
+      l: [["Reportar erro", "mailto:" + EMAIL + "?subject=Correção de notícia"]] },
+    { k: ["remover","apagar","retirar","eliminar conteudo","direitos de autor","copyright","imagem minha"],
+      a: "Se acha que algum conteúdo viola os seus direitos ou deve ser removido, contacte-nos indicando o link da página. Analisamos o pedido.",
+      l: [["Enviar pedido", "mailto:" + EMAIL + "?subject=Pedido de remoção"], ["Termos de uso", "#termos"]] },
+    { k: ["privacidade","dados","cookies","cookie","rgpd","protecao"],
+      a: "Explicamos que dados recolhemos, como usamos cookies e anúncios, e quais são os seus direitos na nossa Política de Privacidade.",
+      l: [["Política de Privacidade", "#privacidade"]] },
+    { k: ["termos","condicoes","regras","utilizacao","copiar","reproduzir","partilhar conteudo"],
+      a: "Os conteúdos do site estão protegidos por direitos de autor. Pode citar trechos curtos com indicação da fonte e link para a notícia original. Os detalhes estão nos Termos de uso.",
+      l: [["Termos de uso", "#termos"]] },
+    { k: ["sobre","quem somos","quem sao","missao","equipa","site"],
+      a: "O Notícias Webne é um portal de notícias que procura informar com clareza e responsabilidade, sem sensacionalismo.",
+      l: [["Sobre nós", "#sobre"]] },
+    { k: ["categoria","seccao","secao","desporto","economia","cultura","mundo","hoje","noticias"],
+      a: "Publicamos notícias nas secções Hoje, Mundo, Desporto, Economia e Cultura. Pode navegar pelo menu no topo da página inicial.",
+      l: [["Ir para o início", "#"]] },
+    { k: ["ola","oi","bom dia","boa tarde","boa noite","ajuda","ajudar"],
+      a: "Olá! Sou o assistente do Notícias Webne. Escolha uma opção abaixo ou escreva a sua pergunta.",
+      l: [] },
+    { k: ["obrigado","obrigada","valeu","agradeco"],
+      a: "De nada! Se precisar de mais alguma coisa, estou por aqui.",
+      l: [] }
+  ];
+
+  var CHIPS = [
+    ["Contactar", "contacto"],
+    ["Anunciar no site", "anunciar"],
+    ["Enviar notícia", "enviar noticia"],
+    ["Reportar erro", "erro"],
+    ["Privacidade", "privacidade"]
+  ];
+
+  function norm(s) {
+    return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9@\.\- ]/g, " ");
+  }
+
+  function find(q) {
+    var n = " " + norm(q) + " ", best = null, score = 0;
+    FAQ.forEach(function (item) {
+      var s = 0;
+      item.k.forEach(function (w) { if (n.indexOf(norm(w)) !== -1) s += norm(w).length; });
+      if (s > score) { score = s; best = item; }
+    });
+    return best;
+  }
+
+  var css = "\
+#wa-btn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9999;width:58px;height:58px;border-radius:50%;border:0;background:#1f4fd8;color:#fff;font-size:26px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}\
+#wa-btn:focus-visible,#wa-send:focus-visible,#wa-in:focus-visible{outline:3px solid #f2b705;outline-offset:2px}\
+#wa-box{position:fixed;right:12px;left:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:9999;max-width:380px;margin-left:auto;height:min(520px,70vh);display:none;flex-direction:column;background:#fff;color:#16202e;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.3);overflow:hidden;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}\
+#wa-box.open{display:flex}\
+#wa-head{background:#1f4fd8;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:600}\
+#wa-x{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}\
+#wa-msgs{flex:1;overflow-y:auto;pa
