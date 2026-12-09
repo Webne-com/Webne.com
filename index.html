@@ -1,38 +1,77 @@
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Site de Notícias</title>
+  <title>Notícias Webne</title>
+  <meta name="description" content="Notícias Webne: as últimas notícias de Portugal e do mundo.">
   <style>
+    :root {
+      --fundo: #f6f7fb;
+      --cartao: #ffffff;
+      --texto: #16202e;
+      --suave: #5b6676;
+      --azul: #1f4fd8;
+      --verde: #1f9d55;
+      --castanho: #7a4a2b;
+      --amarelo: #f2b705;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
       margin: 0;
-      background: #f4f4f4;
-      color: #222;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--fundo);
+      color: var(--texto);
+      line-height: 1.5;
     }
     header {
-      background: #1a3a6b;
-      color: white;
-      padding: 20px;
-      text-align: center;
+      background: var(--cartao);
+      padding: 18px 16px 14px;
+      border-bottom: 4px solid transparent;
+      border-image: linear-gradient(90deg, var(--azul) 25%, var(--verde) 25% 50%, var(--castanho) 50% 75%, var(--amarelo) 75%) 1;
     }
-    main {
-      max-width: 700px;
-      margin: 20px auto;
-      padding: 0 15px;
+    header h1 { margin: 0; font-size: 2.6rem; line-height: 1.1; color: var(--azul); }
+    header p { margin: 6px 0 0; color: var(--suave); font-size: 1.1rem; }
+    nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 4px; max-width: 900px; margin: 0 auto; }
+    nav a {
+      flex: none; padding: 7px 14px; border-radius: 999px;
+      background: var(--cartao); color: var(--texto);
+      text-decoration: none; font-size: .9rem; border: 1px solid #e4e8f0;
     }
-    article {
-      background: white;
-      padding: 15px;
-      margin-bottom: 15px;
-      border-radius: 6px;
+    nav a:nth-child(1), nav a:nth-child(5) { background: var(--azul); color: #fff; border-color: var(--azul); }
+    nav a:nth-child(2) { background: var(--verde); color: #fff; border-color: var(--verde); }
+    nav a:nth-child(3) { background: var(--castanho); color: #fff; border-color: var(--castanho); }
+    nav a:nth-child(4) { background: var(--amarelo); color: #16202e; border-color: var(--amarelo); }
+    main { max-width: 900px; margin: 0 auto; padding: 8px 16px 32px; }
+    h2 { font-size: 1.15rem; margin: 22px 0 10px; }
+
+    /* Destaques: faixa que desliza para o lado, texto por cima da imagem */
+    .destaques { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+    .destaque {
+      flex: none; width: 210px; height: 270px; border-radius: 20px;
+      position: relative; overflow: hidden; scroll-snap-align: start;
+      background: var(--img, linear-gradient(160deg, #3b6fe0, #1b2f6b)) center / cover;
+      display: flex; align-items: flex-end;
     }
-    footer {
-      text-align: center;
-      padding: 20px;
-      color: #666;
+    .destaque::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), transparent 60%); }
+    .destaque span { position: relative; z-index: 1; color: #fff; font-weight: 600; padding: 14px; z-index: 2; }
+
+    /* Notícias do dia: grelha de cartões */
+    .grelha { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .noticia { background: var(--cartao); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
+    .foto { height: 170px; background: var(--img, linear-gradient(135deg, #7aa2ff, #3c57c4)) center / cover; }
+    .noticia div.texto { padding: 14px 16px 18px; }
+    .noticia h3 { margin: 0 0 6px; font-size: 1.1rem; line-height: 1.3; }
+    .noticia p { margin: 0; color: var(--suave); font-size: .95rem; }
+    .data { font-size: .8rem; color: var(--suave); margin-bottom: 4px; }
+
+    @media (min-width: 700px) {
+      .grelha { grid-template-columns: repeat(2, 1fr); }
+      .noticia.grande { grid-column: span 2; }
+      .noticia.grande .foto { height: 280px; }
     }
+    footer { text-align: center; padding: 24px 16px 32px; color: var(--suave); font-size: .9rem; }
   </style>
 </head>
 <body>
@@ -41,20 +80,56 @@
     <p>As últimas notícias para você</p>
   </header>
 
-  <main>
-    <article>
-      <h2>Primeira notícia de exemplo</h2>
-      <p>Hansi Flick conta, em contrapartida, com um regresso, e há boas notícias em relação a João Cancelo</p>
-    </article>
+  <nav>
+    <a href="#">Hoje</a>
+    <a href="#">Mundo</a>
+    <a href="#">Desporto</a>
+    <a href="#">Economia</a>
+    <a href="#">Cultura</a>
+  </nav>
 
-    <article>
-      <h2>Segunda notícia de exemplo</h2>
-      <p>Aqui vai o texto da segunda notícia.</p>
-    </article>
+  <main>
+    <h2>Destaques</h2>
+    <div class="destaques">
+      <a class="destaque" style="--img: linear-gradient(160deg,#3b6fe0,#16346b)"><span>Título do destaque um</span></a>
+      <a class="destaque" style="--img: linear-gradient(160deg,#35b86a,#0d4d2a)"><span>Título do destaque dois</span></a>
+      <a class="destaque" style="--img: linear-gradient(160deg,#a8714a,#4a2a14)"><span>Título do destaque três</span></a>
+      <a class="destaque" style="--img: linear-gradient(160deg,#f7cf3d,#b88a00)"><span>Título do destaque quatro</span></a>
+    </div>
+
+    <h2>Hoje</h2>
+    <div class="grelha">
+      <article class="noticia grande">
+        <div class="foto"></div>
+        <div class="texto">
+          <div class="data">Hoje</div>
+          <h3>Primeira notícia de exemplo</h3>
+          <p>Hansi Flick conta, em contrapartida, com um regresso, e há boas notícias em relação a João Cancelo.</p>
+        </div>
+      </article>
+
+      <article class="noticia">
+        <div class="foto" style="--img: linear-gradient(135deg,#f7cf3d,#d9a000)"></div>
+        <div class="texto">
+          <div class="data">Hoje</div>
+          <h3>Segunda notícia de exemplo</h3>
+          <p>Aqui vai o texto da segunda notícia.</p>
+        </div>
+      </article>
+
+      <article class="noticia">
+        <div class="foto" style="--img: linear-gradient(135deg,#35b86a,#1b7a43)"></div>
+        <div class="texto">
+          <div class="data">Hoje</div>
+          <h3>Terceira notícia de exemplo</h3>
+          <p>Aqui vai o texto da terceira notícia.</p>
+        </div>
+      </article>
+    </div>
   </main>
 
   <footer>
-    <p>Meu Site de Notícias - 2026</p>
+    <p>Notícias Webne, 2026</p>
   </footer>
 </body>
 </html>
