@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
@@ -66,10 +65,23 @@
     .noticia p { margin: 0; color: var(--suave); font-size: .95rem; }
     .data { font-size: .8rem; color: var(--suave); margin-bottom: 4px; }
 
+    /* Contacto: cartão com botões de e-mail e WhatsApp */
+    .contacto { max-width: 900px; margin: 0 auto; padding: 8px 16px 24px; }
+    .contacto .cartao { background: var(--cartao); border-radius: 18px; padding: 22px 16px; text-align: center; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
+    .contacto h2 { margin: 0 0 6px; }
+    .contacto p { margin: 0 0 14px; color: var(--suave); }
+    .contacto .botoes { display: flex; flex-direction: column; gap: 10px; max-width: 420px; margin: 0 auto; }
+    .contacto .botoes a { display: block; padding: 13px 16px; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600; }
+    .contacto .botoes a:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+    .contacto .email { background: var(--azul); }
+    .contacto .whatsapp { background: var(--verde); }
+
     @media (min-width: 700px) {
       .grelha { grid-template-columns: repeat(2, 1fr); }
       .noticia.grande { grid-column: span 2; }
       .noticia.grande .foto { height: 280px; }
+      .contacto .botoes { flex-direction: row; }
+      .contacto .botoes a { flex: 1; }
     }
     footer { text-align: center; padding: 24px 16px 32px; color: var(--suave); font-size: .9rem; }
   </style>
@@ -127,6 +139,17 @@
       </article>
     </div>
   </main>
+
+  <section class="contacto">
+    <div class="cartao">
+      <h2>Fale connosco</h2>
+      <p>Toque num botão para nos contactar.</p>
+      <div class="botoes">
+        <a class="email" href="mailto:desmaelpedro@gmail.com">Enviar e-mail</a>
+        <a class="whatsapp" href="https://wa.me/258857466140">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
 
   <footer>
     <p>Notícias Webne, 2026</p>
