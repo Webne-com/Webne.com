@@ -7,37 +7,20 @@
   <meta name="description" content="Notícias Webne: as últimas notícias de Portugal e do mundo.">
   <style>
     :root {
-      --fundo: #f6f7fb;
-      --cartao: #ffffff;
-      --texto: #16202e;
-      --suave: #5b6676;
-      --azul: #1f4fd8;
-      --verde: #1f9d55;
-      --castanho: #7a4a2b;
-      --amarelo: #f2b705;
+      --fundo: #f6f7fb; --cartao: #ffffff; --texto: #16202e; --suave: #5b6676;
+      --azul: #1f4fd8; --verde: #1f9d55; --castanho: #7a4a2b; --amarelo: #f2b705;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      background: var(--fundo);
-      color: var(--texto);
-      line-height: 1.5;
-    }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
     header {
-      background: var(--cartao);
-      padding: 18px 16px 14px;
-      border-bottom: 4px solid transparent;
+      background: var(--cartao); padding: 18px 16px 14px; border-bottom: 4px solid transparent;
       border-image: linear-gradient(90deg, var(--azul) 25%, var(--verde) 25% 50%, var(--castanho) 50% 75%, var(--amarelo) 75%) 1;
     }
-    header h1 { margin: 0; font-size: 2.6rem; line-height: 1.1; color: var(--azul); }
+    header h1 { margin: 0; font-size: 2.6rem; line-height: 1.1; }
+    header h1 a { color: var(--azul); text-decoration: none; }
     header p { margin: 6px 0 0; color: var(--suave); font-size: 1.1rem; }
     nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px 4px; max-width: 900px; margin: 0 auto; }
-    nav a {
-      flex: none; padding: 7px 14px; border-radius: 999px;
-      background: var(--cartao); color: var(--texto);
-      text-decoration: none; font-size: .9rem; border: 1px solid #e4e8f0;
-    }
+    nav a { flex: none; padding: 7px 14px; border-radius: 999px; background: var(--cartao); color: var(--texto); text-decoration: none; font-size: .9rem; border: 1px solid #e4e8f0; }
     nav a:nth-child(1), nav a:nth-child(5) { background: var(--azul); color: #fff; border-color: var(--azul); }
     nav a:nth-child(2) { background: var(--verde); color: #fff; border-color: var(--verde); }
     nav a:nth-child(3) { background: var(--castanho); color: #fff; border-color: var(--castanho); }
@@ -45,18 +28,11 @@
     main { max-width: 900px; margin: 0 auto; padding: 8px 16px 32px; }
     h2 { font-size: 1.15rem; margin: 22px 0 10px; }
 
-    /* Destaques: faixa que desliza para o lado, texto por cima da imagem */
     .destaques { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
-    .destaque {
-      flex: none; width: 210px; height: 270px; border-radius: 20px;
-      position: relative; overflow: hidden; scroll-snap-align: start;
-      background: var(--img, linear-gradient(160deg, #3b6fe0, #1b2f6b)) center / cover;
-      display: flex; align-items: flex-end;
-    }
+    .destaque { flex: none; width: 210px; height: 270px; border-radius: 20px; position: relative; overflow: hidden; scroll-snap-align: start; background: var(--img, linear-gradient(160deg, #3b6fe0, #1b2f6b)) center / cover; display: flex; align-items: flex-end; }
     .destaque::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), transparent 60%); }
-    .destaque span { position: relative; z-index: 1; color: #fff; font-weight: 600; padding: 14px; z-index: 2; }
+    .destaque span { position: relative; color: #fff; font-weight: 600; padding: 14px; z-index: 2; }
 
-    /* Notícias do dia: grelha de cartões */
     .grelha { display: grid; grid-template-columns: 1fr; gap: 14px; }
     .noticia { background: var(--cartao); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
     .foto { height: 170px; background: var(--img, linear-gradient(135deg, #7aa2ff, #3c57c4)) center / cover; }
@@ -65,7 +41,6 @@
     .noticia p { margin: 0; color: var(--suave); font-size: .95rem; }
     .data { font-size: .8rem; color: var(--suave); margin-bottom: 4px; }
 
-    /* Contacto: cartão com botões de e-mail e WhatsApp */
     .contacto { max-width: 900px; margin: 0 auto; padding: 8px 16px 24px; }
     .contacto .cartao { background: var(--cartao); border-radius: 18px; padding: 22px 16px; text-align: center; box-shadow: 0 1px 3px rgba(20,32,46,.08); }
     .contacto h2 { margin: 0 0 6px; }
@@ -76,6 +51,17 @@
     .contacto .email { background: var(--azul); }
     .contacto .whatsapp { background: var(--verde); }
 
+    /* Páginas internas (Sobre, Privacidade, Termos) */
+    .pagina { display: none; max-width: 760px; margin: 0 auto; padding: 24px 16px 32px; }
+    .pagina:target { display: block; }
+    body:has(.pagina:target) .home { display: none; }
+    .pagina h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 6px; }
+    .pagina h2 { font-size: 1.2rem; margin: 26px 0 8px; }
+    .pagina p, .pagina li { color: #2b3748; }
+    .pagina a { color: var(--azul); }
+    .pagina .upd { color: var(--suave); font-size: .85rem; }
+    .pagina .voltar { display: inline-block; margin-bottom: 14px; text-decoration: none; font-weight: 600; }
+
     @media (min-width: 700px) {
       .grelha { grid-template-columns: repeat(2, 1fr); }
       .noticia.grande { grid-column: span 2; }
@@ -84,75 +70,210 @@
       .contacto .botoes a { flex: 1; }
     }
     footer { text-align: center; padding: 24px 16px 32px; color: var(--suave); font-size: .9rem; }
+    footer .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin-bottom: 10px; }
+    footer .links a { color: var(--azul); text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Notícias Webne</h1>
+    <h1><a href="#">Notícias Webne</a></h1>
     <p>As últimas notícias para você</p>
   </header>
 
-  <nav>
-    <a href="#">Hoje</a>
-    <a href="#">Mundo</a>
-    <a href="#">Desporto</a>
-    <a href="#">Economia</a>
-    <a href="#">Cultura</a>
-  </nav>
+  <!-- ============ PÁGINA INICIAL ============ -->
+  <div class="home">
+    <nav>
+      <a href="#">Hoje</a>
+      <a href="#">Mundo</a>
+      <a href="#">Desporto</a>
+      <a href="#">Economia</a>
+      <a href="#">Cultura</a>
+    </nav>
 
-  <main>
-    <h2>Destaques</h2>
-    <div class="destaques">
-      <a class="destaque" style="--img: linear-gradient(160deg,#3b6fe0,#16346b)"><span>Título do destaque um</span></a>
-      <a class="destaque" style="--img: linear-gradient(160deg,#35b86a,#0d4d2a)"><span>Título do destaque dois</span></a>
-      <a class="destaque" style="--img: linear-gradient(160deg,#a8714a,#4a2a14)"><span>Título do destaque três</span></a>
-      <a class="destaque" style="--img: linear-gradient(160deg,#f7cf3d,#b88a00)"><span>Título do destaque quatro</span></a>
-    </div>
-
-    <h2>Hoje</h2>
-    <div class="grelha">
-      <article class="noticia grande">
-        <div class="foto"></div>
-        <div class="texto">
-          <div class="data">Hoje</div>
-          <h3>Primeira notícia de exemplo</h3>
-          <p>Hansi Flick conta, em contrapartida, com um regresso, e há boas notícias em relação a João Cancelo.</p>
-        </div>
-      </article>
-
-      <article class="noticia">
-        <div class="foto" style="--img: linear-gradient(135deg,#f7cf3d,#d9a000)"></div>
-        <div class="texto">
-          <div class="data">Hoje</div>
-          <h3>Segunda notícia de exemplo</h3>
-          <p>Aqui vai o texto da segunda notícia.</p>
-        </div>
-      </article>
-
-      <article class="noticia">
-        <div class="foto" style="--img: linear-gradient(135deg,#35b86a,#1b7a43)"></div>
-        <div class="texto">
-          <div class="data">Hoje</div>
-          <h3>Terceira notícia de exemplo</h3>
-          <p>Aqui vai o texto da terceira notícia.</p>
-        </div>
-      </article>
-    </div>
-  </main>
-
-  <section class="contacto">
-    <div class="cartao">
-      <h2>Fale connosco</h2>
-      <p>Toque num botão para nos contactar.</p>
-      <div class="botoes">
-        <a class="email" href="mailto:desmaelpedro@gmail.com">Enviar e-mail</a>
-        <a class="whatsapp" href="https://wa.me/258857466140">Falar no WhatsApp</a>
+    <main>
+      <h2>Destaques</h2>
+      <div class="destaques">
+        <a class="destaque" style="--img: linear-gradient(160deg,#3b6fe0,#16346b)"><span>Título do destaque um</span></a>
+        <a class="destaque" style="--img: linear-gradient(160deg,#35b86a,#0d4d2a)"><span>Título do destaque dois</span></a>
+        <a class="destaque" style="--img: linear-gradient(160deg,#a8714a,#4a2a14)"><span>Título do destaque três</span></a>
+        <a class="destaque" style="--img: linear-gradient(160deg,#f7cf3d,#b88a00)"><span>Título do destaque quatro</span></a>
       </div>
-    </div>
+
+      <h2>Hoje</h2>
+      <div class="grelha">
+        <article class="noticia grande">
+          <div class="foto"></div>
+          <div class="texto">
+            <div class="data">Hoje</div>
+            <h3>Primeira notícia de exemplo</h3>
+            <p>Hansi Flick conta, em contrapartida, com um regresso, e há boas notícias em relação a João Cancelo.</p>
+          </div>
+        </article>
+        <article class="noticia">
+          <div class="foto" style="--img: linear-gradient(135deg,#f7cf3d,#d9a000)"></div>
+          <div class="texto">
+            <div class="data">Hoje</div>
+            <h3>Segunda notícia de exemplo</h3>
+            <p>Aqui vai o texto da segunda notícia.</p>
+          </div>
+        </article>
+        <article class="noticia">
+          <div class="foto" style="--img: linear-gradient(135deg,#35b86a,#1b7a43)"></div>
+          <div class="texto">
+            <div class="data">Hoje</div>
+            <h3>Terceira notícia de exemplo</h3>
+            <p>Aqui vai o texto da terceira notícia.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <section class="contacto" id="contacto">
+      <div class="cartao">
+        <h2>Fale connosco</h2>
+        <p>Toque num botão para nos contactar.</p>
+        <div class="botoes">
+          <a class="email" href="mailto:desmaelpedro@gmail.com">Enviar e-mail</a>
+          <a class="whatsapp" href="https://wa.me/258857466140">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ SOBRE NÓS ============ -->
+  <section class="pagina" id="sobre">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Sobre nós</h1>
+    <p>O <strong>Notícias Webne</strong> é um portal de notícias online dedicado a levar informação clara, atualizada e confiável aos nossos leitores.</p>
+
+    <h2>Nossa missão</h2>
+    <p>Informar com responsabilidade, de forma acessível e sem sensacionalismo, ajudando as pessoas a entender os fatos que impactam o seu dia a dia.</p>
+
+    <h2>O que encontra aqui</h2>
+    <ul>
+      <li>Notícias atuais de Portugal e do mundo.</li>
+      <li>Reportagens e matérias explicativas.</li>
+      <li>Conteúdo organizado por assunto, fácil de ler no telemóvel.</li>
+    </ul>
+
+    <h2>Nossos princípios</h2>
+    <ul>
+      <li><strong>Veracidade:</strong> verificamos as informações antes de publicar.</li>
+      <li><strong>Transparência:</strong> citamos as fontes sempre que possível.</li>
+      <li><strong>Correção:</strong> erros são corrigidos assim que identificados.</li>
+      <li><strong>Independência:</strong> o conteúdo editorial não é influenciado por anunciantes.</li>
+    </ul>
+
+    <h2>Publicidade</h2>
+    <p>O site é mantido com a exibição de anúncios, como os do Google AdSense. Isso permite-nos continuar a produzir conteúdo gratuito.</p>
+
+    <h2>Fale connosco</h2>
+    <p>Sugestões, correções ou pautas: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
+  </section>
+
+  <!-- ============ POLÍTICA DE PRIVACIDADE ============ -->
+  <section class="pagina" id="privacidade">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Política de Privacidade</h1>
+    <p class="upd">Última atualização: 9 de dezembro de 2026</p>
+    <p>Esta Política de Privacidade explica como o <strong>Notícias Webne</strong> (https://noticiaswebne.com) recolhe, usa e protege as informações dos visitantes, em conformidade com a legislação aplicável de proteção de dados pessoais.</p>
+
+    <h2>1. Informações que recolhemos</h2>
+    <p>Não exigimos registo para ler o nosso conteúdo. Podemos recolher:</p>
+    <ul>
+      <li><strong>Dados fornecidos por si:</strong> nome e e-mail, quando nos contacta.</li>
+      <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo, páginas visitadas, data e hora de acesso e origem do acesso.</li>
+    </ul>
+
+    <h2>2. Como usamos as informações</h2>
+    <ul>
+      <li>Responder a mensagens e pedidos.</li>
+      <li>Melhorar o conteúdo, o desempenho e a segurança do site.</li>
+      <li>Gerar estatísticas de audiência.</li>
+      <li>Exibir anúncios.</li>
+    </ul>
+
+    <h2>3. Cookies</h2>
+    <p>Cookies são pequenos ficheiros guardados no seu dispositivo. Usamos cookies para lembrar preferências, analisar o tráfego e exibir publicidade. Pode bloquear ou apagar cookies nas definições do navegador, mas algumas funções do site podem ser afetadas.</p>
+
+    <h2>4. Publicidade e Google AdSense</h2>
+    <p>Utilizamos o Google AdSense para exibir anúncios. O Google e os seus parceiros usam cookies para apresentar anúncios com base nas suas visitas a este e a outros sites.</p>
+    <ul>
+      <li>Pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Definições de anúncios do Google</a>.</li>
+      <li>Saiba mais em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
+    </ul>
+
+    <h2>5. Links para outros sites</h2>
+    <p>O nosso conteúdo pode conter links para sites de terceiros. Não somos responsáveis pelas práticas de privacidade desses sites e recomendamos a leitura das respetivas políticas.</p>
+
+    <h2>6. Partilha de dados</h2>
+    <p>Não vendemos os seus dados pessoais. Podemos partilhá-los apenas com prestadores de serviço necessários ao funcionamento do site (alojamento, análise e publicidade) ou quando exigido por lei.</p>
+
+    <h2>7. Os seus direitos</h2>
+    <p>Pode solicitar a qualquer momento: confirmação de tratamento, acesso, correção, eliminação dos seus dados, informações sobre partilha e retirada de consentimento.</p>
+
+    <h2>8. Segurança</h2>
+    <p>Adotamos medidas técnicas razoáveis para proteger os seus dados, incluindo ligação segura via HTTPS. Nenhum método de transmissão pela internet é totalmente seguro.</p>
+
+    <h2>9. Crianças</h2>
+    <p>O nosso site não se destina a menores de 13 anos e não recolhemos intencionalmente dados de crianças.</p>
+
+    <h2>10. Alterações a esta política</h2>
+    <p>Podemos atualizar esta política periodicamente. A data da última atualização estará sempre no topo desta página.</p>
+
+    <h2>11. Contacto</h2>
+    <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
+  </section>
+
+  <!-- ============ TERMOS DE USO ============ -->
+  <section class="pagina" id="termos">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Termos de Uso</h1>
+    <p class="upd">Última atualização: 9 de dezembro de 2026</p>
+    <p>Ao aceder ao <strong>Notícias Webne</strong> (https://noticiaswebne.com), concorda com os termos abaixo. Se não concordar, pedimos que não utilize o site.</p>
+
+    <h2>1. Uso do site</h2>
+    <p>O site destina-se à leitura de notícias e informações de caráter geral. Compromete-se a usá-lo de forma lícita, sem prejudicar o funcionamento do site ou o acesso de outros utilizadores.</p>
+
+    <h2>2. Propriedade intelectual</h2>
+    <p>Textos, imagens, logótipos e demais conteúdos do site são protegidos por direitos de autor. É proibida a reprodução total ou parcial sem autorização prévia, exceto citações breves com indicação da fonte e link para a matéria original.</p>
+
+    <h2>3. Precisão das informações</h2>
+    <p>Procuramos publicar informações corretas e atualizadas, mas não garantimos que o conteúdo esteja livre de erros ou omissões. O conteúdo tem caráter informativo e não substitui aconselhamento profissional (jurídico, médico, financeiro, etc.).</p>
+
+    <h2>4. Links externos</h2>
+    <p>O site pode conter links para páginas de terceiros. Não controlamos nem somos responsáveis pelo conteúdo ou pelas políticas desses sites.</p>
+
+    <h2>5. Publicidade</h2>
+    <p>O site exibe anúncios de terceiros, como o Google AdSense. Não nos responsabilizamos pelo conteúdo dos anúncios nem por transações realizadas com os anunciantes.</p>
+
+    <h2>6. Limitação de responsabilidade</h2>
+    <p>O Notícias Webne não se responsabiliza por danos diretos ou indiretos decorrentes do uso do site ou da impossibilidade de o utilizar, incluindo interrupções, falhas técnicas ou decisões tomadas com base no conteúdo publicado.</p>
+
+    <h2>7. Privacidade</h2>
+    <p>O tratamento de dados pessoais está descrito na nossa <a href="#privacidade">Política de Privacidade</a>.</p>
+
+    <h2>8. Correções e remoção de conteúdo</h2>
+    <p>Se identificar um erro ou considerar que algum conteúdo viola direitos, contacte-nos para analisarmos e corrigirmos ou removermos o material.</p>
+
+    <h2>9. Alterações aos termos</h2>
+    <p>Podemos alterar estes termos a qualquer momento. O uso continuado do site após as mudanças significa que aceita a versão atualizada.</p>
+
+    <h2>10. Legislação aplicável</h2>
+    <p>Estes termos são regidos pela legislação aplicável no país do responsável pelo site. Eventuais conflitos serão resolvidos no foro competente do local do responsável pelo site.</p>
+
+    <h2>11. Contacto</h2>
+    <p><a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
   </section>
 
   <footer>
+    <div class="links">
+      <a href="#sobre">Sobre nós</a>
+      <a href="#privacidade">Política de Privacidade</a>
+      <a href="#termos">Termos de uso</a>
+      <a href="#contacto">Contacto</a>
+    </div>
     <p>Notícias Webne, 2026</p>
   </footer>
 </body>
-</html>
+  </html>
