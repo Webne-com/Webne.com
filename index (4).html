@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias Webne: últimas notícias de Portugal e do mundo</title>
+  <meta name="description" content="Notícias Webne: reportagens e prévias com informação clara e atualizada sobre Portugal, desporto e atualidade, com fontes indicadas.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#1f4fd8">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://noticiaswebne.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4fd8'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23fff'%3EW%3C/text%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Notícias Webne">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="Notícias Webne: últimas notícias de Portugal e do mundo">
+  <meta property="og:description" content="Reportagens e prévias com informação clara e atualizada, com fontes indicadas.">
+  <meta property="og:url" content="https://noticiaswebne.com/">
+  <meta property="og:image" content="https://noticiaswebne.com/imagens/liverpool-frente-de-agua.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://noticiaswebne.com/imagens/liverpool-frente-de-agua.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "Notícias Webne",
+    "url": "https://noticiaswebne.com/",
+    "email": "desmaelpedro@gmail.com",
+    "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "desmaelpedro@gmail.com", "availableLanguage": "pt" }
+  }
+  </script>
+
+  <!--
+    GOOGLE ADSENSE
+    Depois de a conta ser aprovada, cole aqui o código que o AdSense lhe fornecer
+    (com o seu ID real, ca-pub-XXXXXXXXXXXXXXXX). Não coloque IDs inventados.
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+
+  <style>
+    :root { --foto-liverpool:url("imagens/liverpool-frente-de-agua.jpg"); --foto-costa:url("imagens/galiza-costa.jpg"); --foto-mar:url("imagens/galiza-mar.jpg");
+      --foto-madrid:url("imagens/real-madrid-emblema.jpg");
+      --foto-lisboa:url("imagens/economia-lisboa.jpg");
+      --foto-azulejos:url("imagens/cultura-azulejos.jpg");
+      --fundo:#f6f7fb; --cartao:#ffffff; --texto:#16202e; --suave:#5b6676; --azul:#1f4fd8; --verde:#188040; --castanho:#7a4a2b; --amarelo:#f2b705; --linha:#e4e8f0; }
+    * { box-sizing: border-box; }
+    html { color-scheme: light; }
+    body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.5; }
+    a:focus-visible, button:focus-visible { outline:3px solid var(--amarelo); outline-offset:2px; }
+    .sr-only { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+    header { background:var(--cartao); padding:18px 16px 14px; border-bottom:4px solid transparent;
+      border-image: linear-gradient(90deg,var(--azul) 25%,var(--verde) 25% 50%,var(--castanho) 50% 75%,var(--amarelo) 75%) 1; }
+    .marca { margin:0; font-size:clamp(2rem,7vw,2.6rem); line-height:1.1; font-weight:800; }
+    .marca a { color:var(--azul); text-decoration:none; }
+    header p { margin:6px 0 0; color:var(--suave); font-size:1.1rem; }
+
+    nav { display:flex; gap:8px; overflow-x:auto; padding:12px 16px 4px; max-width:900px; margin:0 auto; }
+    nav a { flex:none; padding:8px 16px; border-radius:999px; text-decoration:none; font-size:.9rem; font-weight:600; border:1px solid transparent; color:#fff; }
+    nav a.n1 { background:var(--azul); border-color:var(--azul); }
+    nav a.n2 { background:var(--verde); border-color:var(--verde); }
+    nav a.n3 { background:var(--castanho); border-color:var(--castanho); }
+
+    nav a.n4 { background:#087e8b; border-color:#087e8b; }
+    nav a.n5 { background:#6a3fb5; border-color:#6a3fb5; }
+    nav a.n6 { background:#b3365a; border-color:#b3365a; }
+
+    main { max-width:900px; margin:0 auto; padding:8px 16px 32px; }
+    h2 { font-size:1.15rem; margin:22px 0 10px; }
+
+    .grelha { display:grid; grid-template-columns:1fr; gap:14px; }
+    .noticia { background:var(--cartao); border-radius:18px; overflow:hidden; box-shadow:0 1px 3px rgba(20,32,46,.08); }
+    .foto { height:170px; background:var(--img,linear-gradient(135deg,#7aa2ff,#3c57c4)) center/cover; }
+    .noticia div.texto { padding:14px 16px 18px; }
+    .noticia h3 { margin:0 0 6px; font-size:1.1rem; line-height:1.3; }
+    .noticia h3 a { color:inherit; text-decoration:none; }
+    .noticia h3 a:hover { text-decoration:underline; }
+    .noticia p { margin:0; color:var(--suave); font-size:.95rem; }
+    .data { font-size:.8rem; color:var(--suave); margin-bottom:4px; }
+
+    .pagina { display:none; max-width:760px; margin:0 auto; padding:24px 16px 32px; }
+    .pagina:target { display:block; }
+    body:has(.pagina:target) .home { display:none; }
+    .pagina h1 { font-size:1.8rem; line-height:1.25; margin:0 0 6px; }
+    .pagina h2 { font-size:1.2rem; margin:26px 0 8px; }
+    .pagina p, .pagina li { color:#2b3748; }
+    .pagina a { color:var(--azul); }
+    .pagina .upd { color:var(--suave); font-size:.85rem; }
+    .pagina figure { margin:16px 0 20px; }
+    .pagina figure img { width:100%; height:auto; border-radius:14px; display:block; background:var(--linha); }
+    .pagina .fig-img { width:100%; aspect-ratio:3/2; background-size:cover; background-position:center; border-radius:14px; background-color:var(--linha); }
+    .pagina figcaption { color:var(--suave); font-size:.82rem; margin-top:6px; }
+    .pagina .voltar { display:inline-block; margin-bottom:14px; text-decoration:none; font-weight:600; }
+
+    .botoes { display:flex; flex-direction:column; gap:10px; max-width:420px; margin:16px 0; }
+    .pagina .botoes a { display:block; padding:13px 16px; border-radius:999px; color:#fff; text-decoration:none; font-weight:600; text-align:center; }
+    .botoes .email { background:var(--azul); }
+    .botoes .whatsapp { background:var(--verde); }
+
+    @media (min-width:700px) {
+      .grelha { grid-template-columns:repeat(2,1fr); }
+      .noticia.grande { grid-column:span 2; }
+      .noticia.grande .foto { height:280px; }
+    }
+    footer { text-align:center; padding:24px 16px 32px; color:var(--suave); font-size:.9rem; }
+    footer .links { display:flex; flex-wrap:wrap; justify-content:center; gap:6px 16px; margin-bottom:10px; }
+    footer .links a { color:var(--azul); text-decoration:none; }
+    footer p { margin:4px 0; }
+
+    /* ---- Reportagem de Economia ---- */
+    .eco { --eco:#087e8b; }
+    #garrett { --eco:#b3365a; }
+    .eco .linha-fina { color:var(--suave); font-size:1.08rem; }
+    .eco .destaque-eco { background:#f1f6f7; background:color-mix(in srgb,var(--eco) 8%,#fff); border-left:4px solid var(--eco); padding:1rem 1.1rem; border-radius:10px; margin:1.2rem 0; }
+    .eco .resumo-eco { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:10px; margin:1rem 0 1.5rem; }
+    .eco .indicador { background:#fff; border:1px solid var(--linha); border-radius:12px; padding:12px; }
+    .eco .indicador strong { display:block; font-size:1.45rem; color:var(--eco-t,#06666f); }
+    #garrett { --eco-t:#b3365a; } #mundo-ocde { --eco:#6a3fb5; --eco-t:#6a3fb5; }
+    .eco .indicador small { color:var(--suave); }
+    .eco .galeria-economia { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; margin:1.2rem 0; }
+    .eco .galeria-economia figure { margin:0; }
+    .eco .galeria-economia img, .eco .galeria-economia .img-var { height:240px; width:100%; object-fit:cover; border-radius:14px; }
+    .eco .galeria-economia .img-var { background-size:cover; background-position:center; background-color:var(--linha); }
+    .eco .grafico { background:#fff; border:1px solid var(--linha); border-radius:14px; padding:1rem; margin:1.2rem 0; }
+    .eco .grafico h2 { margin-top:0; }
+    .eco .barra-linha { display:grid; grid-template-columns:52px 1fr 52px; gap:10px; align-items:center; margin:13px 0; }
+    .eco .trilho { height:18px; background:#e8edf2; border-radius:99px; overflow:hidden; }
+    .eco .barra { height:100%; background:var(--eco); border-radius:99px; }
+    .eco .valor { font-weight:700; text-align:right; font-variant-numeric:tabular-nums; }
+    .eco .tabela-wrap { overflow-x:auto; }
+    .eco .tabela-eco { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.94rem; }
+    .eco .tabela-eco caption { text-align:left; font-weight:700; padding-bottom:6px; }
+    .eco .tabela-eco th, .eco .tabela-eco td { padding:9px 8px; border-bottom:1px solid var(--linha); text-align:left; }
+    .eco .tabela-eco th { background:#edf4f5; }
+    .eco .fontes-eco { font-size:.92rem; }
+    .eco .fontes-eco li { margin:.45rem 0; }
+
+    /* ---- Prévia Liverpool x FC Porto ---- */
+    .desp{--surface:#fff;--line:#e4e0da;--muted:#6a6560;--red:#c8102e;--blue:#003e86}
+    .desp .match{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1rem;margin:0 0 1.5rem;text-align:center}
+    .desp .teams{display:flex;align-items:center;justify-content:center;gap:1rem;font-size:clamp(1.2rem,5vw,1.8rem);font-weight:700}
+    .desp .teams .l{color:var(--red)} .desp .teams .p{color:var(--blue)}
+    .desp .teams .x{color:var(--muted);font-weight:400;font-size:1rem}
+    .desp .info{margin:.8rem 0 0;color:var(--muted);font-size:.95rem}
+    .desp .bar{display:flex;height:2.2rem;border-radius:6px;overflow:hidden;font-weight:600;font-size:.85rem;color:#fff}
+    .desp .bar span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+    .desp .bar .a{background:var(--red);width:62.5%} .desp .bar .b{background:#6b675f;width:20.4%} .desp .bar .c{background:var(--blue);width:17.1%}
+    .desp .legend{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin:.4rem 0 0}
+    .desp ul.form{list-style:none;padding:0;margin:0;font-size:.97rem}
+    .desp ul.form li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+    .desp ul.form .r{font-weight:700;white-space:nowrap}
+    .desp .w{color:#17803f} .desp .d{color:var(--muted)} .desp .lo{color:var(--red)}
+    .desp aside.dest-lv{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:1rem 1.2rem;margin:0 0 1.5rem}
+    .desp aside.dest-lv h2{margin:0 0 .5rem;font-size:1.1rem}
+    .desp aside.dest-lv ul{margin:0;padding-left:1.2rem;font-size:.97rem;line-height:1.6}
+    .desp .note{color:var(--muted);font-size:.9rem;margin-top:2rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="marca"><a href="#">Notícias Webne</a></div>
+    <p>As últimas notícias para si</p>
+  </header>
+
+  <!-- ============ PÁGINA INICIAL ============ -->
+  <div class="home">
+    <nav aria-label="Secções do site">
+      <a class="n1" href="#">Início</a>
+      <a class="n2" href="#portugal">Portugal</a>
+      <a class="n3" href="#desporto">Desporto</a>
+      <a class="n4" href="#economia">Economia</a>
+      <a class="n5" href="#mundo">Mundo</a>
+      <a class="n6" href="#cultura">Cultura</a>
+    </nav>
+
+    <main>
+      <h1 class="sr-only">Notícias Webne: últimas notícias de Portugal e do mundo</h1>
+
+      <section id="portugal" aria-labelledby="h-portugal">
+        <h2 id="h-portugal">Portugal</h2>
+        <div class="grelha">
+          <article class="noticia grande">
+            <div class="foto" role="img" aria-label="Costa com farol e onda (imagem ilustrativa)" style="--img:var(--foto-costa)"></div>
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#galiza">Buscas reforçadas na Galiza por três portugueses desaparecidos</a></h3>
+              <p>O dispositivo foi reforçado com um navio da Guarda Costeira, depois da queda de uma avioneta ao largo de Oia, em Pontevedra.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="desporto" aria-labelledby="h-desporto">
+        <h2 id="h-desporto">Desporto</h2>
+        <div class="grelha">
+          <article class="noticia grande">
+            <div class="foto" role="img" aria-label="Frente de água de Liverpool com o Royal Liver Building" style="--img:var(--foto-liverpool)"></div>
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#liverpool">FC Porto vence em Anfield: Liverpool 1-2 FC Porto na Champions League</a></h3>
+              <p>Wirtz abriu o marcador, mas Pepe e Borja Sainz, aos 89 minutos, deram a vitória aos dragões.</p>
+            </div>
+          </article>
+          <article class="noticia">
+            <div class="foto" role="img" aria-label="Emblema do Real Madrid numa camisola azul (imagem ilustrativa)" style="--img:var(--foto-madrid)"></div>
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#madrid">Real Madrid vence em Londres: Arsenal 2-4 com dois golos de Mbappé</a></h3>
+              <p>Quatro golos na primeira parte chegaram aos madridistas para vencer em casa do Arsenal.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="economia" aria-labelledby="h-economia">
+        <h2 id="h-economia">Economia</h2>
+        <div class="grelha">
+          <article class="noticia grande">
+            <div class="foto" role="img" aria-label="Telhados de Lisboa com o rio ao fundo" style="--img:var(--foto-lisboa)"></div>
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#economia-portugal">Economia portuguesa mantém crescimento, mas enfrenta desafios no custo de vida</a></h3>
+              <p>A OCDE prevê um crescimento de 2,3% em 2026, com abrandamento em 2027. Energia, produtividade e custo de vida continuam no centro dos desafios.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="mundo" aria-labelledby="h-mundo">
+        <h2 id="h-mundo">Mundo</h2>
+        <div class="grelha">
+          <article class="noticia grande">
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#mundo-ocde">OCDE eleva previsão de crescimento mundial para 3,2% em 2026</a></h3>
+              <p>A organização prevê 3,3% em 2027 e 2028, mas a inflação volta a subir com os custos da energia e dos alimentos.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="cultura" aria-labelledby="h-cultura">
+        <h2 id="h-cultura">Cultura</h2>
+        <div class="grelha">
+          <article class="noticia grande">
+            <div class="foto" role="img" aria-label="Azulejos antigos azuis e brancos com motivos florais (imagem ilustrativa)" style="--img:var(--foto-azulejos)"></div>
+            <div class="texto">
+              <div class="data"><time datetime="2026-12-09">9 de dezembro de 2026</time></div>
+              <h3><a href="#garrett">Almeida Garrett morreu há 172 anos: o escritor que abriu caminho à prosa moderna portuguesa</a></h3>
+              <p>A 9 de dezembro de 1854 morria, em Lisboa, o autor de «Frei Luís de Sousa» e de «Viagens na Minha Terra».</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ============ NOTÍCIA: ECONOMIA DE PORTUGAL ============ -->
+  <article class="pagina eco" id="economia-portugal">
+    <a class="voltar" href="#economia">← Voltar à Economia</a>
+    <h1>Economia portuguesa mantém crescimento, mas enfrenta desafios no custo de vida</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time> · Análise económica</p>
+    <p class="linha-fina">A economia portuguesa deverá continuar a crescer nos próximos anos, embora a um ritmo moderado. A inflação, impulsionada pela energia, e a pressão sobre o custo de vida continuam a exigir atenção.</p>
+
+    <figure>
+      <img src="imagens/economia-bandeira-portugal.jpg" width="800" height="533" alt="Bandeira de Portugal hasteada contra um céu azul" decoding="async" style="max-height:440px;object-fit:cover;">
+      <figcaption>Bandeira de Portugal. Foto: Russell Butcher, Pexels.</figcaption>
+    </figure>
+
+    <div class="destaque-eco"><strong>Em resumo:</strong> a OCDE prevê que o Produto Interno Bruto (PIB) português cresça 2,3% em 2026, 1,8% em 2027 e 1,9% em 2028. São previsões, não resultados garantidos.</div>
+
+    <div class="resumo-eco" role="group" aria-label="Indicadores económicos previstos pela OCDE">
+      <div class="indicador"><span>PIB em 2026</span><strong>2,3%</strong><small>Previsão anual</small></div>
+      <div class="indicador"><span>PIB em 2027</span><strong>1,8%</strong><small>Previsão anual</small></div>
+      <div class="indicador"><span>PIB em 2028</span><strong>1,9%</strong><small>Previsão anual</small></div>
+      <div class="indicador"><span>Inflação em 2026</span><strong>3,2%</strong><small>Média anual prevista</small></div>
+    </div>
+
+    <h2>Como está a economia portuguesa?</h2>
+    <p>Segundo as previsões que a OCDE publicou a 4 de dezembro, o PIB de Portugal deverá crescer 2,3% em 2026. A inflação deverá fixar-se, em média, nos 3,2% este ano, reflexo do aumento dos custos da energia, e abrandar para cerca de 2% em 2028, à medida que as pressões externas sobre os preços diminuem.</p>
+    <p>A Comissão Europeia, na previsão de outono de 17 de novembro, também aponta para 2,3% em 2026. Descreve um desempenho robusto na primeira metade do ano e uma procura interna que compensou os choques externos. A OCDE prevê ainda que as exportações ganhem força à medida que a procura externa aumenta.</p>
+
+    <div class="galeria-economia">
+      <figure>
+        <div class="img-var" role="img" aria-label="Telhados de Lisboa com o rio ao fundo" style="background-image:var(--foto-lisboa)"></div>
+        <figcaption>Lisboa, centro de serviços e atividade económica. Foto: Alper Tufan, Pexels.</figcaption>
+      </figure>
+      <figure>
+        <img src="imagens/economia-porto.jpg" width="640" height="480" alt="Zona ribeirinha do Porto, com casas coloridas junto ao rio Douro" loading="lazy" decoding="async">
+        <figcaption>Porto, centro de comércio, turismo e atividade empresarial. Foto: Rafael Rodrigues, Pexels.</figcaption>
+      </figure>
+    </div>
+
+    <h2>O que mostram as previsões para 2027 e 2028?</h2>
+    <p>As perspetivas apontam para a continuidade do crescimento, mas sem uma aceleração forte. No cenário da OCDE, o PIB deverá crescer 1,8% em 2027 e 1,9% em 2028. A Comissão Europeia apresenta uma trajetória ligeiramente diferente: 1,9% em 2027 e 2,1% em 2028. A diferença reflete modelos e pressupostos distintos; ambas as instituições antecipam expansão económica.</p>
+
+    <div class="grafico" role="img" aria-label="Gráfico de barras com as previsões da OCDE para o crescimento do PIB: 2,3 por cento em 2026, 1,8 por cento em 2027 e 1,9 por cento em 2028">
+      <h2>Previsão de crescimento do PIB</h2>
+      <p class="upd">Variação anual prevista · OCDE, dezembro de 2026</p>
+      <div class="barra-linha"><strong>2026</strong><div class="trilho"><div class="barra" style="width:92%"></div></div><span class="valor">2,3%</span></div>
+      <div class="barra-linha"><strong>2027</strong><div class="trilho"><div class="barra" style="width:72%"></div></div><span class="valor">1,8%</span></div>
+      <div class="barra-linha"><strong>2028</strong><div class="trilho"><div class="barra" style="width:76%"></div></div><span class="valor">1,9%</span></div>
+      <small>Escala visual de 0% a 2,5%. Valores arredondados, apresentados como previsões.</small>
+    </div>
+
+    <div class="tabela-wrap">
+      <table class="tabela-eco">
+        <caption>Previsões económicas para Portugal: OCDE e Comissão Europeia</caption>
+        <thead><tr><th>Indicador</th><th>2026</th><th>2027</th><th>2028</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">PIB, OCDE</th><td>2,3%</td><td>1,8%</td><td>1,9%</td></tr>
+          <tr><th scope="row">PIB, Comissão Europeia</th><td>2,3%</td><td>1,9%</td><td>2,1%</td></tr>
+          <tr><th scope="row">Inflação, OCDE</th><td>3,2%</td><td>n/d</td><td>cerca de 2%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Os principais desafios</h2>
+    <p>A energia é o principal fator de pressão sobre os preços em 2026. Se os preços internacionais se mantiverem elevados, os custos de produção e de transporte poderão continuar a refletir-se nos preços pagos pelos consumidores, o que pesa no rendimento das famílias.</p>
+    <p>Outro desafio é aumentar a produtividade. O Conselho das Finanças Públicas sublinha que a sustentabilidade do crescimento dependerá cada vez mais de ganhos de produtividade, e menos de mais emprego e de fluxos excecionais de fundos europeus. A Comissão Europeia indica que o crescimento deverá abrandar em 2027 por causa da redução do investimento público, associada ao fim do Plano de Recuperação e Resiliência (PRR).</p>
+    <p>A habitação e a qualificação estão entre as áreas que a OCDE, no estudo económico sobre Portugal divulgado em janeiro, aponta como importantes para reforçar a economia e o nível de vida, a par da eficiência da despesa pública.</p>
+
+    <h2>O que pode acontecer nos próximos anos?</h2>
+    <p>O cenário central das instituições internacionais é de crescimento moderado e de inflação a abrandar até 2028. Isso poderá criar condições mais favoráveis para as famílias e para as empresas, mas não significa que os preços voltem aos níveis anteriores nem que todas as pessoas sintam a melhoria da mesma maneira.</p>
+    <p>O resultado dependerá da evolução dos preços da energia, do comércio internacional, do investimento e da capacidade de aumentar a produtividade. Por isso, os números devem ser acompanhados ao longo do tempo e revistos quando forem publicados novos dados.</p>
+
+    <figure class="retrato">
+      <img src="imagens/economia-euro.jpg" width="280" height="420" alt="Notas de euro junto de passaportes" loading="lazy" decoding="async">
+      <figcaption>Imagem ilustrativa. Foto: Marta Branco, Pexels.</figcaption>
+    </figure>
+
+    <div class="destaque-eco"><strong>Conclusão:</strong> Portugal tem perspetivas de crescimento, mas o desafio será transformar esse crescimento em melhores condições de vida, com preços mais estáveis, empregos qualificados e empresas mais competitivas.</div>
+
+    <h2>Fontes e metodologia</h2>
+    <p>Este artigo foi redigido pela Redação Notícias Webne, com formulação própria, a partir de documentos institucionais. As previsões podem ser revistas pelas entidades responsáveis.</p>
+    <ul class="fontes-eco">
+      <li><a href="https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/portugal_1631f633.html" target="_blank" rel="noopener noreferrer">OCDE: Economic Outlook, volume 2026, número 2, capítulo Portugal (4 de dezembro de 2026)</a>.</li>
+      <li><a href="https://commission.europa.eu/news-and-media/news/autumn-economic-forecast-continued-growth-amid-higher-inflation-2026-11-17_en" target="_blank" rel="noopener noreferrer">Comissão Europeia: previsões económicas de outono de 2026 (17 de novembro de 2026)</a>.</li>
+      <li><a href="https://www.oecd.org/en/about/news/press-releases/2026/01/improving-public-spending-efficiency-skills-and-housing-policies-would-boost-portugal-s-economy-and-living-standards.html" target="_blank" rel="noopener noreferrer">OCDE: Estudo Económico de Portugal (janeiro de 2026), habitação, qualificações e despesa pública</a>.</li>
+      <li><a href="https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-07-2026_peo_2026-2030_atu_en.pdf" target="_blank" rel="noopener noreferrer">Conselho das Finanças Públicas: relatório 07/2026</a>.</li>
+    </ul>
+    <p class="upd">Atualizado a 9 de dezembro de 2026.</p>
+  </article>
+
+  <!-- ============ NOTÍCIA: MUNDO (OCDE) ============ -->
+  <article class="pagina eco" id="mundo-ocde">
+    <a class="voltar" href="#mundo">← Voltar a Mundo</a>
+    <h1>OCDE eleva previsão de crescimento mundial para 3,2% em 2026</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time> · Economia mundial</p>
+    <p class="linha-fina">A economia mundial resiste aos choques, mas os preços da energia empurram a inflação para cima e as margens de segurança diminuem.</p>
+
+    <div class="destaque-eco"><strong>Em resumo:</strong> a OCDE prevê que a economia mundial cresça 3,2% em 2026 e 3,3% em 2027 e 2028, depois de 3,4% em 2025. São previsões, não resultados garantidos.</div>
+
+    <div class="resumo-eco" role="group" aria-label="Previsões da OCDE para o crescimento em 2026">
+      <div class="indicador"><span>Mundo</span><strong>3,2%</strong><small>PIB em 2026</small></div>
+      <div class="indicador"><span>Estados Unidos</span><strong>2,5%</strong><small>PIB em 2026</small></div>
+      <div class="indicador"><span>Zona euro</span><strong>1,0%</strong><small>PIB em 2026</small></div>
+      <div class="indicador"><span>China</span><strong>4,6%</strong><small>PIB em 2026</small></div>
+    </div>
+
+    <h2>O que diz a OCDE?</h2>
+    <p>A Organização para a Cooperação e Desenvolvimento Económico (OCDE) apresentou a 4 de dezembro, em Paris, as suas novas previsões económicas. O crescimento mundial deverá ser de 3,2% em 2026 e de 3,3% em cada um dos dois anos seguintes. Para 2026, isto significa uma revisão em alta de 0,4 pontos percentuais face à previsão de junho; para 2027, a revisão é de 0,2 pontos.</p>
+    <p>O secretário-geral da organização, Mathias Cormann, resumiu o panorama dizendo que as perspetivas de crescimento melhoraram, mas que os riscos continuam a ser significativos.</p>
+
+    <h2>Como crescem as grandes economias?</h2>
+    <div class="tabela-wrap">
+      <table class="tabela-eco">
+        <caption>Previsões de crescimento do PIB, OCDE (dezembro de 2026)</caption>
+        <thead><tr><th>Economia</th><th>2026</th><th>2027</th><th>2028</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Mundo</th><td>3,2%</td><td>3,3%</td><td>3,3%</td></tr>
+          <tr><th scope="row">Estados Unidos</th><td>2,5%</td><td>2,4%</td><td>2,2%</td></tr>
+          <tr><th scope="row">Zona euro</th><td>1,0%</td><td>1,1%</td><td>1,3%</td></tr>
+          <tr><th scope="row">China</th><td>4,6%</td><td>4,3%</td><td>4,1%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>A inflação volta a subir</h2>
+    <p>Nas economias do G20, a inflação média anual deverá subir de 3,4% em 2025 para 3,9% em 2026, com o aumento dos custos da energia e dos alimentos. A OCDE prevê que abrande para 3,7% em 2027 e para 2,8% em 2028, à medida que essas pressões diminuem e que as taxas de juro mais altas travam a procura.</p>
+    <p>Para os Estados Unidos, a organização espera que a política monetária se torne ligeiramente mais restritiva, para fazer baixar a inflação de forma duradoura, com alguma descida dos juros em 2028, quando a inflação deverá regressar ao objetivo de 2%.</p>
+
+    <h2>E Portugal?</h2>
+    <p>Nas mesmas previsões, a OCDE projeta para Portugal um crescimento de 2,3% em 2026, acima dos 1,0% previstos para a zona euro. Pode ler mais na nossa <a href="#economia-portugal">análise à economia portuguesa</a>.</p>
+
+    <h2>Fontes e metodologia</h2>
+    <p>Este artigo foi redigido pela Redação Notícias Webne, com formulação própria, a partir de documentos institucionais e de reportagem de imprensa. As previsões podem ser revistas pelas entidades responsáveis.</p>
+    <ul class="fontes-eco">
+      <li><a href="https://oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank" rel="noopener noreferrer">OCDE: comunicado do Economic Outlook, dezembro de 2026</a>.</li>
+      <li><a href="https://www.oecd.org/en/about/news/speech-statements/2026/12/launch-of-the-oecd-economic-outlook-remarks-by-oecd-secretary-general-mathias-cormann.html" target="_blank" rel="noopener noreferrer">OCDE: intervenção do secretário-geral no lançamento do Economic Outlook (4 de dezembro de 2026)</a>.</li>
+      <li><a href="https://euronews.com/2026/12/04/oecd-raises-2026-global-gdp-growth-forecast-to-32-despite-energy-shock" target="_blank" rel="noopener noreferrer">Euronews: OCDE eleva a previsão de crescimento mundial (4 de dezembro de 2026)</a>.</li>
+    </ul>
+    <p class="upd">Atualizado a 9 de dezembro de 2026.</p>
+  </article>
+
+  <!-- ============ NOTÍCIA: CULTURA (ALMEIDA GARRETT) ============ -->
+  <article class="pagina eco" id="garrett">
+    <a class="voltar" href="#cultura">← Voltar a Cultura</a>
+    <h1>Almeida Garrett morreu há 172 anos: o escritor que abriu caminho à prosa moderna portuguesa</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time> · Efeméride</p>
+    <p class="linha-fina">A 9 de dezembro de 1854 morreu, em Lisboa, uma das maiores figuras do romantismo português. Escritor, dramaturgo e político, deixou obras que ainda hoje são referência da literatura em língua portuguesa.</p>
+
+    <figure>
+      <div class="fig-img" role="img" aria-label="Azulejos antigos azuis e brancos com motivos florais, alguns danificados pelo tempo" style="background-image:var(--foto-azulejos)"></div>
+      <figcaption>Imagem ilustrativa: azulejos antigos, património cultural português. Foto: Dominika Gregus, Pexels.</figcaption>
+    </figure>
+
+    <div class="destaque-eco"><strong>Em resumo:</strong> Almeida Garrett (1799-1854) morreu em sua casa, na atual Rua Saraiva de Carvalho, em Campo de Ourique, Lisboa. É autor de «Frei Luís de Sousa» e de «Viagens na Minha Terra».</div>
+
+    <h2>Uma vida entre a escrita e a política</h2>
+    <p>João Baptista da Silva Leitão de Almeida Garrett nasceu a 4 de fevereiro de 1799. Foi poeta, dramaturgo, romancista e jornalista, mas também teve uma intensa atividade política: combateu o absolutismo e foi deputado, par do reino e ministro.</p>
+    <p>Segundo estudos sobre o período, a introdução do romantismo em Portugal costuma ser associada ao poema «Camões», publicado por volta de 1825. Garrett é considerado, por isso, um dos fundadores desse movimento no país.</p>
+
+    <h2>O teatro nacional</h2>
+    <p>A partir de 1838, Garrett dedicou-se à criação de um repertório dramático nacional, com peças como «Um Auto de Gil Vicente», «D. Filipa de Vilhena» e «O Alfageme de Santarém». «Frei Luís de Sousa», de 1843, é considerada uma das maiores peças portuguesas do século XIX.</p>
+
+    <h2>«Viagens na Minha Terra»</h2>
+    <p>Uma excursão a Santarém, em julho de 1843, deu origem a «Viagens na Minha Terra». O texto saiu em folhetim na Revista Universal Lisbonense, em 1845, e foi publicado em volume em 1846. A crítica considera que, com este livro, começa a prosa moderna em Portugal.</p>
+    <p>Na poesia, é muito lembrado pela coletânea «Folhas Caídas», de 1853.</p>
+
+    <div class="tabela-wrap">
+      <table class="tabela-eco">
+        <caption>Algumas obras de Almeida Garrett</caption>
+        <thead><tr><th>Obra</th><th>Género</th><th>Ano</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Camões</th><td>Poema</td><td>cerca de 1825</td></tr>
+          <tr><th scope="row">Frei Luís de Sousa</th><td>Teatro</td><td>1843</td></tr>
+          <tr><th scope="row">O Arco de Sant'Ana</th><td>Romance histórico</td><td>1845</td></tr>
+          <tr><th scope="row">Viagens na Minha Terra</th><td>Prosa</td><td>1846</td></tr>
+          <tr><th scope="row">Folhas Caídas</th><td>Poesia</td><td>1853</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure>
+      <img src="imagens/cultura-padrao-descobrimentos.jpg" width="800" height="534" alt="Relevo do Padrão dos Descobrimentos, em Lisboa, com figuras esculpidas em pedra clara contra um céu azul" loading="lazy" decoding="async">
+      <figcaption>Imagem ilustrativa: o Padrão dos Descobrimentos, em Lisboa, cidade onde Garrett morreu. Foto: Gryziu, Pexels.</figcaption>
+    </figure>
+
+    <h2>Fontes e metodologia</h2>
+    <p>Este artigo foi redigido pela Redação Notícias Webne, com formulação própria, a partir de obras de referência e de imprensa. As datas das obras podem variar ligeiramente entre fontes.</p>
+    <ul class="fontes-eco">
+      <li><a href="https://ptjornal.com/9-dezembro-morre-almeida-garrett-simbolo-do-romantismo-portugues-12832" target="_blank" rel="noopener noreferrer">PT Jornal: 9 de dezembro, morre Almeida Garrett</a>.</li>
+      <li><a href="https://www.infopedia.pt/%24almeida-garrett" target="_blank" rel="noopener noreferrer">Infopédia: Almeida Garrett</a>.</li>
+      <li><a href="https://www.britannica.com/EBchecked/topic/226178/Joao-Baptista-da-Silva-Leitao-de-Almeida-Garrett-viscount-de-Almeida-Garrett" target="_blank" rel="noopener noreferrer">Encyclopaedia Britannica: Almeida Garrett</a>.</li>
+      <li><a href="https://www.todamateria.com.br/almeida-garrett/" target="_blank" rel="noopener noreferrer">Toda Matéria: Almeida Garrett</a>.</li>
+    </ul>
+    <p class="upd">Atualizado a 9 de dezembro de 2026.</p>
+  </article>
+
+  <!-- ============ NOTÍCIA: GALIZA ============ -->
+  <article class="pagina" id="galiza">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Buscas reforçadas na Galiza por três portugueses desaparecidos</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
+
+    <figure>
+      <div class="fig-img" role="img" aria-label="Costa com farol e uma onda a rebentar" style="background-image:var(--foto-costa)"></div>
+      <figcaption>Imagem ilustrativa. Foto: Tino Rischawy, Unsplash.</figcaption>
+    </figure>
+
+    <p>O dispositivo de buscas pelos três portugueses desaparecidos desde domingo ao largo da Galiza foi reforçado esta quarta-feira com um navio da Guarda Costeira.</p>
+
+    <p>A aeronave descolou do Aeródromo da Maia no domingo, num voo privado de recreio, com um piloto e dois passageiros. O plano era voar até perto de Vigo e regressar à Maia. No regresso, perto das 13h00, desapareceu do radar. Os destroços foram localizados a oito quilómetros da costa de Oia, em Pontevedra.</p>
+
+    <p>Na terça-feira surgiram novos destroços, a cerca de 2 km da costa. O último sinal emitido pela aeronave tinha sido registado a 4 km da costa, o que levou as autoridades espanholas a alterar o perímetro das buscas. As operações decorrem por ar, mar e terra, com meios espanhóis e o apoio de um helicóptero da Força Aérea Portuguesa.</p>
+
+    <figure>
+      <div class="fig-img" role="img" aria-label="Costa e mar ao entardecer, com ondas a chegar à praia" style="background-image:var(--foto-mar)"></div>
+      <figcaption>Imagem ilustrativa. Foto: Eduardo Fernandez, Unsplash.</figcaption>
+    </figure>
+
+    <p>Familiares e responsáveis da escola de aviação Nortávia continuam na Galiza a acompanhar as operações. O Ministério dos Negócios Estrangeiros está em contacto com a Proteção Civil da Galiza e continua a acompanhar a situação.</p>
+
+    <p class="upd">Notícia em atualização. Fontes: reportagens da RTP, Observador, Correio da Manhã e Diário de Notícias, consultadas a 9 de dezembro de 2026.</p>
+  </article>
+
+  <!-- ============ NOTÍCIA: LIVERPOOL x FC PORTO ============ -->
+  <article class="pagina desp" id="liverpool">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>FC Porto vence em Anfield: Liverpool 1-2 FC Porto na Champions League</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
+
+    <figure>
+      <div class="fig-img" role="img" aria-label="Edifício Royal Liver Building e a frente de água de Liverpool ao entardecer" style="background-image:var(--foto-liverpool)"></div>
+      <figcaption>A frente de água de Liverpool, com o Royal Liver Building. Foto: Mylo Kaye, Unsplash.</figcaption>
+    </figure>
+
+    <div class="match" role="group" aria-label="Resultado final">
+      <div class="teams"><span class="l">Liverpool</span><span class="x">1 - 2</span><span class="p">FC Porto</span></div>
+      <p class="info">Resultado final · Anfield, quarta-feira, 9 de dezembro · Champions League</p>
+    </div>
+
+    <aside class="dest-lv" aria-labelledby="destaques-lv-titulo">
+      <h2 id="destaques-lv-titulo">Resumo do jogo</h2>
+      <ul>
+        <li>60': Florian Wirtz abre o marcador para o Liverpool, com assistência de Bradley Barcola.</li>
+        <li>80': Pepe empata para o FC Porto.</li>
+        <li>89': Borja Sainz, que tinha entrado aos 85 minutos, marca o golo da vitória.</li>
+        <li>O Liverpool somou a segunda derrota seguida, depois do 3-0 em casa do Chelsea.</li>
+      </ul>
+    </aside>
+
+    <p>O FC Porto venceu esta quarta-feira em Anfield por 2-1, num jogo da fase de liga da Champions League decidido já nos minutos finais. O Liverpool, favorito antes do apito inicial, não conseguiu segurar a vantagem e voltou a perder depois do desaire de sábado frente ao Chelsea.</p>
+
+    <h2>Como foi o jogo</h2>
+    <p>A primeira parte terminou 0-0. O Liverpool abriu o marcador aos 60 minutos, por Florian Wirtz, num remate após assistência de Bradley Barcola. A resposta do FC Porto chegou aos 80 minutos, com um golo de Pepe, e o 2-1 surgiu aos 89, por Borja Sainz, que tinha entrado em campo apenas quatro minutos antes, no lugar do próprio Pepe.</p>
+
+    <figure>
+      <img src="imagens/liverpool-adeptos.jpg" width="800" height="533" alt="Adeptos do Liverpool com bandeiras vermelhas e fumo nas ruas da cidade" loading="lazy" decoding="async">
+      <figcaption>Adeptos do Liverpool enchem as ruas da cidade numa festa. Foto: Fleur, Unsplash.</figcaption>
+    </figure>
+
+    <h2>Os números</h2>
+    <p>O Liverpool teve mais bola e mais remates, mas o FC Porto foi mais eficaz na hora de finalizar.</p>
+    <ul class="form" aria-label="Estatísticas do jogo">
+      <li><span>Posse de bola</span><span class="r">55% - 45%</span></li>
+      <li><span>Remates (total)</span><span class="r">16 - 12</span></li>
+      <li><span>Remates enquadrados</span><span class="r">5 - 3</span></li>
+      <li><span>Cantos</span><span class="r">8 - 3</span></li>
+      <li><span>Cartões amarelos</span><span class="r">3 - 4</span></li>
+    </ul>
+    <p class="upd">Liverpool - FC Porto.</p>
+
+    <h2>O que diziam as probabilidades</h2>
+    <p>Antes do jogo, os modelos de probabilidade consultados davam vantagem ao Liverpool: 62,5% de hipóteses de vitória, contra 17,1% do FC Porto e 20,4% de empate. O resultado final foi o contrário do favorito.</p>
+    <div class="bar" role="img" aria-label="Probabilidades antes do jogo: Liverpool 62,5%, empate 20,4%, FC Porto 17,1%">
+      <span class="a">62,5%</span><span class="b">20,4%</span><span class="c">17,1%</span>
+    </div>
+    <div class="legend"><span>Liverpool</span><span>Empate</span><span>FC Porto</span></div>
+
+    <h2>O momento do Liverpool</h2>
+    <p>Na liga inglesa, a semana começou bem, com vitória por 2-1 sobre o Sunderland, mas continuou mal: derrota por 3-0 em casa do Chelsea no sábado e, agora, a derrota em casa com o Porto. Na Champions, a vitória por 3-0 no campo do Club Brugge tinha seguido o desaire por 3-2 em Istambul frente ao Fenerbahçe.</p>
+
+    <ul class="form" aria-label="Resultados do Liverpool antes do jogo">
+      <li><span>Chelsea x Liverpool (Premier League)</span><span class="r lo">3-0</span></li>
+      <li><span>Liverpool x Sunderland (Premier League)</span><span class="r w">2-1</span></li>
+      <li><span>Everton x Liverpool (Premier League)</span><span class="r d">1-1</span></li>
+      <li><span>Club Brugge x Liverpool (Champions League)</span><span class="r w">0-3</span></li>
+      <li><span>Fenerbahçe x Liverpool (Champions League)</span><span class="r lo">3-2</span></li>
+    </ul>
+
+    <figure>
+      <img src="imagens/liverpool-liver-bird.jpg" width="800" height="533" alt="Emblema do Liver Bird nos portões de Anfield" loading="lazy" decoding="async">
+      <figcaption>O Liver Bird, símbolo do clube, nos portões de Anfield. Foto: Alexander David, Unsplash.</figcaption>
+    </figure>
+
+    <h2>O momento do FC Porto</h2>
+    <p>Os dragões chegaram a Anfield depois de um empate 2-2 em casa do Santa Clara, na Liga Portugal, e de uma vitória por 2-0 sobre o Sporting uma semana antes. Na Champions, a jornada anterior tinha trazido um triunfo por 1-0 no terreno do Feyenoord.</p>
+
+    <ul class="form" aria-label="Resultados do FC Porto antes do jogo">
+      <li><span>Santa Clara x FC Porto (Liga Portugal)</span><span class="r d">2-2</span></li>
+      <li><span>FC Porto x Sporting (Liga Portugal)</span><span class="r w">2-0</span></li>
+      <li><span>Feyenoord x FC Porto (Champions League)</span><span class="r w">0-1</span></li>
+      <li><span>FC Porto x SC Paredes (Taça de Portugal)</span><span class="r d">1-1 (3-1 nos penáltis)</span></li>
+      <li><span>FC Porto x Nápoles (Champions League)</span><span class="r w">4-1</span></li>
+    </ul>
+
+    <h2>O que vem a seguir</h2>
+    <p>O Liverpool volta à Premier League no sábado, 12 de dezembro, para receber o Leeds United em Anfield, e joga na Taça da Liga inglesa frente ao Bournemouth a 16 de dezembro. Na Champions, a próxima visita é a Itália, a 19 de janeiro, para defrontar o Inter de Milão. O FC Porto recebe o Estrela da Amadora no domingo, 13 de dezembro, pela Liga Portugal, e joga em Leiria, para a Taça de Portugal, a 17 de dezembro.</p>
+
+    <figure>
+      <img src="imagens/liverpool-docas.jpg" width="800" height="389" alt="Docas de Liverpool com o Museu de Liverpool e edifícios modernos refletidos na água" loading="lazy" decoding="async">
+      <figcaption>As docas de Liverpool, com o Museu de Liverpool à esquerda. Foto: Atanas Paskalev, Unsplash.</figcaption>
+    </figure>
+
+    <p class="note">Resultado, marcadores e estatísticas confirmados a 9 de dezembro de 2026, após o final do jogo. As probabilidades são anteriores ao jogo.</p>
+  </article>
+
+  <!-- ============ NOTÍCIA: ARSENAL x REAL MADRID ============ -->
+  <article class="pagina desp" id="madrid">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Real Madrid vence em Londres: Arsenal 2-4 com dois golos de Mbappé</h1>
+    <p class="upd">Por Redação Notícias Webne · <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
+
+    <figure>
+      <div class="fig-img" role="img" aria-label="Emblema do Real Madrid numa camisola azul escura" style="background-image:var(--foto-madrid)"></div>
+      <figcaption>Imagem ilustrativa, não é do jogo. Foto: Simonreza, Pexels.</figcaption>
+    </figure>
+
+    <div class="match" role="group" aria-label="Resultado final">
+      <div class="teams"><span class="l">Arsenal</span><span class="x">2 - 4</span><span class="p">Real Madrid</span></div>
+      <p class="info">Resultado final · Londres, quarta-feira, 9 de dezembro · Champions League</p>
+    </div>
+
+    <aside class="dest-lv" aria-labelledby="destaques-rm-titulo">
+      <h2 id="destaques-rm-titulo">Resumo do jogo</h2>
+      <ul>
+        <li>2': Kylian Mbappé abre o marcador, com assistência de Yan Diomande.</li>
+        <li>4': Diomande faz o 0-2, a passe de Eduardo Camavinga.</li>
+        <li>13': Martin Ødegaard reduz para o Arsenal.</li>
+        <li>19': Mbappé volta a marcar, com passe de Federico Valverde.</li>
+        <li>38': Viktor Gyökeres, de cabeça, faz o 2-3.</li>
+        <li>45+3': Jude Bellingham fecha a contagem, a passe de Dean Huijsen.</li>
+      </ul>
+    </aside>
+
+    <p>O Real Madrid venceu esta quarta-feira em casa do Arsenal por 4-2, num jogo da fase de liga da Champions League em que todos os golos surgiram na primeira parte. Kylian Mbappé foi o nome da noite, com dois golos.</p>
+
+    <h2>Um arranque fulminante</h2>
+    <p>Os madridistas marcaram logo aos 2 minutos, por Mbappé, e ampliaram aos 4, por Yan Diomande. O Arsenal respondeu aos 13 minutos, com um remate de Martin Ødegaard, a passe de Myles Lewis-Skelly, mas Mbappé voltou a marcar aos 19, depois de assistência de Federico Valverde.</p>
+    <p>Antes do intervalo, Viktor Gyökeres reduziu de cabeça, aos 38 minutos, a cruzamento de Declan Rice. Mas já nos descontos da primeira parte, aos 45+3, Jude Bellingham fez o 4-2. Na segunda parte não houve golos.</p>
+
+    <figure>
+      <img src="imagens/real-madrid-estadio-obras.jpg" width="800" height="532" alt="Estádio de futebol com bancadas azuis e relvado verde, com gruas e estruturas de obras" loading="lazy" decoding="async">
+      <figcaption>Estádio do Real Madrid em obras de remodelação. Imagem ilustrativa, não é do jogo. Foto: Zekai Zhu, Pexels.</figcaption>
+    </figure>
+
+    <h2>Os números</h2>
+    <p>O Arsenal teve mais remates e mais cantos, mas o Real Madrid foi mais certeiro: enquadrou mais remates com bastantes menos tentativas.</p>
+    <ul class="form" aria-label="Estatísticas do jogo">
+      <li><span>Posse de bola</span><span class="r">51% - 49%</span></li>
+      <li><span>Remates (total)</span><span class="r">15 - 10</span></li>
+      <li><span>Remates enquadrados</span><span class="r">3 - 5</span></li>
+      <li><span>Cantos</span><span class="r">9 - 4</span></li>
+      <li><span>Cartões amarelos</span><span class="r">3 - 2</span></li>
+    </ul>
+    <p class="upd">Arsenal - Real Madrid.</p>
+
+    <h2>Os outros jogos da noite</h2>
+    <p>Na mesma jornada, o FC Porto venceu em Anfield, <a href="#liverpool">como contámos aqui</a>. Estes foram os restantes resultados de quarta-feira:</p>
+    <ul class="form" aria-label="Resultados de quarta-feira">
+      <li><span>Borussia Dortmund x Inter de Milão</span><span class="r">2-1</span></li>
+      <li><span>Lens x Bodø/Glimt</span><span class="r">4-0</span></li>
+      <li><span>Estugarda x Lille</span><span class="r">0-1</span></li>
+      <li><span>PSV x Atlético de Madrid</span><span class="r">1-1</span></li>
+      <li><span>LASK x Fenerbahçe</span><span class="r">2-2</span></li>
+      <li><span>Betis x Como</span><span class="r">0-0</span></li>
+      <li><span>Slovan Bratislava x Shakhtar Donetsk</span><span class="r">0-3</span></li>
+    </ul>
+
+    <figure>
+      <img src="imagens/futebol-lance.jpg" width="800" height="450" alt="Jogador de equipamento preto a controlar a bola entre três adversários de camisola branca, com o árbitro ao fundo" loading="lazy" decoding="async">
+      <figcaption>Imagem ilustrativa de um lance de futebol, não é de nenhum dos jogos referidos. Foto: Franco Monsalvo, Pexels.</figcaption>
+    </figure>
+
+
+    <h2>Os resultados de terça-feira</h2>
+    <p>Na véspera, o Sporting empatou 0-0 em Roma e o Barcelona venceu o Manchester City por 2-1. O Bayern de Munique perdeu em casa com o Slavia de Praga por 3-5.</p>
+    <ul class="form" aria-label="Resultados de terça-feira">
+      <li><span>Roma x Sporting</span><span class="r">0-0</span></li>
+      <li><span>Barcelona x Manchester City</span><span class="r">2-1</span></li>
+      <li><span>Bayern de Munique x Slavia de Praga</span><span class="r">3-5</span></li>
+      <li><span>Aston Villa x Paris Saint-Germain</span><span class="r">1-1</span></li>
+      <li><span>Manchester United x RB Leipzig</span><span class="r">1-1</span></li>
+      <li><span>Nápoles x Club Brugge</span><span class="r">2-1</span></li>
+    </ul>
+
+    <figure class="retrato">
+      <img src="imagens/bayern-estadio.jpg" width="444" height="620" alt="Vista das bancadas cheias de um estádio de futebol vermelho, com o relvado e jogadores ao fundo" loading="lazy" decoding="async">
+      <figcaption>Jogo no estádio do Bayern de Munique. Imagem ilustrativa, não é do encontro com o Slavia de Praga. Foto: Khoa Danh Nguyen, Pexels.</figcaption>
+    </figure>
+
+
+    <h2>O que vem a seguir</h2>
+    <p>A próxima jornada da Champions joga-se a 19 e 20 de janeiro. O Real Madrid recebe o LASK a 19 de janeiro, e o Arsenal visita o Betis no dia 20.</p>
+
+    <figure class="retrato">
+      <img src="imagens/real-madrid-estadio-dia-de-jogo.jpg" width="413" height="620" alt="Vista aérea do estádio do Real Madrid em dia de jogo, com bancadas azuis, relvado verde e jogadores a aquecer" loading="lazy" decoding="async">
+      <figcaption>O estádio do Real Madrid em dia de jogo. Imagem ilustrativa, não é do encontro em Londres. Foto: Mikkel Kvist, Pexels.</figcaption>
+    </figure>
+
+
+    <figure class="retrato">
+      <img src="imagens/real-madrid-adepto.jpg" width="420" height="560" alt="Homem com a camisola azul do Real Madrid, de pé em frente a uma parede vermelha" loading="lazy" decoding="async">
+      <figcaption>Adepto com a camisola do clube. Imagem ilustrativa. Foto: Franklin Nwokoma, Pexels.</figcaption>
+    </figure>
+
+    <p class="note">Resultados, marcadores e estatísticas confirmados a 9 de dezembro de 2026, após o final dos jogos.</p>
+  </article>
+
+  <!-- ============ SOBRE NÓS ============ -->
+  <section class="pagina" id="sobre">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Sobre nós</h1>
+    <p>O <strong>Notícias Webne</strong> é um portal de notícias online dedicado a levar informação clara, atualizada e fiável aos nossos leitores.</p>
+    <h2>A nossa missão</h2>
+    <p>Informar com responsabilidade, de forma acessível e sem sensacionalismo, ajudando as pessoas a compreender os factos que afetam o seu dia a dia.</p>
+    <h2>O que encontra aqui</h2>
+    <ul>
+      <li>Notícias de atualidade em Portugal e no mundo.</li>
+      <li>Reportagens e prévias de eventos desportivos.</li>
+      <li>Conteúdo organizado por secção e fácil de ler no telemóvel.</li>
+    </ul>
+    <h2>Os nossos princípios</h2>
+    <ul>
+      <li><strong>Veracidade:</strong> verificamos as informações antes de publicar.</li>
+      <li><strong>Transparência:</strong> indicamos as fontes sempre que possível e identificamos as imagens ilustrativas.</li>
+      <li><strong>Correção:</strong> os erros são corrigidos assim que identificados. Se encontrar algum, escreva-nos.</li>
+      <li><strong>Independência:</strong> o conteúdo editorial não é influenciado por anunciantes.</li>
+    </ul>
+    <h2>Publicidade</h2>
+    <p>O site é mantido com a exibição de anúncios, como os do Google AdSense. Os anúncios são sempre distinguíveis do conteúdo editorial e permitem-nos continuar a produzir conteúdo gratuito. Pode saber mais na nossa <a href="#privacidade">Política de Privacidade</a>.</p>
+    <h2>Fale connosco</h2>
+    <p>Sugestões, correções ou pautas: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a>. Veja também a página de <a href="#contacto">Contacto</a>.</p>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="pagina" id="contacto">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Contacto</h1>
+    <p>Tem uma sugestão, um pedido de correção ou quer propor uma parceria? Escolha o canal que preferir. Respondemos assim que possível.</p>
+    <div class="botoes">
+      <a class="email" href="mailto:desmaelpedro@gmail.com">Enviar e-mail</a>
+      <a class="whatsapp" href="https://wa.me/258857466140" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <p>E-mail: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
+  </section>
+
+  <!-- ============ POLÍTICA DE PRIVACIDADE ============ -->
+  <section class="pagina" id="privacidade">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Política de Privacidade</h1>
+    <p class="upd">Última atualização: 9 de dezembro de 2026</p>
+    <p>Esta Política de Privacidade explica como o <strong>Notícias Webne</strong> (https://noticiaswebne.com) recolhe, usa e protege as informações dos visitantes, em conformidade com a legislação aplicável de proteção de dados pessoais, incluindo o Regulamento Geral sobre a Proteção de Dados (RGPD).</p>
+
+    <h2>1. Responsável pelo tratamento</h2>
+    <p>Notícias Webne. Contacto para questões de privacidade: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a>.</p>
+
+    <h2>2. Informações que recolhemos</h2>
+    <p>Não exigimos registo para ler o nosso conteúdo. Podemos recolher:</p>
+    <ul>
+      <li><strong>Dados fornecidos por si:</strong> nome e e-mail, quando nos contacta.</li>
+      <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo, páginas visitadas, data e hora de acesso e origem do acesso.</li>
+    </ul>
+    <p>O assistente do site funciona inteiramente no seu navegador: as perguntas que escreve não são enviadas para os nossos servidores.</p>
+
+    <h2>3. Como usamos as informações</h2>
+    <ul>
+      <li>Responder a mensagens e pedidos.</li>
+      <li>Melhorar o conteúdo, o desempenho e a segurança do site.</li>
+      <li>Gerar estatísticas de audiência, caso utilizemos ferramentas de análise.</li>
+      <li>Exibir anúncios.</li>
+    </ul>
+
+    <h2>4. Cookies</h2>
+    <p>Cookies são pequenos ficheiros guardados no seu dispositivo. Usamos cookies, próprios e de terceiros, para lembrar preferências, analisar o tráfego e exibir publicidade. Pode bloquear ou apagar cookies nas definições do navegador, mas algumas funções do site podem ser afetadas.</p>
+
+    <h2>5. Publicidade e Google AdSense</h2>
+    <p>Utilizamos o Google AdSense para exibir anúncios. Fornecedores externos, incluindo o Google, usam cookies para apresentar anúncios com base nas suas visitas anteriores a este e a outros sites. O uso de cookies de publicidade permite ao Google e aos seus parceiros apresentar anúncios com base nas suas visitas a este e/ou a outros sites na Internet.</p>
+    <ul>
+      <li>Pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Definições de anúncios do Google</a>.</li>
+      <li>Pode também optar por não receber publicidade personalizada de outros fornecedores em <a href="https://www.aboutads.info" target="_blank" rel="noopener">aboutads.info</a> ou, na Europa, em <a href="https://www.youronlinechoices.eu" target="_blank" rel="noopener">youronlinechoices.eu</a>.</li>
+      <li>Saiba como o Google usa dados de sites parceiros em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</li>
+    </ul>
+    <p>Se se encontra no Espaço Económico Europeu, no Reino Unido ou na Suíça, os cookies e identificadores usados para publicidade personalizada só são utilizados depois de dar o seu consentimento, através da mensagem de consentimento apresentada no site. Pode alterar ou retirar o consentimento a qualquer momento.</p>
+
+    <h2>6. Links para outros sites</h2>
+    <p>O nosso conteúdo pode conter links para sites de terceiros. Não somos responsáveis pelas práticas de privacidade desses sites e recomendamos a leitura das respetivas políticas.</p>
+
+    <h2>7. Partilha de dados</h2>
+    <p>Não vendemos os seus dados pessoais. Podemos partilhá-los apenas com prestadores de serviço necessários ao funcionamento do site (alojamento, análise e publicidade) ou quando exigido por lei.</p>
+
+    <h2>8. Conservação dos dados</h2>
+    <p>Conservamos os dados apenas pelo tempo necessário para as finalidades descritas ou para cumprir obrigações legais.</p>
+
+    <h2>9. Os seus direitos</h2>
+    <p>Pode solicitar a qualquer momento: confirmação de tratamento, acesso, retificação, apagamento ou portabilidade dos seus dados, limitação ou oposição ao tratamento, informações sobre partilha e retirada de consentimento. Tem ainda o direito de apresentar reclamação à autoridade de proteção de dados competente (em Portugal, a CNPD).</p>
+
+    <h2>10. Segurança</h2>
+    <p>Adotamos medidas técnicas razoáveis para proteger os seus dados, incluindo ligação segura via HTTPS. Nenhum método de transmissão pela Internet é totalmente seguro.</p>
+
+    <h2>11. Crianças</h2>
+    <p>O nosso site não se destina a menores de 13 anos e não recolhemos intencionalmente dados de crianças.</p>
+
+    <h2>12. Alterações a esta política</h2>
+    <p>Podemos atualizar esta política periodicamente. A data da última atualização estará sempre no topo desta página.</p>
+
+    <h2>13. Contacto</h2>
+    <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
+  </section>
+
+  <!-- ============ TERMOS DE USO ============ -->
+  <section class="pagina" id="termos">
+    <a class="voltar" href="#">← Voltar ao início</a>
+    <h1>Termos de Uso</h1>
+    <p class="upd">Última atualização: 9 de dezembro de 2026</p>
+    <p>Ao aceder ao <strong>Notícias Webne</strong> (https://noticiaswebne.com), concorda com os termos abaixo. Se não concordar, pedimos que não utilize o site.</p>
+    <h2>1. Uso do site</h2>
+    <p>O site destina-se à leitura de notícias e informações de caráter geral. Compromete-se a usá-lo de forma lícita, sem prejudicar o funcionamento do site ou o acesso de outros utilizadores.</p>
+    <h2>2. Propriedade intelectual</h2>
+    <p>Textos, logótipos e demais conteúdos próprios do site são protegidos por direitos de autor. É proibida a reprodução total ou parcial sem autorização prévia, exceto citações breves com indicação da fonte e link para a matéria original. As fotografias identificadas com crédito pertencem aos respetivos autores e são utilizadas ao abrigo das licenças do Unsplash e do Pexels.</p>
+    <h2>3. Precisão das informações</h2>
+    <p>Procuramos publicar informações corretas e atualizadas, mas não garantimos que o conteúdo esteja livre de erros ou omissões. O conteúdo tem caráter informativo e não substitui aconselhamento profissional (jurídico, médico, financeiro, etc.).</p>
+    <h2>4. Links externos</h2>
+    <p>O site pode conter links para páginas de terceiros. Não controlamos nem somos responsáveis pelo conteúdo ou pelas políticas desses sites.</p>
+    <h2>5. Publicidade</h2>
+    <p>O site exibe anúncios de terceiros, como o Google AdSense. Não nos responsabilizamos pelo conteúdo dos anúncios nem por transações realizadas com os anunciantes. É proibido clicar nos anúncios de forma artificial ou incentivar terceiros a fazê-lo.</p>
+    <h2>6. Limitação de responsabilidade</h2>
+    <p>O Notícias Webne não se responsabiliza por danos diretos ou indiretos decorrentes do uso do site ou da impossibilidade de o utilizar, incluindo interrupções, falhas técnicas ou decisões tomadas com base no conteúdo publicado.</p>
+    <h2>7. Privacidade</h2>
+    <p>O tratamento de dados pessoais está descrito na nossa <a href="#privacidade">Política de Privacidade</a>.</p>
+    <h2>8. Correções e remoção de conteúdo</h2>
+    <p>Se identificar um erro ou considerar que algum conteúdo viola direitos, contacte-nos para analisarmos e corrigirmos ou removermos o material.</p>
+    <h2>9. Alterações aos termos</h2>
+    <p>Podemos alterar estes termos a qualquer momento. O uso continuado do site após as mudanças significa que aceita a versão atualizada.</p>
+    <h2>10. Legislação aplicável</h2>
+    <p>Estes termos são regidos pela legislação aplicável no país do responsável pelo site. Eventuais conflitos serão resolvidos no foro competente do local do responsável pelo site.</p>
+    <h2>11. Contacto</h2>
+    <p><a href="mailto:desmaelpedro@gmail.com">desmaelpedro@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="#sobre">Sobre nós</a>
+      <a href="#privacidade">Política de Privacidade</a>
+      <a href="#termos">Termos de uso</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <p>© 2026 Notícias Webne. Todos os direitos reservados.</p>
+    <p>Fotografias: Unsplash e Pexels, com créditos indicados em cada legenda.</p>
+  </footer>
+
+<script>
+/* Título da página acompanha a secção aberta */
+(function () {
+  var BASE = "Notícias Webne";
+  var T = {
+    "economia-portugal": "Economia portuguesa mantém crescimento, mas enfrenta desafios no custo de vida | " + BASE,
+    "mundo-ocde": "OCDE eleva previsão de crescimento mundial para 3,2% em 2026 | " + BASE,
+    garrett: "Almeida Garrett morreu há 172 anos | " + BASE,
+    galiza: "Buscas reforçadas na Galiza por três portugueses desaparecidos | " + BASE,
+    liverpool: "FC Porto vence em Anfield: Liverpool 1-2 FC Porto | " + BASE,
+    madrid: "Arsenal 2-4 Real Madrid: Mbappé marca dois golos em Londres | " + BASE,
+    sobre: "Sobre nós | " + BASE,
+    contacto: "Contacto | " + BASE,
+    privacidade: "Política de Privacidade | " + BASE,
+    termos: "Termos de Uso | " + BASE
+  };
+  var HOME = document.title;
+  function upd() { document.title = T[location.hash.slice(1)] || HOME; }
+  window.addEventListener("hashchange", upd);
+  upd();
+})();
+</script>
+
+<!-- ============ ASSISTENTE (FAQ, funciona só no navegador) ============ -->
+<script>
+(function () {
+  var EMAIL = "desmaelpedro@gmail.com";
+  var WHATS = "https://wa.me/258857466140";
+
+  var FAQ = [
+    { k: ["contacto","contato","contactar","falar","telefone","email","e-mail","whatsapp","numero"],
+      a: "Pode falar connosco por e-mail ou WhatsApp. Respondemos assim que possível.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL], ["Falar no WhatsApp", WHATS], ["Página de contacto", "#contacto"]] },
+    { k: ["anunciar","anuncio","publicidade","publicitar","parceria","patrocinio","patrocinar"],
+      a: "Para anunciar ou propor uma parceria, envie-nos uma mensagem com os detalhes da sua proposta.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL + "?subject=Publicidade"], ["WhatsApp", WHATS]] },
+    { k: ["enviar noticia","sugerir","sugestao","pauta","denuncia","tenho uma noticia","informacao para publicar"],
+      a: "Tem uma notícia ou sugestão? Envie-nos o assunto, os factos e, se tiver, fotos ou links. Analisamos tudo antes de publicar.",
+      l: [["Enviar e-mail", "mailto:" + EMAIL + "?subject=Sugestão de notícia"], ["WhatsApp", WHATS]] },
+    { k: ["erro","corrigir","correcao","errado","incorreto","desatualizado","retificar"],
+      a: "Obrigado por avisar. Diga-nos qual é a notícia e o que está errado, para corrigirmos o mais depressa possível.",
+      l: [["Reportar erro", "mailto:" + EMAIL + "?subject=Correção de notícia"]] },
+    { k: ["remover","apagar","retirar","eliminar conteudo","direitos de autor","copyright","imagem minha"],
+      a: "Se acha que algum conteúdo viola os seus direitos ou deve ser removido, contacte-nos indicando o link da página. Analisamos o pedido.",
+      l: [["Enviar pedido", "mailto:" + EMAIL + "?subject=Pedido de remoção"], ["Termos de uso", "#termos"]] },
+    { k: ["privacidade","dados","cookies","cookie","rgpd","protecao"],
+      a: "Explicamos que dados recolhemos, como usamos cookies e anúncios, e quais são os seus direitos na nossa Política de Privacidade.",
+      l: [["Política de Privacidade", "#privacidade"]] },
+    { k: ["termos","condicoes","regras","utilizacao","copiar","reproduzir","partilhar conteudo"],
+      a: "Os conteúdos do site estão protegidos por direitos de autor. Pode citar trechos curtos com indicação da fonte e link para a notícia original. Os detalhes estão nos Termos de uso.",
+      l: [["Termos de uso", "#termos"]] },
+    { k: ["sobre","quem somos","quem sao","missao","equipa","site"],
+      a: "O Notícias Webne é um portal de notícias que procura informar com clareza e responsabilidade, sem sensacionalismo.",
+      l: [["Sobre nós", "#sobre"]] },
+    { k: ["categoria","seccao","secao","desporto","portugal","economia","mundo","cultura","noticias","futebol"],
+      a: "Publicamos notícias nas secções Portugal, Desporto, Economia, Mundo e Cultura. Pode navegar pelo menu no topo da página inicial.",
+      l: [["Portugal", "#portugal"], ["Desporto", "#desporto"], ["Economia", "#economia"], ["Mundo", "#mundo"], ["Cultura", "#cultura"]] },
+    { k: ["ola","oi","bom dia","boa tarde","boa noite","ajuda","ajudar"],
+      a: "Olá! Sou o assistente do Notícias Webne. Escolha uma opção abaixo ou escreva a sua pergunta.",
+      l: [], w: 0.4 },
+    { k: ["obrigado","obrigada","valeu","agradeco"],
+      a: "De nada! Se precisar de mais alguma coisa, estou por aqui.",
+      l: [], w: 0.4 }
+  ];
+
+  var CHIPS = [
+    ["Contactar", "contacto"],
+    ["Anunciar no site", "anunciar"],
+    ["Enviar notícia", "enviar noticia"],
+    ["Reportar erro", "erro"],
+    ["Privacidade", "privacidade"]
+  ];
+
+  function norm(s) {
+    return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9@\.\- ]/g, " ");
+  }
+
+  /* Palavras curtas só contam quando aparecem isoladas ("oi" não deve acertar em "noite") */
+  function find(q) {
+    var n = " " + norm(q) + " ", best = null, score = 0;
+    FAQ.forEach(function (item) {
+      var s = 0;
+      item.k.forEach(function (w) {
+        var nw = norm(w);
+        var hit = nw.length <= 4 ? n.indexOf(" " + nw + " ") !== -1 : n.indexOf(nw) !== -1;
+        if (hit) s += nw.length;
+      });
+      s = s * (item.w || 1);
+      if (s > score) { score = s; best = item; }
+    });
+    return best;
+  }
+
+  var css = "\
+#wa-btn{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:900;width:58px;height:58px;border-radius:50%;border:0;background:#1f4fd8;color:#fff;font-size:26px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}\
+#wa-btn:focus-visible,#wa-send:focus-visible,#wa-in:focus-visible,#wa-x:focus-visible,#wa-chips button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}\
+#wa-box{position:fixed;right:12px;left:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:900;max-width:380px;margin-right:auto;height:min(520px,70vh);display:none;flex-direction:column;background:#fff;color:#16202e;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.3);overflow:hidden;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}\
+#wa-box.open{display:flex}\
+#wa-head{background:#1f4fd8;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;font-weight:600}\
+#wa-x{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}\
+#wa-msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f6f7fb}\
+.wa-m{max-width:85%;padding:10px 13px;border-radius:16px;word-wrap:break-word}\
+.wa-bot{background:#fff;align-self:flex-start;border:1px solid #e4e8f0}\
+.wa-me{background:#1f4fd8;color:#fff;align-self:flex-end}\
+.wa-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}\
+.wa-links a{background:#188040;color:#fff;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:600}\
+#wa-chips{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#f6f7fb;border-top:1px solid #e4e8f0}\
+#wa-chips button{flex:none;border:1px solid #1f4fd8;background:#fff;color:#1f4fd8;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}\
+#wa-form{display:flex;gap:8px;padding:10px;border-top:1px solid #e4e8f0;background:#fff}\
+#wa-in{flex:1;border:1px solid #cfd6e2;border-radius:999px;padding:10px 14px;font-size:16px;background:#fff;color:#16202e}\
+#wa-send{border:0;background:#1f4fd8;color:#fff;border-radius:999px;padding:0 16px;font-weight:600;cursor:pointer}";
+
+  function el(tag, cls, txt) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (txt) e.textContent = txt;
+    return e;
+  }
+
+  function init() {
+    var st = el("style"); st.textContent = css; document.head.appendChild(st);
+
+    var btn = el("button"); btn.id = "wa-btn"; btn.type = "button";
+    btn.setAttribute("aria-label", "Abrir assistente"); btn.setAttribute("aria-expanded", "false"); btn.textContent = "💬";
+
+    var box = el("div"); box.id = "wa-box";
+    box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Assistente do Notícias Webne");
+
+    var head = el("div"); head.id = "wa-head";
+    head.appendChild(el("span", "", "Assistente Webne"));
+    var x = el("button"); x.id = "wa-x"; x.type = "button"; x.setAttribute("aria-label", "Fechar"); x.textContent = "✕";
+    head.appendChild(x);
+
+    var msgs = el("div"); msgs.id = "wa-msgs"; msgs.setAttribute("aria-live", "polite");
+    var chips = el("div"); chips.id = "wa-chips";
+
+    var form = el("form"); form.id = "wa-form";
+    var inp = el("input"); inp.id = "wa-in"; inp.type = "text"; inp.placeholder = "Escreva a sua pergunta…";
+    inp.setAttribute("aria-label", "Pergunta"); inp.autocomplete = "off";
+    var send = el("button", "", "Enviar"); send.id = "wa-send"; send.type = "submit";
+    form.appendChild(inp); form.appendChild(send);
+
+    box.appendChild(head); box.appendChild(msgs); box.appendChild(chips); box.appendChild(form);
+    document.body.appendChild(btn); document.body.appendChild(box);
+
+    function add(txt, who, links) {
+      var m = el("div", "wa-m " + (who === "me" ? "wa-me" : "wa-bot"));
+      m.appendChild(el("div", "", txt));
+      if (links && links.length) {
+        var w = el("div", "wa-links");
+        links.forEach(function (l) {
+          var a = el("a", "", l[0]); a.href = l[1];
+          if (/^https?:/.test(l[1])) { a.target = "_blank"; a.rel = "noopener"; }
+          else if (l[1].charAt(0) === "#") { a.addEventListener("click", function () { toggle(false); }); }
+          w.appendChild(a);
+        });
+        m.appendChild(w);
+      }
+      msgs.appendChild(m);
+      msgs.scrollTop = msgs.scrollHeight;
+    }
+
+    function ask(q) {
+      q = q.trim(); if (!q) return;
+      add(q, "me");
+      var r = find(q);
+      setTimeout(function () {
+        if (r) add(r.a, "bot", r.l);
+        else add("Não encontrei uma resposta para isso. Fale diretamente connosco e ajudamos.", "bot",
+          [["Enviar e-mail", "mailto:" + EMAIL], ["WhatsApp", WHATS]]);
+      }, 250);
+    }
+
+    CHIPS.forEach(function (c) {
+      var b = el("button", "", c[0]); b.type = "button";
+      b.onclick = function () { ask(c[1]); };
+      chips.appendChild(b);
+    });
+
+    var started = false;
+    function toggle(open) {
+      box.classList.toggle("open", open);
+      btn.style.display = open ? "none" : "block";
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open && !started) {
+        started = true;
+        add("Olá! 👋 Sou o assistente do Notícias Webne. Como posso ajudar?", "bot");
+      }
+      if (open) inp.focus(); else btn.focus();
+    }
+    btn.onclick = function () { toggle(true); };
+    x.onclick = function () { toggle(false); };
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && box.classList.contains("open")) toggle(false); });
+    form.onsubmit = function (e) { e.preventDefault(); var v = inp.value; inp.value = ""; ask(v); };
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
+</script>
+</body>
+</html>
