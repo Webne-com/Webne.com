@@ -18,6 +18,7 @@ LIMITE = 6
 API_COMMONS = 'https://commons.wikimedia.org/w/api.php'
 LICENCAS_ACEITES = {'cc-by-4.0', 'cc-by-sa-4.0', 'cc-by-3.0',
                     'cc-by-sa-3.0', 'cc0', 'public domain mark', 'pdm'}
+EXCLUIR_IMAGENS = ('map', 'electoral', 'election results', 'diagram', 'chart', 'flag', 'logo', 'coat of arms', 'locator', 'blank', 'svg', 'infographic')
 STOPWORDS = set('about after again against amid among around before being between could first from have into more over says since their there these those through under where which while world years today latest news live with this that were what when will would your para pelas pelos sobre entre desde ainda estão foram mundo notícia notícias'.split())
 
 
@@ -62,6 +63,28 @@ def termos(texto):
             if p not in STOPWORDS]
 
 
+def traduzir_titulo(titulo, fonte):
+    """Traduz títulos ingleses; mantém o original se o serviço falhar.
+
+    MyMemory é um serviço externo, sujeito a limites e às suas condições.
+    """
+    if fonte == 'RTP Notícias':
+        return titulo
+    try:
+        parametros = urllib.parse.urlencode({
+            'q': titulo[:450], 'langpair': 'en|pt-PT'
+        })
+        resposta = json.loads(obter('https://api.mymemory.translated.net/get?' + parametros))
+        traducao = limpar((resposta.get('responseData') or {}).get('translatedText'))
+        if (resposta.get('responseStatus') == 200 and traducao
+                and 'MYMEMORY WARNING' not in traducao.upper()
+                and len(traducao) >= 8):
+            return traducao
+    except Exception as erro:
+        print(f'Tradução indisponível: {erro}')
+    return titulo
+
+
 def procurar_foto_autorizada(titulo):
     """Procura imagens relacionadas ao tema, nunca afirma retratar o evento.
 
@@ -89,6 +112,8 @@ def procurar_foto_autorizada(titulo):
             for pagina in paginas:
                 nome = limpar(pagina.get('title', '')).casefold()
                 info = (pagina.get('imageinfo') or [{}])[0]
+                if any(excluido in nome for excluido in EXCLUIR_IMAGENS):
+                    continue
                 if info.get('mime') not in ('image/jpeg', 'image/png', 'image/webp'):
                     continue
                 meta = info.get('extmetadata') or {}
@@ -106,7 +131,7 @@ def procurar_foto_autorizada(titulo):
                     continue
                 encontrados = [p for p in palavras if p in nome]
                 # Não usar imagens sem um assunto reconhecível no título.
-                if not encontrados:
+                if len(set(encontrados)) < 2:
                     continue
                 # Nomes muito genéricos não bastam para ligar uma foto ao tema.
                 if len(encontrados) == 1 and len(encontrados[0]) < 6:
@@ -133,7 +158,7 @@ def criar_secao(noticias):
     partes = ['<section id="mundo" aria-labelledby="h-mundo">',
               '<h2 id="h-mundo">Mundo</h2>', '<div class="grelha">']
     for i, noticia in enumerate(noticias):
-        titulo = escapar(noticia['titulo'])
+        titulo = escapar(noticia.get('titulo_pt') or noticia['titulo'])
         link = escapar(noticia['link'])
         fonte = escapar(noticia['fonte'])
         data = noticia['data']
@@ -182,6 +207,8 @@ def atualizar():
         if len(selecionadas) == LIMITE:
             break
     for noticia in selecionadas:
+        noticia['titulo_pt'] = traduzir_titulo(noticia['titulo'], noticia['fonte'])
+        print(f'Título em português: {noticia["titulo_pt"][:65]}')
         noticia['foto'] = procurar_foto_autorizada(noticia['titulo'])
         print(f'Fotografia para {noticia["titulo"][:55]}: ' +
               ('ilustrativa autorizada' if noticia['foto'] else 'não encontrada'))
