@@ -24,3 +24,14 @@ jobs:
       - name: Atualizar noticias
         run: python scripts/atualizar_desporto.py
         
+
+      - name: Guardar noticias atualizadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar noticias de Desporto"
+            git push
+          fi
+          
