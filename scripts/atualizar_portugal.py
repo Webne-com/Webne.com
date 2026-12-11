@@ -201,46 +201,49 @@ def atualizar():
         encoding="utf-8"
     )
 
-    # Localizar a secao Portugal
-    # independentemente da ordem dos atributos.
-
-    padrao = (
-        r'(<section\b[^>]*\bid=["\']portugal["\'][^>]*>)'
-        r'.*?'
-        r'(</section\s*>)'
-    )
-
-    resultado = re.search(
-        padrao,
-        conteudo,
-        re.DOTALL | re.IGNORECASE
-    )
-
-    if not resultado:
-        print(
-            "ERRO: Secao Portugal nao encontrada."
+    # Encontrar uma unica secao Portugal e confirmar os seus limites.
+    aberturas = list(re.finditer(
+        r"<section\b[^>]*\bid\s*=\s*[\"\']portugal[\"\'][^>]*>",
+        conteudo, re.IGNORECASE
+    ))
+    if len(aberturas) != 1:
+        raise RuntimeError(
+            f"Esperada uma secao Portugal; encontradas {len(aberturas)}. "
+            "index.html preservado."
         )
-        print(
-            "Verifique se index.html contem "
-            '<section id="portugal">'
-        )
-        return
+
+    abertura = aberturas[0]
+    # O HTML atual usa secoes irmas (Portugal, Desporto, etc.).
+    # Nao editar se houver secoes aninhadas ou limites ambiguos.
+    fecho = re.search(r'</section\s*>', conteudo[abertura.end():], re.I)
+    if fecho is None:
+        raise RuntimeError("Fecho da secao Portugal nao encontrado.")
+    fim = abertura.end() + fecho.end()
+    interior = conteudo[abertura.end():abertura.end() + fecho.start()]
+    if re.search(r'<section\b', interior, re.I):
+        raise RuntimeError("Secao aninhada em Portugal; edicao cancelada.")
+    if re.search(r"\bid\s*=\s*[\"\']desporto[\"\']", interior, re.I):
+        raise RuntimeError("Desporto dentro de Portugal; edicao cancelada.")
+    # O bloco seguinte deve ser outra secao ou o fim do conteudo principal.
+    depois = conteudo[fim:]
+    if not re.match(r'\s*(?:<section\b|</main\s*>)', depois, re.I):
+        raise RuntimeError("Estrutura apos Portugal inesperada; edicao cancelada.")
 
     artigos = criar_artigos(noticias)
 
     nova_secao = (
-        resultado.group(1)
+        abertura.group(0)
         + '\n<h2 id="h-portugal">Portugal</h2>'
         + '\n<div class="grelha">'
         + artigos
         + '\n</div>\n'
-        + resultado.group(2)
+        + '</section>'
     )
 
     novo_conteudo = (
-        conteudo[:resultado.start()]
+        conteudo[:abertura.start()]
         + nova_secao
-        + conteudo[resultado.end():]
+        + conteudo[fim:]
     )
 
     if novo_conteudo != conteudo:
@@ -259,4 +262,5 @@ def atualizar():
 
 if __name__ == "__main__":
     atualizar()
-            
+
+        
