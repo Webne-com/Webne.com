@@ -2,8 +2,8 @@
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
-import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+import xml.etree.ElementTree as ET
 import html
 import re
 
@@ -22,7 +22,7 @@ class LeitorHTML(HTMLParser):
             return
 
         dados = dict(attrs)
-        src = dados.get("src", "")
+        src = html.unescape(dados.get("src", ""))
 
         if src.startswith("https://"):
             self.imagens.append(src)
@@ -54,7 +54,9 @@ def obter_noticias():
 
     pedido = Request(
         RSS,
-        headers={"User-Agent": "NoticiasWebne/1.0"}
+        headers={
+            "User-Agent": "NoticiasWebne/1.0"
+        }
     )
 
     try:
@@ -67,9 +69,13 @@ def obter_noticias():
     for item in raiz.findall(".//item"):
         titulo = limpar(item.findtext("title"))
         link = limpar(item.findtext("link"))
-        descricao_html = item.findtext("description") or ""
+        descricao_html = (
+            item.findtext("description") or ""
+        )
 
-        imagem = imagem_da_descricao(descricao_html)
+        imagem = imagem_da_descricao(
+            descricao_html
+        )
 
         if not titulo or not imagem:
             continue
@@ -83,7 +89,11 @@ def obter_noticias():
         vistos.add(link)
 
         descricao = limpar(
-            re.sub(r"<[^>]+>", " ", descricao_html)
+            re.sub(
+                r"<[^>]+>",
+                " ",
+                descricao_html
+            )
         )
 
         noticias.append({
@@ -103,15 +113,22 @@ def criar_artigos(noticias):
     artigos = []
 
     for numero, noticia in enumerate(noticias):
-        titulo = html.escape(noticia["titulo"])
-        link = html.escape(
-            noticia["link"], quote=True
+        titulo = html.escape(
+            noticia["titulo"]
         )
+
+        link = html.escape(
+            noticia["link"],
+            quote=True
+        )
+
         descricao = html.escape(
             noticia["descricao"]
         )
+
         imagem = html.escape(
-            noticia["imagem"], quote=True
+            noticia["imagem"],
+            quote=True
         )
 
         destaque = numero == 0
@@ -127,21 +144,29 @@ def criar_artigos(noticias):
             if destaque else ""
         )
 
+        carregamento = (
+            "eager" if destaque else "lazy"
+        )
+
         artigos.append(f"""
         <article class="{classe}">
           <img
             src="{imagem}"
             alt="{titulo}"
-            loading="lazy"
+            loading="{carregamento}"
             decoding="async"
-            style="width:100%;
-                   aspect-ratio:16/9;
-                   object-fit:cover;
-                   display:block;
-                   border-radius:8px;">
+            style="
+              width:100%;
+              aspect-ratio:16/9;
+              object-fit:cover;
+              display:block;
+              border-radius:8px;
+            ">
           <div class="texto">
             {etiqueta}
-            <div class="data">RTP Notícias</div>
+            <div class="data">
+              RTP Notícias
+            </div>
             <h3>
               <a href="{link}"
                  target="_blank"
@@ -176,20 +201,30 @@ def atualizar():
         encoding="utf-8"
     )
 
+    # Localizar a secao Portugal
+    # independentemente da ordem dos atributos.
+
     padrao = (
-        r'(<section\s+id="portugal"\b[^>]*>)'
+        r'(<section\b[^>]*\bid=["\']portugal["\'][^>]*>)'
         r'.*?'
-        r'(</section>)'
+        r'(</section\s*>)'
     )
 
     resultado = re.search(
-        padrao, conteudo, re.DOTALL
+        padrao,
+        conteudo,
+        re.DOTALL | re.IGNORECASE
     )
 
     if not resultado:
-        raise RuntimeError(
-            "Secao Portugal nao encontrada"
+        print(
+            "ERRO: Secao Portugal nao encontrada."
         )
+        print(
+            "Verifique se index.html contem "
+            '<section id="portugal">'
+        )
+        return
 
     artigos = criar_artigos(noticias)
 
@@ -213,6 +248,7 @@ def atualizar():
             novo_conteudo,
             encoding="utf-8"
         )
+
         print(
             f"Portugal atualizado: "
             f"{len(noticias)} noticias com imagens."
@@ -223,4 +259,4 @@ def atualizar():
 
 if __name__ == "__main__":
     atualizar()
-    
+            
