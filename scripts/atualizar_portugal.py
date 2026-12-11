@@ -3,109 +3,106 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 import html
 import re
 
 SITE = Path("index.html")
-FONTES = ["https://www.rtp.pt/noticias/rss/pais"]
+RSS = "https://www.rtp.pt/noticias/rss/pais"
+LIMITE = 6
 
-NS = {
-    "media": "http://search.yahoo.com/mrss/"
-}
+
+class LeitorHTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.imagens = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() != "img":
+            return
+
+        dados = dict(attrs)
+        src = dados.get("src", "")
+
+        if src.startswith("https://"):
+            self.imagens.append(src)
+
 
 def limpar(texto):
     return re.sub(
-        r"\s+", " ", html.unescape(texto or "")
+        r"\s+", " ",
+        html.unescape(texto or "")
     ).strip()
 
-def url_seguro(url):
-    return urlparse(url).scheme == "https"
 
-def obter_imagem(item):
-    candidatos = []
+def imagem_da_descricao(descricao):
+    leitor = LeitorHTML()
+    leitor.feed(descricao or "")
 
-    for elemento in item.findall("enclosure"):
-        url = elemento.get("url", "")
-        tipo = elemento.get("type", "")
-        if tipo.startswith("image/") and url_seguro(url):
-            candidatos.append((
-                int(elemento.get("width", 0)),
-                url
-            ))
+    for imagem in leitor.imagens:
+        if "default_rtpnoticias" in imagem.lower():
+            continue
 
-    for elemento in item.findall(
-        "media:content", NS
-    ) + item.findall("media:thumbnail", NS):
-        url = elemento.get("url", "")
-        tipo = elemento.get("type", "")
-        if url_seguro(url) and (
-            not tipo or tipo.startswith("image/")
-        ):
-            largura = int(elemento.get("width", 0))
-            candidatos.append((largura, url))
+        return imagem
 
-    if not candidatos:
-        return ""
+    return ""
 
-    candidatos.sort(reverse=True)
-    return candidatos[0][1]
 
 def obter_noticias():
     noticias = []
     vistos = set()
 
-    for fonte in FONTES:
-        try:
-            pedido = Request(
-                fonte,
-                headers={
-                    "User-Agent": "NoticiasWebne/1.0"
-                }
-            )
+    pedido = Request(
+        RSS,
+        headers={"User-Agent": "NoticiasWebne/1.0"}
+    )
 
-            with urlopen(pedido, timeout=20) as resposta:
-                raiz = ET.fromstring(resposta.read())
+    try:
+        with urlopen(pedido, timeout=25) as resposta:
+            raiz = ET.fromstring(resposta.read())
+    except Exception as erro:
+        print("Erro ao consultar RTP:", erro)
+        return []
 
-            for item in raiz.findall(".//item"):
-                titulo = limpar(item.findtext("title"))
-                link = limpar(item.findtext("link"))
-                descricao = limpar(
-                    re.sub(
-                        r"<[^>]*>", "",
-                        item.findtext("description") or ""
-                    )
-                )
+    for item in raiz.findall(".//item"):
+        titulo = limpar(item.findtext("title"))
+        link = limpar(item.findtext("link"))
+        descricao_html = item.findtext("description") or ""
 
-                imagem = obter_imagem(item)
+        imagem = imagem_da_descricao(descricao_html)
 
-                if not titulo or not url_seguro(link):
-                    continue
+        if not titulo or not imagem:
+            continue
 
-                if not imagem or link in vistos:
-                    continue
+        if urlparse(link).scheme != "https":
+            continue
 
-                vistos.add(link)
+        if link in vistos:
+            continue
 
-                noticias.append({
-                    "titulo": titulo,
-                    "link": link,
-                    "descricao": descricao[:180],
-                    "imagem": imagem,
-                    "fonte": "RTP"
-                })
+        vistos.add(link)
 
-                if len(noticias) >= 6:
-                    break
+        descricao = limpar(
+            re.sub(r"<[^>]+>", " ", descricao_html)
+        )
 
-        except Exception as erro:
-            print("Erro ao consultar RSS:", erro)
+        noticias.append({
+            "titulo": titulo,
+            "link": link,
+            "descricao": descricao[:200],
+            "imagem": imagem
+        })
+
+        if len(noticias) >= LIMITE:
+            break
 
     return noticias
 
-def criar_artigos(noticias):
-    partes = []
 
-    for noticia in noticias:
+def criar_artigos(noticias):
+    artigos = []
+
+    for numero, noticia in enumerate(noticias):
         titulo = html.escape(noticia["titulo"])
         link = html.escape(
             noticia["link"], quote=True
@@ -116,24 +113,35 @@ def criar_artigos(noticias):
         imagem = html.escape(
             noticia["imagem"], quote=True
         )
-        fonte = html.escape(noticia["fonte"])
 
-        partes.append(f"""
-        <article class="noticia">
-          <div class="foto">
-            <img
-              src="{imagem}"
-              alt="{titulo}"
-              loading="lazy"
-              decoding="async"
-              style="width:100%;
-                     aspect-ratio:16/9;
-                     object-fit:cover;
-                     display:block;
-                     border-radius:8px;">
-          </div>
+        destaque = numero == 0
+
+        classe = (
+            "noticia grande"
+            if destaque else "noticia"
+        )
+
+        etiqueta = (
+            '<div class="destaque-etiqueta">'
+            'NOTÍCIA EM DESTAQUE</div>'
+            if destaque else ""
+        )
+
+        artigos.append(f"""
+        <article class="{classe}">
+          <img
+            src="{imagem}"
+            alt="{titulo}"
+            loading="lazy"
+            decoding="async"
+            style="width:100%;
+                   aspect-ratio:16/9;
+                   object-fit:cover;
+                   display:block;
+                   border-radius:8px;">
           <div class="texto">
-            <div class="data">{fonte}</div>
+            {etiqueta}
+            <div class="data">RTP Notícias</div>
             <h3>
               <a href="{link}"
                  target="_blank"
@@ -146,7 +154,8 @@ def criar_artigos(noticias):
         </article>
         """)
 
-    return "\n".join(partes)
+    return "\n".join(artigos)
+
 
 def atualizar():
     if not SITE.exists():
@@ -154,7 +163,6 @@ def atualizar():
             "index.html nao encontrado"
         )
 
-    conteudo = SITE.read_text(encoding="utf-8")
     noticias = obter_noticias()
 
     if not noticias:
@@ -163,6 +171,10 @@ def atualizar():
             "Site preservado."
         )
         return
+
+    conteudo = SITE.read_text(
+        encoding="utf-8"
+    )
 
     padrao = (
         r'(<section\s+id="portugal"\b[^>]*>)'
@@ -202,11 +214,13 @@ def atualizar():
             encoding="utf-8"
         )
         print(
-            "Portugal atualizado com imagens."
+            f"Portugal atualizado: "
+            f"{len(noticias)} noticias com imagens."
         )
     else:
         print("Sem alteracoes.")
 
+
 if __name__ == "__main__":
     atualizar()
-                    
+    
