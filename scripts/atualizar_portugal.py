@@ -9,41 +9,82 @@ import re
 SITE = Path("index.html")
 FONTES = ["https://www.rtp.pt/noticias/rss/pais"]
 
+NS = {
+    "media": "http://search.yahoo.com/mrss/"
+}
+
 def limpar(texto):
-    return re.sub(r"\s+", " ", html.unescape(texto or "")).strip()
+    return re.sub(
+        r"\s+", " ", html.unescape(texto or "")
+    ).strip()
+
+def url_seguro(url):
+    return urlparse(url).scheme == "https"
+
+def obter_imagem(item):
+    candidatos = []
+
+    for elemento in item.findall("enclosure"):
+        url = elemento.get("url", "")
+        tipo = elemento.get("type", "")
+        if tipo.startswith("image/") and url_seguro(url):
+            candidatos.append((
+                int(elemento.get("width", 0)),
+                url
+            ))
+
+    for elemento in item.findall(
+        "media:content", NS
+    ) + item.findall("media:thumbnail", NS):
+        url = elemento.get("url", "")
+        tipo = elemento.get("type", "")
+        if url_seguro(url) and (
+            not tipo or tipo.startswith("image/")
+        ):
+            largura = int(elemento.get("width", 0))
+            candidatos.append((largura, url))
+
+    if not candidatos:
+        return ""
+
+    candidatos.sort(reverse=True)
+    return candidatos[0][1]
 
 def obter_noticias():
     noticias = []
+    vistos = set()
 
     for fonte in FONTES:
         try:
             pedido = Request(
                 fonte,
-                headers={"User-Agent": "NoticiasWebne/1.0"}
+                headers={
+                    "User-Agent": "NoticiasWebne/1.0"
+                }
             )
+
             with urlopen(pedido, timeout=20) as resposta:
                 raiz = ET.fromstring(resposta.read())
 
-            for item in raiz.findall(".//item")[:8]:
+            for item in raiz.findall(".//item"):
                 titulo = limpar(item.findtext("title"))
                 link = limpar(item.findtext("link"))
-                descricao = limpar(item.findtext("description"))
+                descricao = limpar(
+                    re.sub(
+                        r"<[^>]*>", "",
+                        item.findtext("description") or ""
+                    )
+                )
 
-                if not titulo or urlparse(link).scheme not in ("http", "https"):
+                imagem = obter_imagem(item)
+
+                if not titulo or not url_seguro(link):
                     continue
 
-                imagem = ""
-                media = item.find("enclosure")
+                if not imagem or link in vistos:
+                    continue
 
-                if media is not None:
-                    url = media.get("url", "")
-                    tipo = media.get("type", "")
-                    if tipo.startswith("image/") and urlparse(url).scheme == "https":
-                        imagem = url
-
-                descricao = limpar(
-                    re.sub(r"<[^>]*>", "", descricao)
-                )
+                vistos.add(link)
 
                 noticias.append({
                     "titulo": titulo,
@@ -53,6 +94,9 @@ def obter_noticias():
                     "fonte": "RTP"
                 })
 
+                if len(noticias) >= 6:
+                    break
+
         except Exception as erro:
             print("Erro ao consultar RSS:", erro)
 
@@ -61,27 +105,42 @@ def obter_noticias():
 def criar_artigos(noticias):
     partes = []
 
-    for noticia in noticias[:6]:
+    for noticia in noticias:
         titulo = html.escape(noticia["titulo"])
-        link = html.escape(noticia["link"], quote=True)
-        descricao = html.escape(noticia["descricao"])
+        link = html.escape(
+            noticia["link"], quote=True
+        )
+        descricao = html.escape(
+            noticia["descricao"]
+        )
+        imagem = html.escape(
+            noticia["imagem"], quote=True
+        )
         fonte = html.escape(noticia["fonte"])
-        imagem = html.escape(noticia["imagem"], quote=True)
-
-        foto = ""
-        if imagem:
-            foto = (
-                f'<img src="{imagem}" alt="{titulo}" '
-                'loading="lazy" style="width:100%;height:auto;">'
-            )
 
         partes.append(f"""
         <article class="noticia">
-          {foto}
+          <div class="foto">
+            <img
+              src="{imagem}"
+              alt="{titulo}"
+              loading="lazy"
+              decoding="async"
+              style="width:100%;
+                     aspect-ratio:16/9;
+                     object-fit:cover;
+                     display:block;
+                     border-radius:8px;">
+          </div>
           <div class="texto">
             <div class="data">{fonte}</div>
-            <h3><a href="{link}" target="_blank"
-              rel="noopener noreferrer">{titulo}</a></h3>
+            <h3>
+              <a href="{link}"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                {titulo}
+              </a>
+            </h3>
             <p>{descricao}</p>
           </div>
         </article>
@@ -91,13 +150,18 @@ def criar_artigos(noticias):
 
 def atualizar():
     if not SITE.exists():
-        raise FileNotFoundError("index.html nao encontrado")
+        raise FileNotFoundError(
+            "index.html nao encontrado"
+        )
 
     conteudo = SITE.read_text(encoding="utf-8")
     noticias = obter_noticias()
 
     if not noticias:
-        print("Sem noticias. Site preservado.")
+        print(
+            "Sem noticias com imagens. "
+            "Site preservado."
+        )
         return
 
     padrao = (
@@ -106,10 +170,14 @@ def atualizar():
         r'(</section>)'
     )
 
-    resultado = re.search(padrao, conteudo, re.DOTALL)
+    resultado = re.search(
+        padrao, conteudo, re.DOTALL
+    )
 
     if not resultado:
-        raise RuntimeError("Secao Portugal nao encontrada")
+        raise RuntimeError(
+            "Secao Portugal nao encontrada"
+        )
 
     artigos = criar_artigos(noticias)
 
@@ -129,11 +197,16 @@ def atualizar():
     )
 
     if novo_conteudo != conteudo:
-        SITE.write_text(novo_conteudo, encoding="utf-8")
-        print("Portugal atualizado com sucesso.")
+        SITE.write_text(
+            novo_conteudo,
+            encoding="utf-8"
+        )
+        print(
+            "Portugal atualizado com imagens."
+        )
     else:
         print("Sem alteracoes.")
 
 if __name__ == "__main__":
     atualizar()
-  
+                    
