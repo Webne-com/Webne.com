@@ -85,69 +85,36 @@ def traduzir_titulo(titulo, fonte):
     return titulo
 
 
-def procurar_foto_autorizada(titulo):
-    """Procura imagens relacionadas ao tema, nunca afirma retratar o evento.
+# Fotografias aprovadas editorialmente, associadas ao URL exato da notícia.
+# Sem aprovação, a notícia aparece apenas com texto: evita fotos de pessoas erradas.
+# Para acrescentar uma fotografia, verificar manualmente no Wikimedia Commons
+# o assunto, autor, licença, página e URL da imagem antes de preencher.
+FOTOS_APROVADAS = {
+    # 'https://endereco-exato-da-noticia': {
+    #     'url': 'https://upload.wikimedia.org/.../fotografia.jpg',
+    #     'pagina': 'https://commons.wikimedia.org/wiki/File:...',
+    #     'autor': 'Nome do autor',
+    #     'licenca': 'cc-by-sa-4.0',
+    #     'licenca_url': 'https://creativecommons.org/licenses/by-sa/4.0/',
+    #     'assunto': 'Descrição fiel da fotografia',
+    # },
+}
 
-    Sem licença aberta verificável ou correspondência mínima, não usa imagem.
-    """
-    palavras = list(dict.fromkeys(termos(titulo)))
-    if not palavras:
+
+def procurar_foto_autorizada(noticia):
+    """Só usa fotografias verificadas para o URL exato da notícia."""
+    foto = FOTOS_APROVADAS.get(noticia['link'])
+    if not foto:
         return None
-    # Consultas progressivamente mais amplas. A segunda é apenas ilustrativa.
-    consultas = [' '.join(palavras[:4])]
-    if len(palavras) >= 2:
-        consultas.append(' '.join(palavras[:2]))
-    for consulta in dict.fromkeys(consultas):
-        parametros = {
-            'action': 'query', 'format': 'json', 'formatversion': '2',
-            'generator': 'search', 'gsrsearch': f'filetype:bitmap {consulta}',
-            'gsrnamespace': '6', 'gsrlimit': '15', 'prop': 'imageinfo',
-            'iiprop': 'url|extmetadata|mime', 'iiurlwidth': '900',
-        }
-        try:
-            url = API_COMMONS + '?' + urllib.parse.urlencode(parametros)
-            dados = json.loads(obter(url))
-            paginas = dados.get('query', {}).get('pages', [])
-            candidatos = []
-            for pagina in paginas:
-                nome = limpar(pagina.get('title', '')).casefold()
-                info = (pagina.get('imageinfo') or [{}])[0]
-                if any(excluido in nome for excluido in EXCLUIR_IMAGENS):
-                    continue
-                if info.get('mime') not in ('image/jpeg', 'image/png', 'image/webp'):
-                    continue
-                meta = info.get('extmetadata') or {}
-                codigo = limpar(meta.get('LicenseShortName')).casefold()
-                url_licenca = limpar(meta.get('LicenseUrl'))
-                # Confirmar licença por identificador exato, sem substring ambígua.
-                if codigo not in LICENCAS_ACEITES:
-                    continue
-                if codigo.startswith('cc-by') and not url_licenca.startswith('https://creativecommons.org/licenses/'):
-                    continue
-                imagem = info.get('thumburl') or info.get('url')
-                pagina_foto = info.get('descriptionurl')
-                if not (imagem and imagem.startswith('https://') and
-                        pagina_foto and pagina_foto.startswith('https://commons.wikimedia.org/')):
-                    continue
-                encontrados = [p for p in palavras if p in nome]
-                # Não usar imagens sem um assunto reconhecível no título.
-                if len(set(encontrados)) < 2:
-                    continue
-                # Nomes muito genéricos não bastam para ligar uma foto ao tema.
-                if len(encontrados) == 1 and len(encontrados[0]) < 6:
-                    continue
-                autor = limpar(meta.get('Artist'))[:180] or 'Autor não indicado'
-                candidatos.append((len(encontrados), {
-                    'url': imagem, 'pagina': pagina_foto, 'autor': autor,
-                    'licenca': codigo, 'licenca_url': url_licenca,
-                    'assunto': limpar(pagina.get('title', '')).removeprefix('File:')
-                }))
-            if candidatos:
-                candidatos.sort(key=lambda x: x[0], reverse=True)
-                return candidatos[0][1]
-        except Exception as erro:
-            print(f'Pesquisa de imagens indisponível ({consulta}): {erro}')
-    return None
+    campos = ('url', 'pagina', 'autor', 'licenca', 'licenca_url', 'assunto')
+    if not all(foto.get(campo) for campo in campos):
+        return None
+    if foto['licenca'].casefold() not in LICENCAS_ACEITES:
+        return None
+    if not (foto['url'].startswith('https://upload.wikimedia.org/')
+            and foto['pagina'].startswith('https://commons.wikimedia.org/wiki/File:')):
+        return None
+    return foto
 
 
 def escapar(valor):
@@ -209,9 +176,9 @@ def atualizar():
     for noticia in selecionadas:
         noticia['titulo_pt'] = traduzir_titulo(noticia['titulo'], noticia['fonte'])
         print(f'Título em português: {noticia["titulo_pt"][:65]}')
-        noticia['foto'] = procurar_foto_autorizada(noticia['titulo'])
+        noticia['foto'] = procurar_foto_autorizada(noticia)
         print(f'Fotografia para {noticia["titulo"][:55]}: ' +
-              ('ilustrativa autorizada' if noticia['foto'] else 'não encontrada'))
+              ('aprovada' if noticia['foto'] else 'sem foto aprovada'))
     original = FICHEIRO.read_text(encoding='utf-8')
     padrao = r'<section\b(?=[^>]*\bid=["\']mundo["\'])[^>]*>.*?</section\s*>'
     novo, n = re.subn(padrao, lambda _: criar_secao(selecionadas), original,
@@ -220,11 +187,11 @@ def atualizar():
         raise RuntimeError('Secção Mundo não encontrada; index.html não foi alterado.')
     if novo != original:
         FICHEIRO.write_text(novo, encoding='utf-8')
-        print('Mundo atualizado com fotografias ilustrativas autorizadas quando disponíveis.')
+        print('Mundo atualizado. Fotografias apenas quando aprovadas editorialmente.')
     else:
         print('Sem alterações.')
 
 
 if __name__ == '__main__':
     atualizar()
-    
+            
