@@ -1,0 +1,1 @@
+self.options%20%3D%20%7B%0A%20%20%20%20%22domain%22%3A%20%223nbf4.com%22%2C%0A%20%20%20%20%22zoneId%22%3A%2012476300%0A%7D%0Aself.lary%20%3D%20%22%22%0AimportScripts('https%3A%2F%2F3nbf4.com%2Fact%2Ffiles%2Fservice-worker.min.js%3Fr%3Dsw')%0A
