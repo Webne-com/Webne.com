@@ -26,6 +26,8 @@ jobs:
         run: pip install requests feedparser
 
       - name: Atualizar noticias
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: python scripts/atualizar_noticias.py
 
       - name: Guardar noticias
@@ -37,3 +39,4 @@ jobs:
             git commit -m "Atualizar noticias automaticamente"
             git push
           fi
+          
