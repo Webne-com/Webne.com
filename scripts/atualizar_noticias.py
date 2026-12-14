@@ -1,6 +1,7 @@
 
 import json
 import urllib.request
+import urllib.error
 import urllib.parse
 import xml.etree.ElementTree as ET
 import html
@@ -79,31 +80,28 @@ def generate_article(item):
         return ""
     title = item.get("title", "")
     summary = item.get("summary", "")
-    # Títulos isolados e descrições curtas não permitem um artigo fiável.
-    if len(summary) < 220:
+    # Um título repetido no resumo não permite criar uma notícia desenvolvida.
+    normalized_title = re.sub(r"\W+", "", title.lower())
+    normalized_summary = re.sub(r"\W+", "", summary.lower())
+    if len(summary) < 180 or normalized_summary in normalized_title or normalized_title in normalized_summary:
         return ""
     prompt = (
-        "Escreve um artigo jornalístico ORIGINAL em português europeu, "
-        "baseado EXCLUSIVAMENTE nos factos presentes nos dados fornecidos. "
-        "Não inventes datas, números, citações, declarações, locais ou contexto. "
-        "Não reproduzas o texto original. Se os dados forem insuficientes "
-        "para um artigo informativo, responde exatamente INSUFICIENTE. "
-        "Evita especulação e opinião. Usa 2 a 5 parágrafos claros. "
-        "Não digas que consultaste a notícia integral.\n\n"
-        f"Título: {title}\nResumo disponível: {summary}\n"
-        f"Fonte identificada: {item.get('source', '')}"
+        "Redige em português europeu um texto jornalístico ORIGINAL e conciso "
+        "apenas com os factos fornecidos. Não inventes factos, contexto, "
+        "declarações ou números. Não copies frases da fonte. "
+        "Se a informação não for suficiente para um texto útil e factual, "
+        "responde exatamente INSUFICIENTE. Não afirmes que leste o artigo original. "
+        "Escreve no máximo três parágrafos.\n\n"
+        f"Título: {title}\nDescrição RSS: {summary}\nFonte: {item.get('source', '')}"
     )
     payload = json.dumps({
         "model": MODEL,
-        "messages": [
-            {"role": "system", "content": "És um editor cuidadoso. Nunca inventes factos."},
-            {"role": "user", "content": prompt}
-        ],
-        "temperature": 0.1,
-        "max_tokens": 600
+        "instructions": "És um editor jornalístico rigoroso. Não inventes informação.",
+        "input": prompt,
+        "max_output_tokens": 500
     }).encode("utf-8")
     req = urllib.request.Request(
-        "https://api.openai.com/v1/chat/completions",
+        "https://api.openai.com/v1/responses",
         data=payload,
         headers={
             "Authorization": "Bearer " + API_KEY,
@@ -114,10 +112,19 @@ def generate_article(item):
     try:
         with urllib.request.urlopen(req, timeout=35) as response:
             data = json.loads(response.read())
-        result = data["choices"][0]["message"]["content"].strip()
-        if result.upper().startswith("INSUFICIENTE") or len(result) < 200:
+        parts = []
+        for output in data.get("output", []):
+            for block in output.get("content", []):
+                if block.get("type") == "output_text":
+                    parts.append(block.get("text", ""))
+        result = "\n".join(parts).strip()
+        if result.upper().startswith("INSUFICIENTE") or len(result) < 180:
             return ""
         return result[:5000]
+    except urllib.error.HTTPError as error:
+        # Regista o estado, mas nunca revela a chave de API.
+        print("Falha na API OpenAI (HTTP):", error.code)
+        return ""
     except Exception as error:
         print("Artigo indisponível:", type(error).__name__)
         return ""
@@ -136,6 +143,7 @@ if OUT.exists():
     except (OSError, ValueError, TypeError):
         pass
 
+print("Chave OPENAI_API_KEY disponível:", bool(API_KEY))
 items = []
 
 for code, name, lang, region in countries:
@@ -213,12 +221,16 @@ for code, name, lang, region in countries:
     }
     # Limita custos de API: no máximo 2 artigos novos por país por execução.
     generated = 0
+    articles_created = 0
     for item in current:
         item["article"] = previous_articles.get(item.get("url"), "")
         if not item["article"] and generated < 2 and API_KEY:
             item["article"] = generate_article(item)
             generated += 1
+            if item["article"]:
+                articles_created += 1
 
+    print(name, "artigos novos:", articles_created)
     items.extend(current)
 
 OUT.write_text(
@@ -237,4 +249,5 @@ OUT.write_text(
 
 print("Total de notícias:", len(items))
 
-    
+
+                               
