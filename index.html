@@ -1,27 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Notícias Webne — O Mundo em Primeira Mão</title>
-<meta name="description" content="Notícias de 13 países, com política, desporto, economia, cultura e tecnologia.">
+<meta name="description" content="Notícias de 13 países, com resumos e fontes identificadas.">
 <link rel="canonical" href="https://noticiaswebne.com/">
 <meta name="monetag" content="7a92638e0fa780534fb6d4c79e5f5a6b">
+
 <script async src="https://www.googletagmanager.com/gtm.js?id=G-TQ3VCTEJFE"></script>
 <script>
-window.dataLayer=window.dataLayer||[];
-function gtag(){dataLayer.push(arguments)}
-gtag('js',new Date());
-gtag('config','G-TQ3VCTEJFE');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-TQ3VCTEJFE');
 </script>
+
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2717103661221517" crossorigin="anonymous"></script>
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4f7ff;color:#172943}
+*{box-sizing:border-box}
+body{margin:0;font:16px Arial,sans-serif;background:#f4f7ff;color:#172943}
 main{max-width:1100px;margin:auto;padding:16px}
-header{display:flex;justify-content:space-between;align-items:center;background:white;padding:15px;border-radius:12px;gap:10px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;background:white;padding:16px;border-radius:12px}
 header strong{color:#0b2b5a;font-size:20px}
-select,input{padding:10px;border:1px solid #ccd4df;border-radius:8px}
-select{max-width:150px}
+select,input{padding:10px;border:1px solid #ccd4df;border-radius:8px;max-width:100%}
 .hero{background:linear-gradient(110deg,#0b2b5a,#2052dc);color:white;padding:30px 22px;border-radius:16px;margin:15px 0}
 .hero h1{margin:0 0 10px}
 nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
@@ -35,7 +39,7 @@ nav button.active{background:#2052dc;color:white}
 .meta{font-size:12px;color:#596a82}
 button{cursor:pointer}
 .read,.close,.chat-button{background:#2052dc;color:white;border:0;border-radius:8px;padding:11px 15px}
-dialog{width:min(92vw,680px);border:0;border-radius:16px;padding:24px}
+dialog{width:min(92vw,680px);max-height:85vh;border:0;border-radius:16px;padding:24px}
 dialog::backdrop{background:#081c35bb}
 .chat-button{position:fixed;bottom:18px;right:18px;border-radius:25px;z-index:10}
 .chat-panel{position:fixed;bottom:75px;right:18px;width:min(350px,calc(100vw - 36px));background:white;padding:15px;border-radius:14px;box-shadow:0 5px 25px #0015;z-index:10}
@@ -46,75 +50,300 @@ footer{text-align:center;padding:25px}
 a{color:#2052dc}
 </style>
 </head>
+
 <body>
 <main>
-<header><strong>Notícias Webne</strong><label>País <select id="country"></select></label></header>
-<section class="hero"><h1>Notícias Webne</h1><p>O Mundo em Primeira Mão</p></section>
+<header>
+<strong>Notícias Webne</strong>
+<label>Outros países
+<select id="country" aria-label="Escolher país"></select>
+</label>
+</header>
+
+<section class="hero">
+<h1>Notícias Webne</h1>
+<p>O Mundo em Primeira Mão</p>
+</section>
+
 <nav id="categories" aria-label="Categorias"></nav>
 <input id="search" type="search" placeholder="Pesquisar notícias..." aria-label="Pesquisar notícias">
 <p id="status" role="status">A carregar notícias...</p>
 <section id="cards" class="cards"></section>
-<section class="info"><h2>Sobre Nós</h2><p>O Notícias Webne reúne notícias de vários países, com resumos e identificação das fontes originais.</p></section>
-<section class="info"><h2>Contactos</h2><a href="mailto:contacto@noticiaswebne.com">contacto@noticiaswebne.com</a></section>
-<section class="info"><h2>Política de Privacidade — provisória</h2><p>O site utiliza serviços de análise e pode apresentar publicidade de terceiros. Os serviços ativos podem utilizar cookies. Esta política deve ser completada com informações sobre os fornecedores, dados recolhidos e consentimento antes da publicação definitiva.</p></section>
+
+<section class="info">
+<h2>Sobre Nós</h2>
+<p>O Notícias Webne reúne notícias de vários países, com resumos e identificação das fontes originais.</p>
+</section>
+
+<section class="info">
+<h2>Contactos</h2>
+<p>Os contactos oficiais serão disponibilizados em breve.</p>
+</section>
+
+<section class="info">
+<h2>Política de Privacidade — provisória</h2>
+<p>Este site utiliza serviços de análise e publicidade de terceiros e pode consultar um serviço externo para estimar o país do visitante pelo endereço IP. Essa localização é aproximada e pode estar incorreta, por exemplo, com VPN. O visitante pode escolher outro país. Antes da publicação definitiva, esta política deve identificar os fornecedores, as finalidades, os cookies e as opções de consentimento aplicáveis.</p>
+</section>
 </main>
-<button id="chat-toggle" class="chat-button">Ajuda / Chat</button>
-<section id="chat-panel" class="chat-panel" hidden><h3>Assistente Notícias Webne</h3><p>Respostas automáticas, sem atendimento humano.</p><div id="chat-log">Olá! Posso ajudar com países, categorias e contactos.</div><form id="chat-form"><input id="chat-input" maxlength="200" placeholder="Escreve aqui" required><button>Enviar</button></form></section>
+
+<button id="chat-toggle" class="chat-button" type="button">Ajuda / Chat</button>
+<section id="chat-panel" class="chat-panel" hidden>
+<h3>Assistente Notícias Webne</h3>
+<p>Respostas automáticas, sem atendimento humano.</p>
+<div id="chat-log">Olá! Posso ajudar com países e categorias.</div>
+<form id="chat-form">
+<input id="chat-input" maxlength="200" placeholder="Escreve aqui" required>
+<button>Enviar</button>
+</form>
+</section>
+
 <footer>© 2026 Notícias Webne</footer>
-<dialog id="dialog"><button id="close" class="close">Fechar</button><h2 id="dialog-title"></h2><p id="dialog-summary"></p><p id="dialog-source"></p></dialog>
+
+<dialog id="dialog">
+<button id="close" class="close" type="button">Fechar</button>
+<h2 id="dialog-title"></h2>
+<p id="dialog-summary"></p>
+<p id="dialog-source"></p>
+</dialog>
+
 <script>
 (()=>{
 "use strict";
-const countries=[["mz","Moçambique","pt-MZ"],["pt","Portugal","pt-PT"],["br","Brasil","pt-BR"],["us","Estados Unidos","en-US"],["in","Índia","en-IN"],["gb","Reino Unido","en-GB"],["ca","Canadá","en-CA"],["de","Alemanha","de-DE"],["fr","França","fr-FR"],["au","Austrália","en-AU"],["jp","Japão","ja-JP"],["za","África do Sul","en-ZA"],["cn","China","zh-CN"]];
-const categories=["Início","Política","Desporto","Economia","Cultura","Tecnologia","Saúde","Educação","Mundo"];
-let news=[],country="mz",category="Início";
-const select=document.getElementById("country"),nav=document.getElementById("categories"),cards=document.getElementById("cards"),status=document.getElementById("status"),search=document.getElementById("search"),dlg=document.getElementById("dialog");
-function el(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
-countries.forEach(c=>{const o=el("option",c[1]);o.value=c[0];select.appendChild(o)});
+
+const countries=[
+["mz","Moçambique","pt-MZ"],
+["pt","Portugal","pt-PT"],
+["br","Brasil","pt-BR"],
+["us","Estados Unidos","en-US"],
+["in","Índia","en-IN"],
+["gb","Reino Unido","en-GB"],
+["ca","Canadá","en-CA"],
+["de","Alemanha","de-DE"],
+["fr","França","fr-FR"],
+["au","Austrália","en-AU"],
+["jp","Japão","ja-JP"],
+["za","África do Sul","en-ZA"],
+["cn","China","zh-CN"]
+];
+
+const categories=[
+"Início","Política","Desporto","Economia","Cultura",
+"Tecnologia","Saúde","Educação","Mundo"
+];
+
+let news=[],country="mz",category="Início",manuallySelected=false;
+
+const select=document.getElementById("country"),
+nav=document.getElementById("categories"),
+cards=document.getElementById("cards"),
+status=document.getElementById("status"),
+search=document.getElementById("search"),
+dlg=document.getElementById("dialog");
+
+const el=(tag,text)=>{
+const e=document.createElement(tag);
+if(text!==undefined)e.textContent=text;
+return e;
+};
+
+countries.forEach(c=>{
+const o=el("option",c[1]);
+o.value=c[0];
+select.appendChild(o);
+});
+
 const langs=navigator.languages||[navigator.language||"pt-MZ"];
-for(const lang of langs){const found=countries.find(c=>c[2].toLowerCase()===lang.toLowerCase());if(found){country=found[0];break}}
-try{const saved=localStorage.getItem("webne-country");if(countries.some(c=>c[0]===saved))country=saved}catch(e){}
+
+for(const lang of langs){
+const found=countries.find(c=>c[2].toLowerCase()===lang.toLowerCase());
+if(found){country=found[0];break}
+}
+
+try{
+const saved=localStorage.getItem("webne-country");
+if(countries.some(c=>c[0]===saved)){
+country=saved;
+manuallySelected=true;
+}
+}catch(e){}
+
 select.value=country;
-select.onchange=()=>{country=select.value;try{localStorage.setItem("webne-country",country)}catch(e){}render()};
+
+select.onchange=()=>{
+country=select.value;
+manuallySelected=true;
+try{localStorage.setItem("webne-country",country)}catch(e){}
+render();
+};
+
 function getCategory(x){
 const v=String(x.category||x.section||x.topic||"").toLowerCase();
 const t=String(x.title||"").toLowerCase();
-const rules=[["Política",/pol[ií]tic|govern|elei[cç]|president|parlament/],["Desporto",/desport|futebol|sport|football|liga|campeon/],["Economia",/econom|neg[oó]ci|finance|mercad|infla[cç]|business/],["Cultura",/cultur|m[uú]sic|cinema|arte|festival/],["Tecnologia",/tecnolog|intelig[eê]ncia artificial|software|digital|tech/],["Saúde",/sa[uú]de|hospital|medicin|health/],["Educação",/educa[cç]|escola|universid|school/],["Mundo",/mundo|internacion|world/]];
-return rules.find(r=>r[0].toLowerCase()===v)?.[0]||rules.find(r=>r[1].test(v+" "+t))?.[0]||"Outras"
+const rules=[
+["Política",/pol[ií]tic|govern|elei[cç]|president|parlament/],
+["Desporto",/desport|futebol|sport|football|liga|campeon/],
+["Economia",/econom|neg[oó]ci|finance|mercad|infla[cç]|business/],
+["Cultura",/cultur|m[uú]sic|cinema|arte|festival/],
+["Tecnologia",/tecnolog|intelig[eê]ncia artificial|software|digital|tech/],
+["Saúde",/sa[uú]de|hospital|medicin|health/],
+["Educação",/educa[cç]|escola|universid|school/],
+["Mundo",/mundo|internacion|world/]
+];
+return rules.find(r=>r[0].toLowerCase()===v)?.[0]
+||rules.find(r=>r[1].test(v+" "+t))?.[0]
+||"Outras";
 }
+
 function render(){
-cards.replaceChildren();nav.replaceChildren();
-categories.forEach(cat=>{const b=el("button",cat);if(cat===category)b.className="active";b.onclick=()=>{category=cat;render()};nav.appendChild(b)});
+cards.replaceChildren();
+nav.replaceChildren();
+
+categories.forEach(cat=>{
+const b=el("button",cat);
+b.type="button";
+if(cat===category)b.className="active";
+b.onclick=()=>{category=cat;render()};
+nav.appendChild(b);
+});
+
 const term=search.value.toLowerCase().trim();
-const items=news.filter(x=>x.country===country&&(category==="Início"||getCategory(x)===category)&&(!term||(x.title+" "+(x.summary||"")).toLowerCase().includes(term))).slice(0,20);
-status.textContent=items.length?items.length+" notícias disponíveis — "+countries.find(c=>c[0]===country)[1]:"Ainda não há notícias nesta seleção.";
+
+const items=news.filter(x=>
+x.country===country
+&&(category==="Início"||getCategory(x)===category)
+&&(!term||(x.title+" "+(x.summary||"")).toLowerCase().includes(term))
+).slice(0,20);
+
+status.textContent=items.length
+?items.length+" notícias disponíveis — "+countries.find(c=>c[0]===country)[1]
+:"Ainda não há notícias nesta seleção.";
+
 items.forEach(x=>{
-const a=el("article");a.className="card";
-if(x.image&&/^https:\/\//i.test(x.image)){const im=el("img");im.src=x.image;im.alt="Imagem associada à notícia";im.loading="lazy";im.onerror=()=>im.remove();a.appendChild(im)}
-const meta=el("p",(x.source||"Fonte")+" · "+(x.date||""));meta.className="meta";a.appendChild(meta);
-a.appendChild(el("h3",x.title));a.appendChild(el("p",x.summary||"Resumo indisponível."));
-const b=el("button","Ler resumo");b.className="read";b.onclick=()=>{
+const a=el("article");
+a.className="card";
+
+if(x.image&&/^https:\/\//i.test(x.image)){
+const im=el("img");
+im.src=x.image;
+im.alt="Imagem fornecida pela fonte";
+im.loading="lazy";
+im.onerror=()=>im.remove();
+a.appendChild(im);
+}
+
+const meta=el("p",(x.source||"Fonte")+" · "+(x.date||""));
+meta.className="meta";
+a.appendChild(meta);
+a.appendChild(el("h3",x.title));
+a.appendChild(el("p",x.summary||"Resumo indisponível."));
+
+const b=el("button","Ler resumo");
+b.type="button";
+b.className="read";
+
+b.onclick=()=>{
 document.getElementById("dialog-title").textContent=x.title;
 document.getElementById("dialog-summary").textContent=x.summary||"Resumo indisponível.";
-const f=document.getElementById("dialog-source");f.replaceChildren();f.appendChild(document.createTextNode("Fonte: "+(x.source||"Fonte")+" — "));
-const link=el("a","Consultar notícia original");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";f.appendChild(link);dlg.showModal()};
-a.appendChild(b);cards.appendChild(a)
-})
+
+const f=document.getElementById("dialog-source");
+f.replaceChildren();
+f.appendChild(document.createTextNode("Fonte: "+(x.source||"Fonte")+" — "));
+
+const link=el("a","Consultar notícia original");
+link.href=x.url;
+link.target="_blank";
+link.rel="noopener noreferrer";
+f.appendChild(link);
+dlg.showModal();
+};
+
+a.appendChild(b);
+cards.appendChild(a);
+});
 }
+
 search.oninput=render;
 document.getElementById("close").onclick=()=>dlg.close();
-const toggle=document.getElementById("chat-toggle"),panel=document.getElementById("chat-panel");
+
+const toggle=document.getElementById("chat-toggle"),
+panel=document.getElementById("chat-panel");
+
 toggle.onclick=()=>{panel.hidden=!panel.hidden};
+
 document.getElementById("chat-form").onsubmit=e=>{
-e.preventDefault();const input=document.getElementById("chat-input"),log=document.getElementById("chat-log"),q=input.value.trim();if(!q)return;
-let reply="Sou um assistente automático simples. Para outras questões, utiliza o contacto por e-mail.";
-if(/contact|email|e-mail/i.test(q))reply="Contacta-nos em contacto@noticiaswebne.com.";
-else if(/pa[ií]s|brasil|mo[cç]ambique|portugal/i.test(q))reply="Podes mudar de país no seletor no topo.";
-else if(/desport|econom|tecnolog|cultur|pol[ií]tic/i.test(q))reply="Escolhe a categoria no menu horizontal.";
-log.textContent+="\nTu: "+q+"\nAssistente: "+reply;log.scrollTop=log.scrollHeight;input.value=""
+e.preventDefault();
+const input=document.getElementById("chat-input"),
+log=document.getElementById("chat-log"),
+q=input.value.trim();
+
+if(!q)return;
+
+let reply="Sou um assistente automático simples. Escolhe um país ou uma categoria para consultar notícias.";
+
+if(/pa[ií]s|brasil|mo[cç]ambique|portugal/i.test(q))
+reply="Podes mudar de país no seletor no topo.";
+else if(/desport|econom|tecnolog|cultur|pol[ií]tic/i.test(q))
+reply="Escolhe a categoria no menu horizontal.";
+else if(/contact|email|e-mail/i.test(q))
+reply="Os contactos oficiais serão disponibilizados em breve.";
+
+log.textContent+="\nTu: "+q+"\nAssistente: "+reply;
+log.scrollTop=log.scrollHeight;
+input.value="";
 };
-fetch("./noticias.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Ficheiro indisponível");return r.json()}).then(d=>{news=Array.isArray(d.items)?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url)):[];render()}).catch(()=>{news=[];render();status.textContent="Não foi possível carregar noticias.json."})
+
+async function detectarPais(){
+if(manuallySelected)return;
+
+try{
+const controller=new AbortController();
+const timeout=setTimeout(()=>controller.abort(),3500);
+let response;
+
+try{
+response=await fetch("https://ipwho.is/",{
+signal:controller.signal,
+cache:"no-store"
+});
+}finally{
+clearTimeout(timeout);
+}
+
+if(!response.ok)throw Error("Serviço indisponível");
+
+const data=await response.json();
+const found=countries.find(c=>c[0]===String(data.country_code||"").toLowerCase());
+
+if(data.success!==false&&found&&!manuallySelected){
+country=found[0];
+select.value=country;
+render();
+}
+}catch(e){
+/* Mantém país escolhido ou região do navegador. */
+}
+}
+
+fetch("./noticias.json",{cache:"no-store"})
+.then(r=>{
+if(!r.ok)throw Error("Ficheiro indisponível");
+return r.json();
+})
+.then(d=>{
+news=Array.isArray(d.items)
+?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url))
+:[];
+render();
+})
+.catch(()=>{
+news=[];
+render();
+status.textContent="Não foi possível carregar noticias.json.";
+});
+
+detectarPais();
 })();
 </script>
 </body>
   </html>
+  
