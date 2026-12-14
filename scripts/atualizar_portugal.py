@@ -42,7 +42,6 @@ def imagem_da_descricao(descricao):
     for imagem in leitor.imagens:
         if "default_rtpnoticias" in imagem.lower():
             continue
-
         return imagem
 
     return ""
@@ -54,9 +53,7 @@ def obter_noticias():
 
     pedido = Request(
         RSS,
-        headers={
-            "User-Agent": "NoticiasWebne/1.0"
-        }
+        headers={"User-Agent": "NoticiasWebne/1.0"}
     )
 
     try:
@@ -69,15 +66,11 @@ def obter_noticias():
     for item in raiz.findall(".//item"):
         titulo = limpar(item.findtext("title"))
         link = limpar(item.findtext("link"))
-        descricao_html = (
-            item.findtext("description") or ""
-        )
+        descricao_html = item.findtext("description") or ""
 
-        imagem = imagem_da_descricao(
-            descricao_html
-        )
+        imagem = imagem_da_descricao(descricao_html)
 
-        if not titulo or not imagem:
+        if not titulo:
             continue
 
         if urlparse(link).scheme != "https":
@@ -89,11 +82,7 @@ def obter_noticias():
         vistos.add(link)
 
         descricao = limpar(
-            re.sub(
-                r"<[^>]+>",
-                " ",
-                descricao_html
-            )
+            re.sub(r"<[^>]+>", " ", descricao_html)
         )
 
         noticias.append({
@@ -113,30 +102,17 @@ def criar_artigos(noticias):
     artigos = []
 
     for numero, noticia in enumerate(noticias):
-        titulo = html.escape(
-            noticia["titulo"]
-        )
-
+        titulo = html.escape(noticia["titulo"])
         link = html.escape(
-            noticia["link"],
-            quote=True
+            noticia["link"], quote=True
         )
-
-        descricao = html.escape(
-            noticia["descricao"]
-        )
-
+        descricao = html.escape(noticia["descricao"])
         imagem = html.escape(
-            noticia["imagem"],
-            quote=True
+            noticia["imagem"], quote=True
         )
 
         destaque = numero == 0
-
-        classe = (
-            "noticia grande"
-            if destaque else "noticia"
-        )
+        classe = "noticia grande" if destaque else "noticia"
 
         etiqueta = (
             '<div class="destaque-etiqueta">'
@@ -144,29 +120,24 @@ def criar_artigos(noticias):
             if destaque else ""
         )
 
-        carregamento = (
-            "eager" if destaque else "lazy"
+        carregamento = "eager" if destaque else "lazy"
+
+        bloco_imagem = (
+            f'<img src="{imagem}" alt="{titulo}" '
+            f'loading="{carregamento}" '
+            'decoding="async" '
+            'style="width:100%;aspect-ratio:16/9;'
+            'object-fit:cover;display:block;'
+            'border-radius:8px;">'
+            if imagem else ""
         )
 
         artigos.append(f"""
         <article class="{classe}">
-          <img
-            src="{imagem}"
-            alt="{titulo}"
-            loading="{carregamento}"
-            decoding="async"
-            style="
-              width:100%;
-              aspect-ratio:16/9;
-              object-fit:cover;
-              display:block;
-              border-radius:8px;
-            ">
+          {bloco_imagem}
           <div class="texto">
             {etiqueta}
-            <div class="data">
-              RTP Notícias
-            </div>
+            <div class="data">RTP Notícias</div>
             <h3>
               <a href="{link}"
                  target="_blank"
@@ -191,43 +162,69 @@ def atualizar():
     noticias = obter_noticias()
 
     if not noticias:
-        print(
-            "Sem noticias com imagens. "
-            "Site preservado."
-        )
+        print("Sem noticias validas. Site preservado.")
         return
 
-    conteudo = SITE.read_text(
-        encoding="utf-8"
-    )
+    conteudo = SITE.read_text(encoding="utf-8")
 
-    # Encontrar uma unica secao Portugal e confirmar os seus limites.
     aberturas = list(re.finditer(
         r"<section\b[^>]*\bid\s*=\s*[\"\']portugal[\"\'][^>]*>",
-        conteudo, re.IGNORECASE
+        conteudo,
+        re.IGNORECASE
     ))
+
     if len(aberturas) != 1:
         raise RuntimeError(
-            f"Esperada uma secao Portugal; encontradas {len(aberturas)}. "
+            f"Esperada uma secao Portugal; "
+            f"encontradas {len(aberturas)}. "
             "index.html preservado."
         )
 
     abertura = aberturas[0]
-    # O HTML atual usa secoes irmas (Portugal, Desporto, etc.).
-    # Nao editar se houver secoes aninhadas ou limites ambiguos.
-    fecho = re.search(r'</section\s*>', conteudo[abertura.end():], re.I)
+
+    fecho = re.search(
+        r"</section\s*>",
+        conteudo[abertura.end():],
+        re.IGNORECASE
+    )
+
     if fecho is None:
-        raise RuntimeError("Fecho da secao Portugal nao encontrado.")
+        raise RuntimeError(
+            "Fecho da secao Portugal nao encontrado."
+        )
+
     fim = abertura.end() + fecho.end()
-    interior = conteudo[abertura.end():abertura.end() + fecho.start()]
-    if re.search(r'<section\b', interior, re.I):
-        raise RuntimeError("Secao aninhada em Portugal; edicao cancelada.")
-    if re.search(r"\bid\s*=\s*[\"\']desporto[\"\']", interior, re.I):
-        raise RuntimeError("Desporto dentro de Portugal; edicao cancelada.")
-    # O bloco seguinte deve ser outra secao ou o fim do conteudo principal.
+
+    interior = conteudo[
+        abertura.end():
+        abertura.end() + fecho.start()
+    ]
+
+    if re.search(r"<section\b", interior, re.I):
+        raise RuntimeError(
+            "Secao aninhada em Portugal; edicao cancelada."
+        )
+
+    if re.search(
+        r"\bid\s*=\s*[\"\']desporto[\"\']",
+        interior,
+        re.I
+    ):
+        raise RuntimeError(
+            "Desporto dentro de Portugal; edicao cancelada."
+        )
+
     depois = conteudo[fim:]
-    if not re.match(r'\s*(?:<section\b|</main\s*>)', depois, re.I):
-        raise RuntimeError("Estrutura apos Portugal inesperada; edicao cancelada.")
+
+    if not re.match(
+        r"\s*(?:<section\b|</main\s*>)",
+        depois,
+        re.I
+    ):
+        raise RuntimeError(
+            "Estrutura apos Portugal inesperada; "
+            "edicao cancelada."
+        )
 
     artigos = criar_artigos(noticias)
 
@@ -253,8 +250,8 @@ def atualizar():
         )
 
         print(
-            f"Portugal atualizado: "
-            f"{len(noticias)} noticias com imagens."
+            f"Portugal atualizado: {len(noticias)} "
+            "noticias (com ou sem imagens)."
         )
     else:
         print("Sem alteracoes.")
@@ -262,5 +259,4 @@ def atualizar():
 
 if __name__ == "__main__":
     atualizar()
-
-        
+              
