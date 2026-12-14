@@ -32,31 +32,46 @@ def clean(value):
     value = html.unescape(value)
     return re.sub(r"\s+", " ", value).strip()[:450]
 
-def image_for_country(name):
-    label = html.escape(name)
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg"
-    width="800" height="450" viewBox="0 0 800 450">
-    <rect width="800" height="450" fill="#173b87"/>
-    <rect x="0" y="320" width="800" height="130"
-    fill="#1f4fd8"/>
-    <circle cx="660" cy="110" r="95"
-    fill="#ffffff" opacity="0.08"/>
-    <text x="50" y="120" font-family="Arial"
-    font-size="40" font-weight="bold" fill="white">
-    NOTÍCIAS WEBNE</text>
-    <text x="50" y="245" font-family="Arial"
-    font-size="52" font-weight="bold" fill="white">
-    {label}</text>
-    <text x="50" y="390" font-family="Arial"
-    font-size="24" fill="white">
-    Imagem ilustrativa</text>
-    </svg>"""
-    return "data:image/svg+xml," + urllib.parse.quote(svg)
+MEDIA = "{http://search.yahoo.com/mrss/}"
+CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 
-def get_image(entry, name):
-    # Apenas imagens expressamente autorizadas
-    # devem ser reutilizadas de fontes externas.
-    return image_for_country(name)
+
+def valid_image(url):
+    """Aceita apenas URLs HTTPS de imagens, nunca SVGs ou data URLs."""
+    if not isinstance(url, str):
+        return ""
+    url = html.unescape(url.strip())
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https" or not parsed.netloc:
+        return ""
+    if re.search(r"\.svg(?:$|[?#])", parsed.path, re.I):
+        return ""
+    return url
+
+
+def get_image(entry):
+    """Extrai imagens explicitamente presentes no RSS, sem copiar páginas externas."""
+    candidates = []
+    for tag in (MEDIA + "content", MEDIA + "thumbnail", "enclosure"):
+        for node in entry.findall(tag):
+            kind = node.get("type", "")
+            if kind and not kind.lower().startswith("image/"):
+                continue
+            candidates.append(node.get("url", ""))
+    for tag in ("description", CONTENT + "encoded"):
+        description = entry.findtext(tag) or ""
+        candidates.extend(
+            re.findall(
+                r"<img\b[^>]*\bsrc=[\"']([^\"']+)",
+                html.unescape(description),
+                re.I
+            )
+        )
+    for candidate in candidates:
+        url = valid_image(candidate)
+        if url:
+            return url
+    return ""
 
 old = {}
 
@@ -120,7 +135,7 @@ for code, name, lang, region in countries:
                     if source is not None and source.text
                     else "Google Notícias"
                 ),
-                "image": get_image(entry, name)
+                "image": get_image(entry)
             })
 
         if not current:
@@ -132,9 +147,16 @@ for code, name, lang, region in countries:
         print(name, "falha:", type(error).__name__)
         current = old.get(code, [])[:10]
 
+    # Conserva fotografias reais antigas apenas para a mesma notícia.
+    previous_images = {
+        item.get("url"): valid_image(item.get("image"))
+        for item in old.get(code, [])
+        if item.get("url")
+    }
+
     for item in current:
-        if not item.get("image"):
-            item["image"] = image_for_country(name)
+        if not valid_image(item.get("image")):
+            item["image"] = previous_images.get(item.get("url"), "")
 
     items.extend(current)
 
@@ -153,4 +175,4 @@ OUT.write_text(
 )
 
 print("Total de notícias:", len(items))
-                   
+    
