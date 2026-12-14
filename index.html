@@ -1,31 +1,120 @@
-<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notícias Webne — O Mundo em Primeira Mão</title><meta name="description" content="Notícias internacionais dos 13 países, com resumos e fontes identificadas."><link rel="canonical" href="https://noticiaswebne.com/"><meta name="monetag" content="7a92638e0fa780534fb6d4c79e5f5a6b">
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notícias Webne — O Mundo em Primeira Mão</title>
+<meta name="description" content="Notícias de 13 países, com política, desporto, economia, cultura e tecnologia.">
+<link rel="canonical" href="https://noticiaswebne.com/">
+<meta name="monetag" content="7a92638e0fa780534fb6d4c79e5f5a6b">
 <script async src="https://www.googletagmanager.com/gtm.js?id=G-TQ3VCTEJFE"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-TQ3VCTEJFE');
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());
+gtag('config','G-TQ3VCTEJFE');
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2717103661221517"
-     crossorigin="anonymous">
-  </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script><style>
-:root{color-scheme:light;font-family:system-ui,-apple-system,Arial,sans-serif;color:#172943;background:#f4f7ff}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:20px 16px 55px}.hero{background:linear-gradient(110deg,#0b2b5a,#2052dc);color:white;border-radius:18px;padding:35px 27px;margin:10px 0 27px}.hero h1{font-size:clamp(30px,6vw,43px);margin:0 0 12px}.hero p{font-size:20px;margin:0}.intro h2{font-size:clamp(25px,5vw,32px);margin:0 0 8px}.intro p{color:#526279;line-height:1.6}.countries{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.countries button{padding:12px 15px;background:#fff;border:1px solid #c2cbd8;color:#204169;border-radius:25px;cursor:pointer;font:inherit}.countries button[aria-pressed=true]{background:#2052dc;color:white;border-color:#2052dc}.status{color:#53627a;margin:18px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 14px #0b255414}.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e2e8f1}.card .content{padding:17px}.card h3{font-size:19px;line-height:1.35}.card p{line-height:1.55}.meta{font-size:12px;color:#596a82}.read,.close{background:#2052dc;color:white;border:0;border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer}dialog{width:min(92vw,680px);max-height:85vh;border:0;border-radius:16px;padding:25px;line-height:1.6}dialog::backdrop{background:#081c35bb}dialog h2{line-height:1.25}footer{text-align:center;padding:24px 12px;color:#68768c;font-size:14px}footer a{color:#2052dc;margin:0 7px}a{overflow-wrap:anywhere}
-</style></head><body><main><header class="hero"><h1>Notícias Webne</h1><p>O Mundo em Primeira Mão</p></header><section class="intro" aria-label="Notícias internacionais"><h2>Notícias de 13 países</h2><p>Notícias internacionais, com fonte identificada e resumos para leitura no site.</p><nav class="countries" id="countries" aria-label="Países"></nav><p class="status" id="status" role="status">A carregar notícias…</p><div class="cards" id="cards"></div></section></main><footer><a href="mailto:contacto@noticiaswebne.com">Contacto</a><p>© 2026 Notícias Webne. Fontes identificadas em cada notícia.</p></footer><dialog id="dialog"><button type="button" class="close" id="close">Fechar</button><h2 id="dialog-title"></h2><p id="dialog-summary"></p><p id="dialog-source"></p></dialog>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2717103661221517" crossorigin="anonymous"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4f7ff;color:#172943}
+main{max-width:1100px;margin:auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;background:white;padding:15px;border-radius:12px;gap:10px}
+header strong{color:#0b2b5a;font-size:20px}
+select,input{padding:10px;border:1px solid #ccd4df;border-radius:8px}
+select{max-width:150px}
+.hero{background:linear-gradient(110deg,#0b2b5a,#2052dc);color:white;padding:30px 22px;border-radius:16px;margin:15px 0}
+.hero h1{margin:0 0 10px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
+nav button{border:0;border-radius:8px;padding:11px 15px;background:#e5ecff;white-space:nowrap;cursor:pointer}
+nav button.active{background:#2052dc;color:white}
+#search{width:100%;margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card,.info{background:white;border-radius:14px;overflow:hidden;padding:16px;margin-bottom:12px}
+.card img{width:calc(100% + 32px);margin:-16px -16px 10px;aspect-ratio:16/9;object-fit:cover}
+.card p{line-height:1.5}
+.meta{font-size:12px;color:#596a82}
+button{cursor:pointer}
+.read,.close,.chat-button{background:#2052dc;color:white;border:0;border-radius:8px;padding:11px 15px}
+dialog{width:min(92vw,680px);border:0;border-radius:16px;padding:24px}
+dialog::backdrop{background:#081c35bb}
+.chat-button{position:fixed;bottom:18px;right:18px;border-radius:25px;z-index:10}
+.chat-panel{position:fixed;bottom:75px;right:18px;width:min(350px,calc(100vw - 36px));background:white;padding:15px;border-radius:14px;box-shadow:0 5px 25px #0015;z-index:10}
+.chat-panel[hidden]{display:none}
+#chat-log{height:150px;overflow:auto;background:#f4f7ff;padding:10px;white-space:pre-line}
+#chat-input{width:70%}
+footer{text-align:center;padding:25px}
+a{color:#2052dc}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Notícias Webne</strong><label>País <select id="country"></select></label></header>
+<section class="hero"><h1>Notícias Webne</h1><p>O Mundo em Primeira Mão</p></section>
+<nav id="categories" aria-label="Categorias"></nav>
+<input id="search" type="search" placeholder="Pesquisar notícias..." aria-label="Pesquisar notícias">
+<p id="status" role="status">A carregar notícias...</p>
+<section id="cards" class="cards"></section>
+<section class="info"><h2>Sobre Nós</h2><p>O Notícias Webne reúne notícias de vários países, com resumos e identificação das fontes originais.</p></section>
+<section class="info"><h2>Contactos</h2><a href="mailto:contacto@noticiaswebne.com">contacto@noticiaswebne.com</a></section>
+<section class="info"><h2>Política de Privacidade — provisória</h2><p>O site utiliza serviços de análise e pode apresentar publicidade de terceiros. Os serviços ativos podem utilizar cookies. Esta política deve ser completada com informações sobre os fornecedores, dados recolhidos e consentimento antes da publicação definitiva.</p></section>
+</main>
+<button id="chat-toggle" class="chat-button">Ajuda / Chat</button>
+<section id="chat-panel" class="chat-panel" hidden><h3>Assistente Notícias Webne</h3><p>Respostas automáticas, sem atendimento humano.</p><div id="chat-log">Olá! Posso ajudar com países, categorias e contactos.</div><form id="chat-form"><input id="chat-input" maxlength="200" placeholder="Escreve aqui" required><button>Enviar</button></form></section>
+<footer>© 2026 Notícias Webne</footer>
+<dialog id="dialog"><button id="close" class="close">Fechar</button><h2 id="dialog-title"></h2><p id="dialog-summary"></p><p id="dialog-source"></p></dialog>
 <script>
-(()=>{'use strict';
-const countries=[["mz", "Moçambique", "pt-MZ", "MZ"], ["pt", "Portugal", "pt-PT", "PT"], ["br", "Brasil", "pt-BR", "BR"], ["us", "Estados Unidos", "en-US", "US"], ["in", "Índia", "en-IN", "IN"], ["gb", "Reino Unido", "en-GB", "GB"], ["ca", "Canadá", "en-CA", "CA"], ["de", "Alemanha", "de-DE", "DE"], ["fr", "França", "fr-FR", "FR"], ["au", "Austrália", "en-AU", "AU"], ["jp", "Japão", "ja-JP", "JP"], ["za", "África do Sul", "en-ZA", "ZA"], ["cn", "China", "zh-CN", "CN"]];
-const nav=document.getElementById('countries'),cards=document.getElementById('cards'),status=document.getElementById('status'),dlg=document.getElementById('dialog');
-let news=[],country='mz';
-const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
-function render(){nav.replaceChildren();cards.replaceChildren();
-for(const c of countries){const b=el('button',c[1]);b.type='button';b.setAttribute('aria-pressed',String(country===c[0]));b.onclick=()=>{country=c[0];render()};nav.appendChild(b)}
-const items=news.filter(x=>x.country===country).slice(0,10);
-status.textContent=items.length?`${items.length} notícias disponíveis — ${countries.find(c=>c[0]===country)[1]}`:'Ainda não há notícias disponíveis para este país.';
-for(const x of items){const a=el('article',null,'card');if(x.image&&/^https:\/\//i.test(x.image)){const im=el('img');im.src=x.image;im.loading='lazy';im.alt='Imagem associada à notícia';im.onerror=()=>im.remove();a.appendChild(im)}const d=el('div',null,'content');d.appendChild(el('p',(x.source||'Fonte')+' · '+(x.date||''),'meta'));d.appendChild(el('h3',x.title));d.appendChild(el('p',x.summary||'Resumo indisponível.'));const b=el('button','Ler resumo','read');b.type='button';b.onclick=()=>{document.getElementById('dialog-title').textContent=x.title;document.getElementById('dialog-summary').textContent=x.summary||'A fonte não disponibilizou um resumo.';const f=document.getElementById('dialog-source');f.replaceChildren();f.appendChild(document.createTextNode('Fonte: '+(x.source||'Fonte identificada')+' — '));const link=el('a','Consultar original');link.href=x.url;link.rel='noopener noreferrer';link.target='_blank';f.appendChild(link);dlg.showModal()};d.appendChild(b);a.appendChild(d);cards.appendChild(a)}}
-document.getElementById('close').onclick=()=>dlg.close();
-const langs=(navigator.languages||[navigator.language||'pt-MZ']).map(x=>x.toLowerCase());
-for(const lang of langs){const found=countries.find(c=>lang===c[2].toLowerCase()||lang.endsWith('-'+c[3].toLowerCase()));if(found){country=found[0];break}}
-fetch('./noticias.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Ficheiro indisponível');return r.json()}).then(d=>{news=Array.isArray(d.items)?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url)):[];render()}).catch(()=>{news=[];render();status.textContent='Notícias ainda não carregadas. Execute o GitHub Actions para gerar noticias.json.'});
+(()=>{
+"use strict";
+const countries=[["mz","Moçambique","pt-MZ"],["pt","Portugal","pt-PT"],["br","Brasil","pt-BR"],["us","Estados Unidos","en-US"],["in","Índia","en-IN"],["gb","Reino Unido","en-GB"],["ca","Canadá","en-CA"],["de","Alemanha","de-DE"],["fr","França","fr-FR"],["au","Austrália","en-AU"],["jp","Japão","ja-JP"],["za","África do Sul","en-ZA"],["cn","China","zh-CN"]];
+const categories=["Início","Política","Desporto","Economia","Cultura","Tecnologia","Saúde","Educação","Mundo"];
+let news=[],country="mz",category="Início";
+const select=document.getElementById("country"),nav=document.getElementById("categories"),cards=document.getElementById("cards"),status=document.getElementById("status"),search=document.getElementById("search"),dlg=document.getElementById("dialog");
+function el(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
+countries.forEach(c=>{const o=el("option",c[1]);o.value=c[0];select.appendChild(o)});
+const langs=navigator.languages||[navigator.language||"pt-MZ"];
+for(const lang of langs){const found=countries.find(c=>c[2].toLowerCase()===lang.toLowerCase());if(found){country=found[0];break}}
+try{const saved=localStorage.getItem("webne-country");if(countries.some(c=>c[0]===saved))country=saved}catch(e){}
+select.value=country;
+select.onchange=()=>{country=select.value;try{localStorage.setItem("webne-country",country)}catch(e){}render()};
+function getCategory(x){
+const v=String(x.category||x.section||x.topic||"").toLowerCase();
+const t=String(x.title||"").toLowerCase();
+const rules=[["Política",/pol[ií]tic|govern|elei[cç]|president|parlament/],["Desporto",/desport|futebol|sport|football|liga|campeon/],["Economia",/econom|neg[oó]ci|finance|mercad|infla[cç]|business/],["Cultura",/cultur|m[uú]sic|cinema|arte|festival/],["Tecnologia",/tecnolog|intelig[eê]ncia artificial|software|digital|tech/],["Saúde",/sa[uú]de|hospital|medicin|health/],["Educação",/educa[cç]|escola|universid|school/],["Mundo",/mundo|internacion|world/]];
+return rules.find(r=>r[0].toLowerCase()===v)?.[0]||rules.find(r=>r[1].test(v+" "+t))?.[0]||"Outras"
+}
+function render(){
+cards.replaceChildren();nav.replaceChildren();
+categories.forEach(cat=>{const b=el("button",cat);if(cat===category)b.className="active";b.onclick=()=>{category=cat;render()};nav.appendChild(b)});
+const term=search.value.toLowerCase().trim();
+const items=news.filter(x=>x.country===country&&(category==="Início"||getCategory(x)===category)&&(!term||(x.title+" "+(x.summary||"")).toLowerCase().includes(term))).slice(0,20);
+status.textContent=items.length?items.length+" notícias disponíveis — "+countries.find(c=>c[0]===country)[1]:"Ainda não há notícias nesta seleção.";
+items.forEach(x=>{
+const a=el("article");a.className="card";
+if(x.image&&/^https:\/\//i.test(x.image)){const im=el("img");im.src=x.image;im.alt="Imagem associada à notícia";im.loading="lazy";im.onerror=()=>im.remove();a.appendChild(im)}
+const meta=el("p",(x.source||"Fonte")+" · "+(x.date||""));meta.className="meta";a.appendChild(meta);
+a.appendChild(el("h3",x.title));a.appendChild(el("p",x.summary||"Resumo indisponível."));
+const b=el("button","Ler resumo");b.className="read";b.onclick=()=>{
+document.getElementById("dialog-title").textContent=x.title;
+document.getElementById("dialog-summary").textContent=x.summary||"Resumo indisponível.";
+const f=document.getElementById("dialog-source");f.replaceChildren();f.appendChild(document.createTextNode("Fonte: "+(x.source||"Fonte")+" — "));
+const link=el("a","Consultar notícia original");link.href=x.url;link.target="_blank";link.rel="noopener noreferrer";f.appendChild(link);dlg.showModal()};
+a.appendChild(b);cards.appendChild(a)
+})
+}
+search.oninput=render;
+document.getElementById("close").onclick=()=>dlg.close();
+const toggle=document.getElementById("chat-toggle"),panel=document.getElementById("chat-panel");
+toggle.onclick=()=>{panel.hidden=!panel.hidden};
+document.getElementById("chat-form").onsubmit=e=>{
+e.preventDefault();const input=document.getElementById("chat-input"),log=document.getElementById("chat-log"),q=input.value.trim();if(!q)return;
+let reply="Sou um assistente automático simples. Para outras questões, utiliza o contacto por e-mail.";
+if(/contact|email|e-mail/i.test(q))reply="Contacta-nos em contacto@noticiaswebne.com.";
+else if(/pa[ií]s|brasil|mo[cç]ambique|portugal/i.test(q))reply="Podes mudar de país no seletor no topo.";
+else if(/desport|econom|tecnolog|cultur|pol[ií]tic/i.test(q))reply="Escolhe a categoria no menu horizontal.";
+log.textContent+="\nTu: "+q+"\nAssistente: "+reply;log.scrollTop=log.scrollHeight;input.value=""
+};
+fetch("./noticias.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Ficheiro indisponível");return r.json()}).then(d=>{news=Array.isArray(d.items)?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url)):[];render()}).catch(()=>{news=[];render();status.textContent="Não foi possível carregar noticias.json."})
 })();
-</script></body></html>
+</script>
+</body>
+  </html>
