@@ -75,15 +75,21 @@ API_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-4.1-mini")
 
 
+def sufficient_facts(item):
+    """Evita enviar títulos ou descrições que repetem o título à API."""
+    title = re.sub(r"\W+", "", item.get("title", "").lower())
+    summary = item.get("summary", "").strip()
+    normalized = re.sub(r"\W+", "", summary.lower())
+    return (len(summary) >= 180 and bool(normalized)
+            and normalized not in title and title not in normalized)
+
+
 def generate_article(item):
     if not API_KEY:
         return ""
     title = item.get("title", "")
     summary = item.get("summary", "")
-    # Um título repetido no resumo não permite criar uma notícia desenvolvida.
-    normalized_title = re.sub(r"\W+", "", title.lower())
-    normalized_summary = re.sub(r"\W+", "", summary.lower())
-    if len(summary) < 180 or normalized_summary in normalized_title or normalized_title in normalized_summary:
+    if not sufficient_facts(item):
         return ""
     prompt = (
         "Redige em português europeu um texto jornalístico ORIGINAL e conciso "
@@ -220,17 +226,25 @@ for code, name, lang, region in countries:
         for item in old.get(code, []) if item.get("url")
     }
     # Limita custos de API: no máximo 2 artigos novos por país por execução.
-    generated = 0
+    attempted = 0
     articles_created = 0
+    insufficient = 0
     for item in current:
         item["article"] = previous_articles.get(item.get("url"), "")
-        if not item["article"] and generated < 2 and API_KEY:
+        if item["article"]:
+            continue
+        if not sufficient_facts(item):
+            insufficient += 1
+            continue
+        if API_KEY and attempted < 2:
+            attempted += 1
             item["article"] = generate_article(item)
-            generated += 1
             if item["article"]:
                 articles_created += 1
 
-    print(name, "artigos novos:", articles_created)
+    print(name, "sem factos suficientes:", insufficient,
+          "pedidos à API:", attempted,
+          "artigos novos:", articles_created)
     items.extend(current)
 
 OUT.write_text(
@@ -250,4 +264,5 @@ OUT.write_text(
 print("Total de notícias:", len(items))
 
 
-                               
+
+    
