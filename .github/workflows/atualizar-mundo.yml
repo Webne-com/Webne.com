@@ -2,8 +2,6 @@
 name: Atualizar Noticias Mundo
 
 on:
-  schedule:
-    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
