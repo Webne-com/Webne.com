@@ -573,6 +573,8 @@ for item in items:
 for group in by_country.values():
     group.sort(key=lambda x: (bool(x.get("article")), x.get("date", "")))
 
+country_stats = {code: {"pedidos": 0, "artigos": 0} for code, *_ in COUNTRIES}
+
 while API_KEY and requests < MAX_API_REQUESTS and any(by_country.values()):
     for code, *_ in COUNTRIES:
         if requests >= MAX_API_REQUESTS:
@@ -581,11 +583,13 @@ while API_KEY and requests < MAX_API_REQUESTS and any(by_country.values()):
             continue
         item = by_country[code].pop(0)
         requests += 1
+        country_stats[code]["pedidos"] += 1
         generated = generate(item)
         if generated:
             item["article"] = generated
             item["article_origin"] = "gemini"
             articles += 1
+            country_stats[code]["artigos"] += 1
 
 # Todas as notícias passam a poder abrir uma janela de leitura interna.
 # Quando não houver artigo original, apresentar APENAS o resumo existente,
@@ -601,6 +605,11 @@ for item in items:
             "Ainda não existe informação suficiente para desenvolver este artigo."
         )
         item["article_origin"] = "resumo"
+
+print("Distribuição dos pedidos Gemini por país:")
+for code, name, *_ in COUNTRIES:
+    stats = country_stats[code]
+    print(f"  {name}: {stats['pedidos']} pedidos; {stats['artigos']} artigos desenvolvidos")
 
 print("Pedidos Gemini nesta execução:", requests)
 print("Artigos desenvolvidos pelo Gemini:", articles)
