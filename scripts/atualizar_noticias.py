@@ -3,6 +3,7 @@
 Não copia notícias integrais; sem dados suficientes, mantém o resumo e a fonte.
 """
 import datetime as dt
+import unicodedata
 import html
 import json
 import os
@@ -21,6 +22,18 @@ MODEL = os.environ.get('OPENAI_MODEL', 'gpt-4.1-mini')
 # Limite prudente: 2 pedidos no total por execução, não 2 por país.
 MAX_API_REQUESTS = max(0, min(int(os.environ.get('MAX_ARTICLES_PER_RUN', '2')), 5))
 MIN_FACT_CHARS = 180
+PER_CATEGORY = 3  # Até três notícias por tema e país.
+GENERAL_LIMIT = 10
+TOPICS = ['Política','Desporto','Economia','Cultura','Tecnologia','Saúde','Educação','Mundo']
+SEARCH_TERMS = {
+ 'pt': ['política governo eleições','futebol desporto','economia negócios','cultura música cinema','tecnologia inovação','saúde medicina','educação escolas','notícias internacionais mundo'],
+ 'en': ['politics government elections','football sports','economy business','culture music cinema','technology innovation','health medicine','education schools','international world news'],
+ 'de': ['Politik Regierung Wahlen','Fußball Sport','Wirtschaft Finanzen','Kultur Musik Kino','Technologie Innovation','Gesundheit Medizin','Bildung Schulen','internationale Nachrichten Welt'],
+ 'fr': ['politique gouvernement élections','football sport','économie entreprises','culture musique cinéma','technologie innovation','santé médecine','éducation écoles','actualités internationales monde'],
+ 'ja': ['政治 選挙 政府','スポーツ サッカー','経済 ビジネス','文化 音楽 映画','技術 テクノロジー','健康 医療','教育 学校','国際 世界 ニュース'],
+ 'zh': ['政治 政府 选举','体育 足球','经济 商业','文化 音乐 电影','科技 技术','健康 医疗','教育 学校','国际 世界 新闻'],
+}
+
 COUNTRIES = [
  ('mz','Moçambique','pt-MZ','MZ',[]),
  ('pt','Portugal','pt-PT','PT',[
@@ -102,10 +115,36 @@ def parse_feed(xml,code,source_name):
             'source':source or source_name,'image':find_image(entry)})
     return output
 
-def google_feed(name,lang,region):
+def google_feed(query,lang,region):
     language=lang.split('-')[0]
-    return ('Google Notícias','https://news.google.com/rss/search?q='+urllib.parse.quote(name)+
+    return ('Google Notícias','https://news.google.com/rss/search?q='+urllib.parse.quote(query)+
        '&hl='+lang+'&gl='+region+'&ceid='+region+':'+language)
+
+def normalize(value):
+    value=unicodedata.normalize('NFKD',value.lower())
+    return ''.join(c for c in value if not unicodedata.combining(c))
+
+# Regras conservadoras: palavras completas evitam que «arte» corresponda a «parte»
+# e «liga» a «obrigação». Prioriza desporto antes de cultura.
+CATEGORY_WORDS = {
+ 'Desporto': r'\b(futebol|football|soccer|sport|sports|desporto|desportos|treinador|atleta|atletas|campeonato|championship|liga|league|jogador|jogadores|partida|match|torneio|tournament|basketball|cricket|tennis|rugby|sportarten|fußball|fussball|deporte|football|スポーツ|サッカー|体育|足球)\b',
+ 'Política': r'\b(politica|politics|politique|politik|governo|government|gouvernement|regierung|eleicoes|eleicao|elections|election|presidente|president|parlamento|parliament|congresso|congress|ministro|minister|politician|政治|选举|政府)\b',
+ 'Economia': r'\b(economia|economy|economic|economics|economique|wirtschaft|negocios|business|empresas|company|companies|mercado|markets|inflacao|inflation|banco|bank|financas|finance|financeiro|precos|prices|poupancas|economia|経済|经济)\b',
+ 'Tecnologia': r'\b(tecnologia|technology|technologie|technologie|tecnologico|software|internet|digital|inteligencia artificial|artificial intelligence|cybersecurity|ciberseguranca|innovation|inovacao|科技|技术|技術|テクノロジー)\b',
+ 'Saúde': r'\b(saude|health|sante|gesundheit|hospital|hospitais|medicina|medicine|medical|doenca|disease|vaccine|vacina|medecine|健康|医疗|医療)\b',
+ 'Educação': r'\b(educacao|education|educacion|bildung|escola|escolas|school|schools|universidade|university|universite|universitat|professores|teachers|students|estudantes|教育|学校)\b',
+ 'Cultura': r'\b(cultura|culture|kultur|musica|music|musik|cinema|cinema|film|filme|filmes|festival|festivais|artes|artista|artist|literatura|literature|livro|books|teatro|theatre|theater|文化|音乐|音楽|映画)\b',
+ 'Mundo': r'\b(mundo|world|international|internacional|internationale|welt|global|diplomacia|diplomacy|外交|国际|世界|国際)\b',
+}
+
+def classify(item, suggested=None):
+    title=normalize(item.get('title',''))
+    # Evita etiquetas incorretas vindas de pesquisas temáticas: desporto tem
+    # precedência sobre cultura, mesmo quando um feed de cultura o encontrou.
+    for name in ('Desporto','Política','Economia','Tecnologia','Saúde','Educação','Cultura','Mundo'):
+        if re.search(CATEGORY_WORDS[name],title,re.I): return name
+    # A categoria da pesquisa é apenas um indicador quando o título é ambíguo.
+    return suggested if suggested in TOPICS else 'Outras'
 
 def enough_facts(item):
     title=re.sub(r'\W+','',item['title'].lower())
@@ -148,19 +187,54 @@ old_by_url={i.get('url'):i for i in old_data.get('items',[]) if i.get('url')}
 print('Chave OPENAI_API_KEY disponível:',bool(API_KEY))
 items=[]; requests=0; articles=0; insufficient=0
 for code,name,lang,region,feeds in COUNTRIES:
-    collected=[]; seen=set()
-    # Prioriza feeds editoriais diretos; usa Google Notícias para completar os 10.
-    for source,url in feeds+[google_feed(name,lang,region)]:
-        if len(collected)>=10: break
+    collected=[]; seen=set(); counts={topic:0 for topic in TOPICS}
+
+    def add_item(item, suggested=None, limit=None):
+        url=item.get('url','')
+        if not url or url in seen: return False
+        item['category']=classify(item,suggested)
+        if limit is not None and counts.get(item['category'],0)>=limit: return False
+        seen.add(url)
+        collected.append(item)
+        if item['category'] in counts: counts[item['category']]+=1
+        return True
+
+    # Primeiro as fontes editoriais, sem ocupar toda a quota de um único tema.
+    for source,url in feeds:
         try:
-            entries=parse_feed(download(url),code,source)
-            for item in entries:
-                if item['url'] in seen: continue
-                seen.add(item['url']); collected.append(item)
-                if len(collected)>=10: break
+            for item in parse_feed(download(url),code,source):
+                add_item(item,limit=PER_CATEGORY)
         except Exception as exc:
             print(name,source,'RSS indisponível:',type(exc).__name__)
-    if not collected: collected=old_by_country.get(code,[])[:10]
+
+    # Pesquisa por cada uma das oito categorias, em TODOS os 13 países.
+    language=lang.split('-')[0]
+    for topic,terms in zip(TOPICS,SEARCH_TERMS.get(language,SEARCH_TERMS['en'])):
+        if counts[topic]>=PER_CATEGORY: continue
+        source,url=google_feed(name+' '+terms,lang,region)
+        try:
+            for item in parse_feed(download(url),code,source):
+                if counts[topic]>=PER_CATEGORY: break
+                # Não desloca uma notícia de desporto para cultura, por exemplo.
+                if classify(item,topic)!=topic: continue
+                add_item(item,topic,PER_CATEGORY)
+        except Exception as exc:
+            print(name,topic,'RSS indisponível:',type(exc).__name__)
+
+    # Complemento geral, para a página inicial e assuntos não classificados.
+    source,url=google_feed(name,lang,region)
+    try:
+        for item in parse_feed(download(url),code,source):
+            if len(collected)>=GENERAL_LIMIT+len(TOPICS)*PER_CATEGORY: break
+            add_item(item)
+    except Exception as exc:
+        print(name,'RSS geral indisponível:',type(exc).__name__)
+
+    # Se a rede falhar, mantém as notícias anteriores, sem duplicados.
+    for old in old_by_country.get(code,[]):
+        if not collected or (len(collected)<GENERAL_LIMIT and old.get('url') not in seen):
+            add_item(dict(old),old.get('category'))
+
     new_for_country=0
     for item in collected:
         prev=old_by_url.get(item.get('url'),{})
@@ -174,7 +248,7 @@ for code,name,lang,region,feeds in COUNTRIES:
                 item['article']=generate(item)
                 if item['article']:
                     articles+=1; new_for_country+=1
-    print(name,'notícias:',len(collected),'artigos novos:',new_for_country)
+    print(name,'notícias:',len(collected),'categorias:',{k:v for k,v in counts.items() if v},'artigos novos:',new_for_country)
     items.extend(collected)
 OUT.write_text(json.dumps({'updated_at':dt.datetime.now(dt.timezone.utc).isoformat(),
                           'items':items},ensure_ascii=False,indent=2),encoding='utf-8')
