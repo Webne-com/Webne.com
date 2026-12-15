@@ -254,7 +254,7 @@ a.appendChild(meta);
 a.appendChild(el("h3",x.title));
 a.appendChild(el("p",x.summary||"Resumo indisponível."));
 
-const b=el("button",x.article?"Ler notícia completa":"Ler informação disponível");
+const b=el("button",x.article?"Ler artigo no Notícias Webne":"Ler informação disponível");
 b.type="button";
 b.className="read";
 
@@ -266,7 +266,7 @@ article.replaceChildren();
 const paragraphs=String(x.article||"").split(/\n\s*\n/).filter(Boolean);
 paragraphs.forEach(text=>article.appendChild(el("p",text)));
 document.getElementById("dialog-note").textContent=x.article
-?"Artigo produzido automaticamente. Consulta a fonte original para confirmar as informações."
+?"Artigo produzido automaticamente com base nas informações disponíveis. Confirma os factos na fonte original."
 :"Esta notícia ainda não tem um artigo desenvolvido. Mostramos apenas a informação disponível na fonte.";
 const photo=document.getElementById("dialog-image");
 photo.hidden=true;
@@ -381,4 +381,5 @@ detectarPais();
   </html>
 
 
- 
+
+  
