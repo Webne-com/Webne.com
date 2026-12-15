@@ -184,21 +184,20 @@ render();
 };
 
 function getCategory(x){
-const v=String(x.category||x.section||x.topic||"").toLowerCase();
-const t=String(x.title||"").toLowerCase();
+const v=String(x.category||x.section||x.topic||"");
+if(categories.includes(v)&&v!=="Início")return v;
+const title=String(x.title||"").toLowerCase();
 const rules=[
-["Política",/pol[ií]tic|govern|elei[cç]|president|parlament/],
-["Desporto",/desport|futebol|sport|football|liga|campeon/],
-["Economia",/econom|neg[oó]ci|finance|mercad|infla[cç]|business/],
-["Cultura",/cultur|m[uú]sic|cinema|arte|festival/],
-["Tecnologia",/tecnolog|intelig[eê]ncia artificial|software|digital|tech/],
-["Saúde",/sa[uú]de|hospital|medicin|health/],
-["Educação",/educa[cç]|escola|universid|school/],
-["Mundo",/mundo|internacion|world/]
+["Desporto",/\b(desporto|futebol|football|soccer|sport|sports|treinador|atleta|campeonato|liga|league|jogador|rugby|tennis)\b/i],
+["Política",/\b(política|politica|governo|government|eleições|eleicao|elections|presidente|president|parlamento|parliament)\b/i],
+["Economia",/\b(economia|economy|economic|negócios|business|mercado|market|inflação|inflation|banco|bank|poupanças|preços)\b/i],
+["Tecnologia",/\b(tecnologia|technology|software|digital|internet|inovação|innovation)\b/i],
+["Saúde",/\b(saúde|saude|health|hospital|medicina|medicine|vacina)\b/i],
+["Educação",/\b(educação|educacao|education|escola|school|universidade|university)\b/i],
+["Cultura",/\b(cultura|culture|música|musica|music|cinema|filme|festival|artista|teatro|literatura)\b/i],
+["Mundo",/\b(mundo|world|internacional|international|global)\b/i]
 ];
-return rules.find(r=>r[0].toLowerCase()===v)?.[0]
-||rules.find(r=>r[1].test(v+" "+t))?.[0]
-||"Outras";
+return rules.find(r=>r[1].test(title))?.[0]||"Outras";
 }
 
 function render(){
@@ -369,4 +368,5 @@ detectarPais();
 </script>
 </body>
   </html>
-  
+
+ 
