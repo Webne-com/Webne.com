@@ -71,7 +71,7 @@ SEARCH_TERMS = {
 
 COUNTRIES = [
     ("mz", "Moçambique", "pt-MZ", "MZ", [
-        ("RFI África", "https://www.rfi.fr/pt/áfrica/rss")
+        ("RFI África", "https://www.rfi.fr/pt/%C3%A1frica/rss")
     ]),
     ("pt", "Portugal", "pt-PT", "PT", [
         ("RTP Notícias", "https://www.rtp.pt/noticias/rss/pais"),
@@ -79,22 +79,27 @@ COUNTRIES = [
         ("RTP Desporto", "https://www.rtp.pt/noticias/rss/desporto")
     ]),
     ("br", "Brasil", "pt-BR", "BR", [
-        ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml")
+        ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"),
+        ("G1 Brasil", "https://g1.globo.com/rss/g1/")
     ]),
     ("us", "Estados Unidos", "en-US", "US", [
-        ("NPR News", "https://feeds.npr.org/1001/rss.xml")
+        ("NPR News", "https://feeds.npr.org/1001/rss.xml"),
+        ("NPR National", "https://feeds.npr.org/1003/rss.xml")
     ]),
     ("in", "Índia", "en-IN", "IN", [
-        ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss")
+        ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
+        ("Indian Express", "https://indianexpress.com/section/india/feed/")
     ]),
     ("gb", "Reino Unido", "en-GB", "GB", [
         ("BBC UK", "https://feeds.bbci.co.uk/news/uk/rss.xml")
     ]),
     ("ca", "Canadá", "en-CA", "CA", [
-        ("CBC Canada", "https://www.cbc.ca/cmlink/rss-canada")
+        ("CBC Canada", "https://www.cbc.ca/cmlink/rss-canada"),
+        ("Global News Canada", "https://globalnews.ca/feed/")
     ]),
     ("de", "Alemanha", "de-DE", "DE", [
-        ("DW Alemanha", "https://rss.dw.com/rdf/rss-de-all")
+        ("DW Alemanha", "https://rss.dw.com/rdf/rss-de-all"),
+        ("Tagesschau", "https://www.tagesschau.de/xml/rss2")
     ]),
     ("fr", "França", "fr-FR", "FR", [
         ("France 24", "https://www.france24.com/fr/france/rss")
@@ -103,13 +108,16 @@ COUNTRIES = [
         ("ABC Australia", "https://www.abc.net.au/news/feed/51120/rss.xml")
     ]),
     ("jp", "Japão", "ja-JP", "JP", [
-        ("NHK World", "https://www3.nhk.or.jp/rss/news/cat0.xml")
+        ("NHK World", "https://www3.nhk.or.jp/rss/news/cat0.xml"),
+        ("Japan Times", "https://www.japantimes.co.jp/feed/")
     ]),
     ("za", "África do Sul", "en-ZA", "ZA", [
-        ("News24", "https://feeds.news24.com/articles/news24/TopStories/rss")
+        ("News24", "https://feeds.news24.com/articles/news24/TopStories/rss"),
+        ("SABC News", "https://www.sabcnews.com/sabcnews/feed/")
     ]),
     ("cn", "China", "zh-CN", "CN", [
-        ("China Daily", "https://www.chinadaily.com.cn/rss/china_rss.xml")
+        ("China Daily", "https://www.chinadaily.com.cn/rss/china_rss.xml"),
+        ("China Daily Global", "https://www.chinadaily.com.cn/rss/world_rss.xml")
     ])
 ]
 
@@ -207,6 +215,29 @@ def article_image(url):
     except Exception:
         return ""
 
+
+
+def publisher_url(url):
+    """Tenta seguir um redirecionamento Google Notícias até ao editor original.
+
+    Alguns links Google são páginas intermediárias e não podem ser resolvidos;
+    nesses casos não se inventa nem associa uma imagem de outra notícia.
+    """
+    host = urllib.parse.urlparse(url).hostname or ""
+    if host not in ("news.google.com", "www.news.google.com"):
+        return url
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=6) as response:
+            final = response.geturl()
+        final_host = urllib.parse.urlparse(final).hostname or ""
+        if final.startswith("https://") and final_host not in (
+            "news.google.com", "www.news.google.com", "google.com", "www.google.com"
+        ):
+            return final
+    except Exception:
+        pass
+    return ""
 
 def download(url):
     req = urllib.request.Request(
@@ -432,7 +463,7 @@ for code, name, lang, region, feeds in COUNTRIES:
             for item in parse_feed(download(url), code, source):
                 add_item(item, limit=PER_CATEGORY)
         except Exception as exc:
-            print(name, source, "RSS indisponível:", type(exc).__name__)
+            print(name, source, "RSS indisponível:", type(exc).__name__, str(exc)[:100])
 
     language = lang.split("-")[0]
 
@@ -455,7 +486,7 @@ for code, name, lang, region, feeds in COUNTRIES:
                 add_item(item, topic, PER_CATEGORY)
 
         except Exception as exc:
-            print(name, topic, "RSS indisponível:", type(exc).__name__)
+            print(name, topic, "RSS indisponível:", type(exc).__name__, str(exc)[:100])
 
     source, url = google_feed(name, lang, region)
 
@@ -476,6 +507,7 @@ for code, name, lang, region, feeds in COUNTRIES:
 
     new_for_country = 0
     image_lookups = 0
+    unresolved_google = 0
 
     for item in collected:
         prev = old_by_url.get(item.get("url"), {})
@@ -485,13 +517,13 @@ for code, name, lang, region, feeds in COUNTRIES:
             or image_url(prev.get("image"))
         )
 
-        if (
-            not item["image"]
-            and image_lookups < 8
-            and not item.get("url", "").startswith("https://news.google.com/")
-        ):
+        if not item["image"] and image_lookups < 12:
             image_lookups += 1
-            item["image"] = article_image(item["url"])
+            resolved = publisher_url(item["url"])
+            if resolved:
+                item["image"] = article_image(resolved)
+            elif "news.google.com" in item["url"]:
+                unresolved_google += 1
 
         item["article"] = prev.get("article", "")
 
@@ -511,6 +543,7 @@ for code, name, lang, region, feeds in COUNTRIES:
         "notícias:", len(collected),
         "categorias:", {k: v for k, v in counts.items() if v},
         "com imagens:", sum(bool(x.get("image")) for x in collected),
+        "Google sem URL original:", unresolved_google,
         "artigos novos:", new_for_country
     )
 
