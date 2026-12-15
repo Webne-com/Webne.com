@@ -20,7 +20,7 @@ OUT = ROOT / "noticias.json"
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-lite")
-MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "3")), 5))
+MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "0")), 5))
 MIN_FACT_CHARS = 180
 PER_CATEGORY = 3
 GENERAL_LIMIT = 10
@@ -366,47 +366,57 @@ def enough_facts(item):
 def generate(item):
     prompt = (
         "Escreve em português europeu um texto jornalístico ORIGINAL, "
-        "de 2 a 4 parágrafos, apenas com factos explícitos no título "
-        "e na descrição RSS abaixo. Não inventes números, datas, "
-        "citações ou acontecimentos. Não copies frases longas da fonte. "
-        "Se não houver informação suficiente, responde apenas "
+        "de 2 a 4 parágrafos, somente com factos explícitos no título "
+        "e descrição RSS abaixo. Não inventes números, datas, citações, "
+        "contexto ou acontecimentos. Não copies frases longas do texto "
+        "de origem. Se não houver informação suficiente, responde apenas "
         "INSUFICIENTE. Não afirmes que leste a notícia integral.\n\n"
         f"Título: {item['title']}\n"
         f"Descrição: {item['summary']}\n"
         f"Fonte: {item['source']}"
     )
+
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
+        "systemInstruction": {"parts": [{"text": "És um editor rigoroso. Nunca inventes factos."}]},
         "generationConfig": {"maxOutputTokens": 900, "temperature": 0.2}
     }).encode("utf-8")
-    endpoint = (
+
+    req = urllib.request.Request(
         "https://generativelanguage.googleapis.com/v1beta/models/"
         + urllib.parse.quote(MODEL, safe="")
-        + ":generateContent"
-    )
-    req = urllib.request.Request(
-        endpoint,
+        + ":generateContent",
         data=body,
-        headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"},
+        headers={
+            "x-goog-api-key": API_KEY,
+            "Content-Type": "application/json"
+        },
         method="POST"
     )
+
     try:
         with urllib.request.urlopen(req, timeout=40) as response:
             data = json.load(response)
-        output = "\n".join(
+
+        output = "\\n".join(
             part.get("text", "")
             for candidate in data.get("candidates", [])
             for part in candidate.get("content", {}).get("parts", [])
-            if isinstance(part.get("text"), str)
+            if isinstance(part, dict)
         ).strip()
+
         if output.upper().startswith("INSUFICIENTE") or len(output) < 180:
             return ""
+
         return output[:5000]
+
     except urllib.error.HTTPError as exc:
-        print("Gemini API HTTP:", exc.code)
+        print("API HTTP:", exc.code, "(sem revelar segredos)")
     except Exception as exc:
-        print("Gemini API erro:", type(exc).__name__)
+        print("API erro:", type(exc).__name__)
+
     return ""
+
 
 try:
     old_data = (
