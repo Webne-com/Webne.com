@@ -18,9 +18,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "noticias.json"
 
-API_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
-MODEL = os.environ.get("OPENAI_MODEL", "gpt-4.1-mini")
-MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "0")), 5))
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-lite")
+MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "3")), 5))
 MIN_FACT_CHARS = 180
 PER_CATEGORY = 3
 GENERAL_LIMIT = 10
@@ -366,56 +366,47 @@ def enough_facts(item):
 def generate(item):
     prompt = (
         "Escreve em português europeu um texto jornalístico ORIGINAL, "
-        "de 2 a 4 parágrafos, somente com factos explícitos no título "
-        "e descrição RSS abaixo. Não inventes números, datas, citações, "
-        "contexto ou acontecimentos. Não copies frases longas do texto "
-        "de origem. Se não houver informação suficiente, responde apenas "
+        "de 2 a 4 parágrafos, apenas com factos explícitos no título "
+        "e na descrição RSS abaixo. Não inventes números, datas, "
+        "citações ou acontecimentos. Não copies frases longas da fonte. "
+        "Se não houver informação suficiente, responde apenas "
         "INSUFICIENTE. Não afirmes que leste a notícia integral.\n\n"
         f"Título: {item['title']}\n"
         f"Descrição: {item['summary']}\n"
         f"Fonte: {item['source']}"
     )
-
     body = json.dumps({
-        "model": MODEL,
-        "instructions": "És um editor rigoroso. Nunca inventes factos.",
-        "input": prompt,
-        "max_output_tokens": 550
-    }).encode()
-
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"maxOutputTokens": 900, "temperature": 0.2}
+    }).encode("utf-8")
+    endpoint = (
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        + urllib.parse.quote(MODEL, safe="")
+        + ":generateContent"
+    )
     req = urllib.request.Request(
-        "https://api.openai.com/v1/responses",
+        endpoint,
         data=body,
-        headers={
-            "Authorization": "Bearer " + API_KEY,
-            "Content-Type": "application/json"
-        },
+        headers={"x-goog-api-key": API_KEY, "Content-Type": "application/json"},
         method="POST"
     )
-
     try:
         with urllib.request.urlopen(req, timeout=40) as response:
             data = json.load(response)
-
         output = "\n".join(
-            content.get("text", "")
-            for block in data.get("output", [])
-            for content in block.get("content", [])
-            if content.get("type") == "output_text"
+            part.get("text", "")
+            for candidate in data.get("candidates", [])
+            for part in candidate.get("content", {}).get("parts", [])
+            if isinstance(part.get("text"), str)
         ).strip()
-
         if output.upper().startswith("INSUFICIENTE") or len(output) < 180:
             return ""
-
         return output[:5000]
-
     except urllib.error.HTTPError as exc:
-        print("API HTTP:", exc.code, "(sem revelar segredos)")
+        print("Gemini API HTTP:", exc.code)
     except Exception as exc:
-        print("API erro:", type(exc).__name__)
-
+        print("Gemini API erro:", type(exc).__name__)
     return ""
-
 
 try:
     old_data = (
@@ -436,7 +427,7 @@ old_by_url = {
     if item.get("url")
 }
 
-print("Chave OPENAI_API_KEY disponível:", bool(API_KEY))
+print("Chave GEMINI_API_KEY disponível:", bool(API_KEY))
 
 items = []
 requests = 0
