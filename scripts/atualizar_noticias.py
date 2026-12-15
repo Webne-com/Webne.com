@@ -72,16 +72,28 @@ def image_url(url):
     return url
 
 def find_image(entry):
+    """Usa apenas URLs de imagem fornecidas no próprio RSS/Atom da fonte."""
     candidates=[]
-    for tag in (MEDIA+'content', MEDIA+'thumbnail', 'enclosure'):
-        for node in entry.findall(tag):
-            typ=node.get('type','')
-            if not typ or typ.startswith('image/'):
-                candidates.append(node.get('url',''))
+    # Alguns editores publicam a fotografia em media:group, media:content,
+    # media:thumbnail, enclosure ou elementos image/thumbnail próprios.
+    for node in entry.iter():
+        tag=node.tag.rsplit('}',1)[-1].lower()
+        if tag in ('content','thumbnail','enclosure','image','imageurl','picture'):
+            typ=(node.get('type') or node.get('medium') or '').lower()
+            url=node.get('url') or node.get('href') or ''
+            if url and (typ in ('','image') or typ.startswith('image/')):
+                candidates.append(url)
+            if tag in ('imageurl','picture') and node.text:
+                candidates.append(node.text.strip())
     for tag in ('description',CONTENT+'encoded','summary',ATOM+'content'):
         raw=html.unescape(entry.findtext(tag) or '')
-        candidates += re.findall(r'<img\b[^>]*\bsrc=[\"\']([^\"\']+)',raw,re.I)
-    return next((u for c in candidates if (u:=image_url(c))), '')
+        candidates.extend(re.findall(r'<img\b[^>]*\b(?:src|data-src)=["\']([^"\']+)',raw,re.I))
+    # Não usar avatares, logos ou imagens genéricas para notícias.
+    for candidate in candidates:
+        url=image_url(candidate)
+        if url and not re.search(r'(?:logo|avatar|favicon|placeholder|default_image)',urllib.parse.urlparse(url).path,re.I):
+            return url
+    return ''
 
 def download(url):
     req=urllib.request.Request(url,headers={'User-Agent':'NoticiasWebne/2.0 (+https://noticiaswebne.com)'})
@@ -93,7 +105,7 @@ def parse_feed(xml,code,source_name):
     entries=root.findall('./channel/item')
     if not entries: entries=root.findall(ATOM+'entry')
     output=[]
-    for entry in entries[:25]:
+    for entry in entries[:40]:
         def val(*tags):
             for tag in tags:
                 txt=entry.findtext(tag)
@@ -191,7 +203,12 @@ for code,name,lang,region,feeds in COUNTRIES:
 
     def add_item(item, suggested=None, limit=None):
         url=item.get('url','')
-        if not url or url in seen: return False
+        if not url: return False
+        if url in seen:
+            existing=next((x for x in collected if x.get('url')==url),None)
+            if existing is not None and not existing.get('image') and item.get('image'):
+                existing['image']=item['image']
+            return False
         item['category']=classify(item,suggested)
         if limit is not None and counts.get(item['category'],0)>=limit: return False
         seen.add(url)
@@ -248,7 +265,7 @@ for code,name,lang,region,feeds in COUNTRIES:
                 item['article']=generate(item)
                 if item['article']:
                     articles+=1; new_for_country+=1
-    print(name,'notícias:',len(collected),'categorias:',{k:v for k,v in counts.items() if v},'artigos novos:',new_for_country)
+    print(name,'notícias:',len(collected),'categorias:',{k:v for k,v in counts.items() if v},'com imagem:',sum(bool(x.get('image')) for x in collected),'artigos novos:',new_for_country)
     items.extend(collected)
 OUT.write_text(json.dumps({'updated_at':dt.datetime.now(dt.timezone.utc).isoformat(),
                           'items':items},ensure_ascii=False,indent=2),encoding='utf-8')
