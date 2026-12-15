@@ -36,6 +36,7 @@ nav button.active{background:#2052dc;color:white}
 .card,.info{background:white;border-radius:14px;overflow:hidden;padding:16px;margin-bottom:12px}
 .card img{width:calc(100% + 32px);margin:-16px -16px 10px;aspect-ratio:16/9;object-fit:cover}
 .card p{line-height:1.5}
+.image-note{font-size:13px;color:#596a82;background:#f4f7ff;padding:10px;border-radius:8px}
 .article-body{line-height:1.8;font-size:17px;white-space:pre-line}
 .article-note{font-size:14px;color:#596a82}
 #dialog img{width:100%;max-height:320px;object-fit:cover;border-radius:10px}
@@ -233,7 +234,17 @@ const im=el("img");
 im.src=x.image;
 im.alt="Imagem fornecida pela fonte";
 im.loading="lazy";
-im.onerror=()=>im.remove();
+im.onerror=()=>{
+  im.remove();
+  const notice=el("p","Fotografia indisponível neste site. ");
+  notice.className="image-note";
+  const original=el("a","Ver na fonte original");
+  original.href=x.url;
+  original.target="_blank";
+  original.rel="noopener noreferrer";
+  notice.appendChild(original);
+  a.insertBefore(notice,a.firstChild);
+};
 a.appendChild(im);
 }
 
@@ -368,5 +379,6 @@ detectarPais();
 </script>
 </body>
   </html>
+
 
  
