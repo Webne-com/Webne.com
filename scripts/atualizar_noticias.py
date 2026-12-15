@@ -20,7 +20,7 @@ OUT = ROOT / "noticias.json"
 
 API_KEY = os.environ.get("OPENAI_API_KEY", "").strip()
 MODEL = os.environ.get("OPENAI_MODEL", "gpt-4.1-mini")
-MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "2")), 5))
+MAX_API_REQUESTS = max(0, min(int(os.environ.get("MAX_ARTICLES_PER_RUN", "0")), 5))
 MIN_FACT_CHARS = 180
 PER_CATEGORY = 3
 GENERAL_LIMIT = 10
@@ -109,15 +109,18 @@ COUNTRIES = [
     ]),
     ("jp", "Japão", "ja-JP", "JP", [
         ("NHK World", "https://www3.nhk.or.jp/rss/news/cat0.xml"),
-        ("Japan Times", "https://www.japantimes.co.jp/feed/")
+        ("Japan Times", "https://www.japantimes.co.jp/feed/"),
+        ("Nippon.com", "https://www.nippon.com/en/rss/")
     ]),
     ("za", "África do Sul", "en-ZA", "ZA", [
         ("News24", "https://feeds.news24.com/articles/news24/TopStories/rss"),
-        ("SABC News", "https://www.sabcnews.com/sabcnews/feed/")
+        ("SABC News", "https://www.sabcnews.com/sabcnews/feed/"),
+        ("Daily Maverick", "https://www.dailymaverick.co.za/feed/")
     ]),
     ("cn", "China", "zh-CN", "CN", [
         ("China Daily", "https://www.chinadaily.com.cn/rss/china_rss.xml"),
-        ("China Daily Global", "https://www.chinadaily.com.cn/rss/world_rss.xml")
+        ("China Daily Global", "https://www.chinadaily.com.cn/rss/world_rss.xml"),
+        ("CGTN", "https://www.cgtn.com/subscribe/rss/section/china.xml")
     ])
 ]
 
@@ -254,6 +257,10 @@ def parse_feed(xml, code, source_name):
 
     if not entries:
         entries = root.findall(ATOM + "entry")
+    if not entries:
+        entries = root.findall(".//{http://purl.org/rss/1.0/}item")
+    if not entries:
+        entries = root.findall("./item")
 
     output = []
 
@@ -508,6 +515,7 @@ for code, name, lang, region, feeds in COUNTRIES:
     new_for_country = 0
     image_lookups = 0
     unresolved_google = 0
+    feed_images = sum(bool(image_url(x.get("image"))) for x in collected)
 
     for item in collected:
         prev = old_by_url.get(item.get("url"), {})
@@ -543,6 +551,7 @@ for code, name, lang, region, feeds in COUNTRIES:
         "notícias:", len(collected),
         "categorias:", {k: v for k, v in counts.items() if v},
         "com imagens:", sum(bool(x.get("image")) for x in collected),
+        "imagens diretas RSS:", feed_images,
         "Google sem URL original:", unresolved_google,
         "artigos novos:", new_for_country
     )
@@ -562,6 +571,8 @@ OUT.write_text(
 )
 
 print("Total de notícias:", len(items))
+print("TOTAL COM IMAGENS:", sum(bool(x.get("image")) for x in items))
+print("TOTAL SEM IMAGENS:", sum(not bool(x.get("image")) for x in items))
 print("Sem factos suficientes:", insufficient)
 print("Pedidos à API:", requests)
 print("Artigos novos:", articles)
