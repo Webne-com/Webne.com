@@ -115,7 +115,9 @@ COUNTRIES = [
     ("za", "África do Sul", "en-ZA", "ZA", [
         ("News24", "https://feeds.news24.com/articles/news24/TopStories/rss"),
         ("SABC News", "https://www.sabcnews.com/sabcnews/feed/"),
-        ("Daily Maverick", "https://www.dailymaverick.co.za/feed/")
+        ("Daily Maverick", "https://www.dailymaverick.co.za/feed/"),
+        ("BBC África", "https://feeds.bbci.co.uk/news/world/africa/rss.xml"),
+        ("GroundUp", "https://groundup.org.za/rss/")
     ]),
     ("cn", "China", "zh-CN", "CN", [
         ("China Daily", "https://www.chinadaily.com.cn/rss/china_rss.xml"),
@@ -468,6 +470,10 @@ for code, name, lang, region, feeds in COUNTRIES:
     for source, url in feeds:
         try:
             for item in parse_feed(download(url), code, source):
+                if code == "za" and source == "BBC África":
+                    subject = (item.get("title", "") + " " + item.get("summary", "")).lower()
+                    if not re.search(r"south africa|south african|johannesburg|cape town|pretoria|ramaphosa|anc\b|springboks|durban", subject):
+                        continue
                 add_item(item, limit=PER_CATEGORY)
         except Exception as exc:
             print(name, source, "RSS indisponível:", type(exc).__name__, str(exc)[:100])
@@ -515,6 +521,7 @@ for code, name, lang, region, feeds in COUNTRIES:
     new_for_country = 0
     image_lookups = 0
     unresolved_google = 0
+    max_image_lookups = 20 if code in ("jp", "za") else 12
     feed_images = sum(bool(image_url(x.get("image"))) for x in collected)
 
     for item in collected:
@@ -525,7 +532,7 @@ for code, name, lang, region, feeds in COUNTRIES:
             or image_url(prev.get("image"))
         )
 
-        if not item["image"] and image_lookups < 12:
+        if not item["image"] and image_lookups < max_image_lookups:
             image_lookups += 1
             resolved = publisher_url(item["url"])
             if resolved:
