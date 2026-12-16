@@ -319,10 +319,114 @@
       "article": "ガンビアでは本日大統領選挙が実施され、同国における独裁政権の終焉から約10年を経て、重要な政治的節目を迎えている。今回の投票により、現職国家元首のアダマ・バロウが3期目を確保するのか、あるいは野党指導者の1人が政権を掌握するのかが決定される。\n\n選挙戦におけるバロウの主な対立候補には、ウサイヌ・ダーボエとタリブ・アフメド・ベンスダが含まれている。開票結果によって、政権の継続か、あるいは政権交代かが決まることになる。"
     }
   },
-  "https://www.rfi.fr/pt/%C3%A1frica/20261203-14-anos-depois-de-descobrir-as-suas-primeiras-reservas-qu%C3%A9nia-come%C3%A7a-a-produzir-petr%C3%B3leo": {},
-  "https://www.rfi.fr/pt/%C3%A1frica/20261202-oim-estima-que-poder%C3%A3o-ter-morrido-mais-de-100-migrantes-ao-largo-da-maurit%C3%A2nia-nos-%C3%BAltimos-dias": {},
-  "https://www.rfi.fr/pt/programas/desporto/20261130-jovens-promessas-portuguesas-e-brasileiras-brilharam-nos-jogos-ol%C3%ADmpicos-da-juventude": {},
-  "https://www.rfi.fr/pt/%C3%A1frica/20261127-governo-mo%C3%A7ambicano-apela-%C3%A0-luta-contra-casamento-infantil": {},
+  "https://www.rfi.fr/pt/%C3%A1frica/20261203-14-anos-depois-de-descobrir-as-suas-primeiras-reservas-qu%C3%A9nia-come%C3%A7a-a-produzir-petr%C3%B3leo": {
+    "pt": {
+      "title": "14 anos depois de descobrir as suas primeiras reservas, Quénia começa a produzir petróleo",
+      "summary": "O Quénia começou nesta quarta-feira a extrair o seu próprio petróleo, um passo que o seu presidente William Ruto qualificou de \"histórico\", apesar de a contribuição do Quénia para a produção mundial de hidrocarbonetos vir a ser modesta comparativamente a outros países produtores de ouro negro, como por exemplo a Arábia Saudita.",
+      "article": "O Quénia iniciou esta quarta-feira a extração de petróleo, 14 anos após a descoberta das primeiras reservas no país. O presidente William Ruto classificou o momento como histórico.\n\nApesar do início da produção, a contribuição queniana para o mercado global de hidrocarbonetos deverá ser modesta. O volume previsto é reduzido quando comparado com o de grandes produtores mundiais, como a Arábia Saudita."
+    },
+    "en": {
+      "title": "14 years after discovering its first reserves, Kenya begins producing oil",
+      "summary": "Kenya began extracting its own oil this Wednesday, a step that President William Ruto described as \"historic,\" despite Kenya's contribution to global hydrocarbon production being modest compared to other black gold-producing countries, such as Saudi Arabia.",
+      "article": "Kenya began oil extraction this Wednesday, 14 years after the discovery of the first reserves in the country. President William Ruto classified the moment as historic.\n\nDespite the start of production, the Kenyan contribution to the global hydrocarbon market is expected to be modest. The projected volume is small when compared to major global producers, such as Saudi Arabia."
+    },
+    "zh": {
+      "title": "Kenia开始开采石油，距离发现其首个储量14年后",
+      "summary": "Kenia于本周三开始开采自己的石油，总统William Ruto将这一步骤形容为“历史性的”，尽管与沙特阿拉伯等其他黑金生产国相比，Kenia对全球碳氢化合物产量的贡献与这些国家相比将是微不足道的。",
+      "article": "Kenia于本周三开始开采石油，距离在该国发现首个储量已过去14年。总统William Ruto将这一时刻评为历史性的。\n\n尽管开始了生产，但Kenia对全球碳氢化合物市场的贡献预计将是适度的。与沙特阿拉伯等全球主要产油国相比，预计的产量较小。"
+    },
+    "fr": {
+      "title": "14 ans après avoir découvert ses premières réserves, le Kenya commence à produire du pétrole",
+      "summary": "Le Kenya a commencé ce mercredi à extraire son propre pétrole, une étape que son président William Ruto a qualifiée d'\"historique\", bien que la contribution du Kenya à la production mondiale d'hydrocarbures sera modeste par rapport à d'autres pays producteurs d'or noir, comme par exemple l'Arabie saoudite.",
+      "article": "Le Kenya a entamé ce mercredi l'extraction de pétrole, 14 ans après la découverte des premières réserves dans le pays. Le président William Ruto a qualifié ce moment d'historique.\n\nMalgré le début de la production, la contribution kényane au marché mondial des hydrocarbures devrait être modeste. Le volume prévu est réduit par rapport à celui des grands producteurs mondiaux, comme l'Arabie saoudite."
+    },
+    "de": {
+      "title": "14 Jahre nach Entdeckung der ersten Reserven beginnt Kenia mit der Erdölproduktion",
+      "summary": "Kenia hat an diesem Mittwoch damit begonnen, sein eigenes Erdöl zu fördern, ein Schritt, den Präsident William Ruto als „historisch“ bezeichnete, obwohl Kenias Beitrag zur weltweiten Kohlenwasserstoffproduktion im Vergleich zu anderen Förderländern von schwarzem Gold wie beispielsweise Saudi-Arabien bescheiden ausfallen wird.",
+      "article": "Kenia hat an diesem Mittwoch, 14 Jahre nach der Entdeckung der ersten Reserven im Land, mit der Erdölförderung begonnen. Präsident William Ruto stufte den Moment als historisch ein.\n\nTrotz des Produktionsbeginns dürfte der kenianische Beitrag zum globalen Kohlenwasserstoffmarkt bescheiden sein. Das voraussichtliche Volumen ist im Vergleich zu großen weltweiten Produzenten wie Saudi-Arabien gering."
+    },
+    "ja": {
+      "title": "最初の埋蔵量発見から14年、ケニアが石油生産を開始",
+      "summary": "ケニアは今週水曜日、自国の石油採掘を開始した。ウィリアム・ルト大統領はこれを「歴史的」と表現したが、サウジアラビアなどの他の黒い黄金の生産国と比較すると、世界の炭化水素生産に対するケニアの貢献度は控えめなものとなる。",
+      "article": "ケニアは今週水曜日、国内で最初の埋蔵量が発見されてから14年を経て、石油の採掘を開始した。ウィリアム・ルト大統領はこの瞬間を歴史的なものと表現した。\n\n生産開始にもかかわらず、世界の炭化水素市場に対するケニアの貢献度は控えめになると予想されている。サウジアラビアのような世界の主要な生産国と比較すると、予測される生産量は少ない。"
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261202-oim-estima-que-poder%C3%A3o-ter-morrido-mais-de-100-migrantes-ao-largo-da-maurit%C3%A2nia-nos-%C3%BAltimos-dias": {
+    "pt": {
+      "title": "OIM estima que \"poderão ter morrido mais de 100 migrantes\" ao largo da Mauritânia nos últimos dias",
+      "summary": "Um novo drama da emigração poderá ter resultado em mais de 100 mortos num navio ao largo da Mauritânia que se dirigia para a Europa, de acordo com a Organização Internacional para as Migrações e fontes humanitárias senegalesas. Este acontecimento cujos contornos continuam por explicar, está a suscitar uma grande indignação no Senegal, de onde terão partido os migrantes.",
+      "article": "A Organização Internacional para as Migrações (OIM) e fontes humanitárias senegalesas estimam que mais de 100 migrantes poderão ter morrido num naufrágio ao largo da Mauritânia. A embarcação, que transportava pessoas oriundas do Senegal, tinha como destino o continente europeu.\n\nO incidente, cujas circunstâncias permanecem por esclarecer, está a provocar indignação no Senegal, país de onde terá partido o navio."
+    },
+    "en": {
+      "title": "IOM estimates that \"more than 100 migrants may have died\" off the coast of Mauritania in recent days",
+      "summary": "A new emigration tragedy may have resulted in more than 100 deaths on a ship off the coast of Mauritania heading towards Europe, according to the International Organization for Migration and Senegalese humanitarian sources. This event, the details of which remain unexplained, is causing great outrage in Senegal, where the migrants are believed to have departed from.",
+      "article": "The International Organization for Migration (IOM) and Senegalese humanitarian sources estimate that more than 100 migrants may have died in a shipwreck off the coast of Mauritania. The vessel, which was carrying people from Senegal, was headed for the European continent.\n\nThe incident, the circumstances of which remain unclear, is causing outrage in Senegal, the country from which the ship is believed to have departed."
+    },
+    "zh": {
+      "title": "国际移民组织估计，过去几天毛里塔尼亚海岸附近“可能有100多名移民丧生”",
+      "summary": "根据国际移民组织和塞内加尔人道主义消息来源，毛里塔尼亚海岸附近一艘开往欧洲的船只可能导致100多人死亡，这是一场新的移民悲剧。这一事件的轮廓尚待解释，正在塞内加尔（移民据信从那里出发）引发极大愤慨。",
+      "article": "国际移民组织（IOM）和塞内加尔人道主义消息来源估计，在毛里塔尼亚海岸附近的一起海难中，可能有100多名移民丧生。这艘载有塞内加尔人的船只目的地是欧洲大陆。\n\n这起事故的具体情况尚待澄清，正在塞内加尔（该船据信从该国出发）引发愤慨。"
+    },
+    "fr": {
+      "title": "L'OIM estime que \"plus de 100 migrants ont pu mourir\" au large de la Mauritanie ces derniers jours",
+      "summary": "Un nouveau drame de l'émigration pourrait avoir fait plus de 100 morts à bord d'un navire au large de la Mauritanie qui se dirigeait vers l'Europe, selon l'Organisation internationale pour les migrations et des sources humanitaires sénégalaises. Cet événement, dont les contours restent inexpliqués, suscite une grande indignation au Sénégal, d'où seraient partis les migrants.",
+      "article": "L'Organisation internationale pour les migrations (OIM) et des sources humanitaires sénégalaises estiment que plus de 100 migrants ont pu mourir dans un naufrage au large de la Mauritanie. L'embarcation, qui transportait des personnes originaires du Sénégal, avait pour destination le continent européen.\n\nL'incident, dont les circonstances restent à élucider, provoque l'indignation au Sénégal, pays d'où serait parti le navire."
+    },
+    "de": {
+      "title": "IOM schätzt, dass \"möglicherweise mehr als 100 Migranten\" vor der Küste Mauretaniens in den letzten Tagen gestorben sein könnten",
+      "summary": "Ein neues Migrantendrama könnte zu mehr als 100 Toden auf einem Schiff vor der Küste Mauretaniens geführt haben, das auf dem Weg nach Europa war, so die Internationale Organisation für Migration und senegalesische humanitäre Quellen. Dieses Ereignis, dessen Umrisse unklar bleiben, löst im Senegal, von wo aus die Migranten vermutlich abgereist sind, große Empörung aus.",
+      "article": "Die Internationale Organisation für Migration (IOM) und senegalesische humanitäre Quellen schätzen, dass mehr als 100 Migranten bei einem Schiffbruch vor der Küste Mauretaniens ums Leben gekommen sein könnten. Das Boot, das Menschen aus dem Senegal transportierte, hatte den europäischen Kontinent zum Ziel.\n\nDer Vorfall, dessen Umstände noch nicht geklärt sind, sorgt im Senegal, dem Land, von dem das Schiff schätzungsweise abgefahren ist, für Empörung."
+    },
+    "ja": {
+      "title": "IOMはモーリタニア沖でここ数日間に「100人以上の移民が死亡した可能性がある」と推計",
+      "summary": "国際移住機関（IOM）やセネガルの人道支援関係者によると、モーリタニア沖でヨーロッパへ向かっていた船において、新たな移民の惨劇により100人以上が死亡した可能性がある。詳細が依然として不明なこの出来事は、移民たちが出発したとされるセネガルで大きな憤りを引き起こしている。",
+      "article": "国際移住機関（IOM）とセネガルの人道支援関係者は、モーリタニア沖での難破により100人以上の移民が死亡した可能性があると推計している。セネガルからの人々を乗せたその船は、ヨーロッパ大陸を目的地としていた。\n\n状況が未解明のまま残っているこの事件は、船が出発したとされるセネガル国内で憤りを引き起こしている。"
+    }
+  },
+  "https://www.rfi.fr/pt/programas/desporto/20261130-jovens-promessas-portuguesas-e-brasileiras-brilharam-nos-jogos-ol%C3%ADmpicos-da-juventude": {
+    "pt": {
+      "title": "Jovens promessas portuguesas e brasileiras brilharam nos Jogos Olímpicos da Juventude",
+      "summary": "O Senegal continua no centro das atenções. Actualmente em Saly, perto da capital, Dacar, decorre o Campeonato Africano das Nações de futebol de praia com a presença de Moçambique e de Angola. Há pouco mais de duas semanas, Dacar, Saly e Diamniadio, acolheram os Jogos Olímpicos da Juventude, onde as jovens promessas portuguesas e brasileiras acabaram por brilhar.",
+      "article": "O Campeonato Africano das Nações de futebol de praia decorre atualmente em Saly, localidade próxima de Dacar, no Senegal. A competição conta com a participação das seleções de Moçambique e de Angola.\n\nRecentemente, as cidades de Dacar, Saly e Diamniadio foram palco dos Jogos Olímpicos da Juventude. Durante o evento, atletas portugueses e brasileiros destacaram-se com prestações de relevo."
+    },
+    "en": {
+      "title": "Young Portuguese and Brazilian prospects shone at the Youth Olympic Games",
+      "summary": "Senegal remains in the spotlight. Currently in Saly, near the capital, Dakar, the African Beach Soccer Cup of Nations is taking place with the presence of Mozambique and Angola. Just over two weeks ago, Dakar, Saly, and Diamniadio hosted the Youth Olympic Games, where young Portuguese and Brazilian prospects ended up shining.",
+      "article": "The African Beach Soccer Cup of Nations is currently taking place in Saly, a town near Dakar, in Senegal. The competition features the participation of the national teams of Mozambique and Angola.\n\nRecently, the cities of Dakar, Saly, and Diamniadio hosted the Youth Olympic Games. During the event, Portuguese and Brazilian athletes stood out with remarkable performances."
+    },
+    "zh": {
+      "title": "葡萄牙和巴西的年轻新星在青年奥林匹克运动会上大放异彩",
+      "summary": "塞内加尔继续成为人们关注的焦点。目前在首都达喀尔附近的萨利，非洲沙滩足球国家锦标赛正在举行，莫桑比克和安哥拉均有参赛。就在两周多前，达喀尔、萨利和迪亚姆尼亚迪奥主办了青年奥林匹克运动会，葡萄牙和巴西的年轻新星在会上大放异彩。",
+      "article": "非洲沙滩足球国家锦标赛目前正在塞内加尔达喀尔附近的萨利举行。该赛事有莫桑比克和安哥拉国家队的参加。\n\n不久前，达喀尔、萨利和迪亚姆尼亚迪奥三座城市成为了青年奥林匹克运动会的举办地。在赛事期间，葡萄牙和巴西的运动员以出色的表现在比赛中崭露头角。"
+    },
+    "fr": {
+      "title": "De jeunes promesses portugaises et brésiliennes ont brillé aux Jeux olympiques de la jeunesse",
+      "summary": "Le Sénégal reste au centre de l'attention. Actuellement à Saly, près de la capitale Dakar, se déroule la Coupe d'Afrique des Nations de beach-soccer avec la présence du Mozambique et de l'Angola. Il y a un peu plus de deux semaines, Dakar, Saly et Diamniadio ont accueilli les Jeux olympiques de la jeunesse, où de jeunes promesses portugaises et brésiliennes ont fini par briller.",
+      "article": "La Coupe d'Afrique des Nations de beach-soccer se déroule actuellement à Saly, une localité proche de Dakar, au Sénégal. La compétition compte avec la participation des sélections du Mozambique et de l'Angola.\n\nRécemment, les villes de Dakar, Saly et Diamniadio ont été le théâtre des Jeux olympiques de la jeunesse. Durant l'événement, des athlètes portugais et brésiliens se sont distingués par des prestations remarquables."
+    },
+    "de": {
+      "title": "Junge portugiesische und brasilianische Talente glänzten bei den Olympischen Jugendspielen",
+      "summary": "Der Senegal steht weiterhin im Zentrum der Aufmerksamkeit. Derzeit findet in Saly, nahe der Hauptstadt Dakar, die afrikanische Beachsoccer-Meisterschaft unter Teilnahme von Mosambik und Angola statt. Vor etwas mehr als zwei Wochen waren Dakar, Saly und Diamniadio Gastgeber der Olympischen Jugendspiele, bei denen junge portugiesische und brasilianische Talente schließlich glänzten.",
+      "article": "Die afrikanische Beachsoccer-Meisterschaft findet derzeit in Saly statt, einer Ortschaft nahe Dakar im Senegal. Der Wettbewerb umfasst die Teilnahme der Nationalmannschaften von Mosambik und Angola.\n\nKürzlich waren die Städte Dakar, Saly und Diamniadio Schauplatz der Olympischen Jugendspiele. Während der Veranstaltung zeichneten sich portugiesische und brasilianische Athleten durch hervorragende Leistungen aus."
+    },
+    "ja": {
+      "title": "ポルトガルとブラジルの若き才能がユースオリンピックで輝きを放った",
+      "summary": "セネガルは引き続き注目の的となっている。現在、首都ダカールの近郊サルでは、モザンビークとアンゴラが参加するビーチサッカーアフリカ選手権が開催されている。約2週間前、ダカール、サル、ディアムニアジオはユースオリンピックを開催し、その中でポルトガルとブラジルの若き才能たちが輝きを放った。",
+      "article": "ビーチサッカーアフリカ選手権が現在、セネガルのダカール近郊の町サルで開催されている。この大会にはモザンビークとアンゴラの代表チームが参加している。\n\n最近、ダカール、サル、ディアムニアジオの各都市がユースオリンピックの舞台となった。大会期間中、ポルトガルとブラジルのアスリートたちが優れたパフォーマンスで際立った活躍を見せた。"
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261127-governo-mo%C3%A7ambicano-apela-%C3%A0-luta-contra-casamento-infantil": {
+    "pt": {
+      "title": "Governo moçambicano apela à luta contra uniões prematuras",
+      "summary": "Nesta sexta-feira, 27 de Novembro, marca o primeiro Dia Internacional da ONU para a Eliminação do Casamento Infantil, Precoce e Forçado. De acordo com as Nações Unidas, todos os anos, cerca de 12 milhões de meninas menores são vítimas de casamento precoce. O continente africano concentra 18% desses casamentos precoces. Governo moçambicano apela a lutar contra uniões prematuras.",
+      "article": "O Governo de Moçambique manifestou o seu apelo no combate às uniões prematuras, coincidindo com a celebração do primeiro Dia Internacional da ONU para a Eliminação do Casamento Infantil, Precoce e Forçado, que se assinala esta sexta-feira, 27 de novembro.\n\nSegundo dados das Nações Unidas, o fenómeno afeta anualmente cerca de 12 milhões de menores em todo o mundo. O continente africano é responsável por 18% do total destas ocorrências registadas globalmente."
+    },
+    "en": {
+      "title": "Mozambican government calls for the fight against premature unions",
+      "summary": "This Friday, November 27, marks the first UN International Day for the Elimination of Child, Early and Forced Marriage. According to the United Nations, every year, about 12 million underage girls fall victim to early marriage. The African continent accounts for 18% of these early marriages. The Mozambican government calls for the fight against premature unions.",
+      "article": "The Government of Mozambique has expressed its call to combat premature unions, coinciding with the celebration of the first UN International Day for the Elimination of Child, Early and Forced Marriage, which is marked this Friday, November 27.\n\nAccording to United Nations data, the phenomenon affects approximately 12 million minors worldwide every year. The African continent is responsible for 18% of the total of these occurrences registered globally."
+    }
+  },
   "https://www.rfi.fr/pt/%C3%A1frica/20261120-cop31-para-implementar-s%C3%A3o-necess%C3%A1rios-meios-%C3%A1frica-exige-cumprimento-dos-compromissos-financeiros": {},
   "https://www.rfi.fr/pt/%C3%A1frica/20261118-guin%C3%A9-bissau-advogados-denunciam-tentativa-de-anular-a-liberta%C3%A7%C3%A3o-de-victor-tchongo": {},
   "https://www.rfi.fr/pt/programas/desporto/20261116-lus%C3%B3fonos-fazem-balan%C3%A7o-positivo-dos-jogos-ol%C3%ADmpicos-da-juventude": {},
@@ -342,7 +446,6 @@
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56T2Q3dVJiTERJbmVoc3BwbUlCQmFvbi00TkU1NmExaXY4YjlmdmI2bGo2bGJjMEVmT3dBZVNheWpyYWlOb2dzeTFFRVQyLXFtbkJZTWM3RQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSmVtSGFJM0JwWnZNVTM0MFFpbTdGRjRZWkVuMk9aMEY1WEVNTUVpNGNMZTlRaGhyX3pmSXpjY1hnd2dxSzJiMVFOZmJ6bnpPMGdubHJkZWptNEVrRHhzQlNmWmU1MVZ6OUFPQ0xSZW9uem11eVNZSDJUUmFqTEljZTFwZGxnZnVvY1MyVEVVOTZJaTZILXJNWm5PSi1VdlpuX0lRU2pFbC1iVVdzMjB1TzFaQ0FHa2xhUnVDTnlkUDNMQTRUZl9uYUw1OVRpZHFxaC1RYkJRYzFSZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUVFzV3NKTF9fSjFGVVg1SW5PM1YzRUUtVV9xUEFRUFFQZEcxcDNMZnU0SHBIdndDWXFvM1F0YlVHYkQ5b25QVDZISzFDSVpJNDNTem50Nm00TF84czRTZHU4M0F1Y0V5cUVWSTl3bDV1NWgtUldBVHZiZHJVWUNlZFc5Vk5rNUs3UUtneVJCdHVGWXBXX3dxWVZ6Rmp3QmxERnBFOFlfTmpXMzI4a2h3ZnVocmxSR09yd2cxUjd4S1lOQjJObWljcFhTbzBYQ2pPYl9MVWppZVg?oc=5": {},
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDZYNVNkUTVIUlpRQmcxblZpcE5xV0wxT0htUnZIeHFKbTAtb2s4SzBDcHltVXBJOG1HWWtNSWxhelhOTmFxeE1KbElWRGwxS212bzMtcV9uM3ZmMjZGNWhLX3NRM3F4eV9MWm5FRVZPYnBjaHhTaXV6VHJvNGg5TkN5amNrMXhBaENEMXlLc1hubjc1c3VIZ0lEc01VQjlKUXpxQ0Vycm04T2JUV0FMQnBjZUNPRjBDZ1dtVjJTWdIBzgFBVV95cUxNX08wUnF0QklRbWZsUV9zQ05lOFhzTlFSNTZxVzNtbzBlNmEzcWVieDctUnhVTHd0QmhwZlV5S0RtVFFnZWx5ZUlSYUhRRzE0UDZ5NHNQSFMtN3BVSjVQakJDWi1GbEQ5TkJIb3FFbHk1aDljemxXa0hlTlE1Ym5KZ3JVYmY0b3REZkhwZC0yQW1mMlpiSk5RT3hpSGo2OGdaWFpPQ3JXMTRidmdUVDh1Q2ItdUZZWmZTOHZkd0RZQ0xQZkNmRUlhZUhLMnhjUQ?oc=5": {},
   "https://www.rtp.pt/noticias/pais/elevador-da-gloria-carris-abre-processo-previo-de-inquerito-laboral-e-informa-ministerio-publico_n1785749": {},
   "https://www.rtp.pt/noticias/pais/viajante-de-82-anos-esta-a-percorrer-o-mundo-a-pe_v1785739": {},
   "https://www.rtp.pt/noticias/pais/centenas-de-toneladas-de-cocaina-escapam-no-atlantico_v1785735": {},
@@ -406,17 +509,13 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOXzNmbzVpcGdSSnNYbTAxVmt3QzVGRjV2SWN2UWp5TTVnaHRNSElCaXdRdmN3Qy10QU42V1AzMVZrUVRwZzkyRjVhdVVmN3F4R0pJc3YyTm9JYUJMRHpDRWwxNTJLdHR3bmNEbUpGeWFYdnRJYkdWc3NCQ19GSkhqZjV1SGJwQkFZUmN2VWFtbVZydmRmTkhIVUlYUjk1czZLakhfbDhsSG9peG5aN2hacGs3MVVCek9VS0wzS0E1NA?oc=5": {},
   "https://news.google.com/rss/articles/CBMikwJBVV95cUxPaFJDZW4zaFdIdmFWdWlYOVpQaXJKaWdoZzJYNlRZSDhmLXpwMlMzbE5YMVlFb2k4WThQeF91OGZBY05FOUJqS1EwZ0NJdGg5VE5qSGhOanVtX1lpZDVWQXZ1d1BxU2M3QTFWWG1sWTFNNm9TWDg1NUpwTTFieTZ4QlJzM3ZKOS1XRHhnNDB1R3pBN1dwNnoxQ2I2a3BSSFlPZURKZlRuQl92Z2ptaUJSSnJJWVNTbERfSHBQakM0b2dwRjRqMTk5X2M3TjRqZU16d09xMTFrUGctVndueWRqV1ZjbUZlalctbENRZjZJd1lLNDh0VVRSbTFWNXdVU2FYVVRvOXVYMUhMN3lqZTNUY0hUVQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUlY2c0xWd3UxYWsteHVYRmpTbFNXZVc3Z0oyTjh5VXpDQ3FqTXRMdGNhMFg1U1NIdHhEOUJDcWtNMXhsTWtkTU9ES2J3Y00yNlRwMTdMS0FUY3ctSEt1QV9wY1FTM2V0eG82LUpBejNDY3FsVTgyMjAzcmJTZ0tQSnpqV05zcUlSVlF1cW9fRDJEMGVEeGdxazhzZjB2MV9aelVSZmFCa2p0NUtPbXZFMUo1WV9TTnJ6Y3BYSzlZY09ERkZTdmJGYnA4YmJlRU9pbGxHQ3hTbXJOeVp5MUs0VHhwNGNESDhITFlBcU1FMmp6Z0FLX0VJ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQazRaNDVnWmFSU0dzbVM1dm81YWktQWNjei1zQ3VoWDdzUXNJa2dTTmtYZmhKWHc2eldWdURnaGFWRWlnN0xfeUxNNmU4UFkyTDVOYW1FTjd4T1FRamQ3eGVVRkpNVmF2d3EzZkoxV3d2UWpzRWV1Z3pQNktzRDB4bHpLd0ZIbEEzam93aHhVdnp3elVidHRIYjYxd1JhSzg1YjF6Sk1VTjZ2UFJDdElWbnJhVTRHZFFOd205R3J5TVJsWXVlSVgzOU0zRkttZ0JMYXFjSFlmaWZGbFk?oc=5": {},
   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros": {},
   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros": {},
   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {},
   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa": {},
   "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3": {},
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTWRKVFRtVFloaFRUTEFCTHZpSHVwRDlJZXhwOGUxbUMyakZuQ1c5T25sNkNvR0ktclBwNVRaSDdCbmJnMU15SmZzdlJ0bW5IblZtUWY4MVlDTG9oYjVaeVRVRmo2c1pzdG1DdkdJMnZid3hLTWlSVnptcTQwTHczaGxRclNlM1R6SDV0TXNwMmNWOHh2ZjFFVUlLcnpHWjg3MG14RlVVN1Q4NU9LQU52MlA2bFhEYWw3ZDgwaGpFSVJUSmNQSkM5bElNMmF2YURnLXBaSFhjai1TU0E?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52dFFXSVZhY2c3QTNXWUZNVUtzV2ZqNE5oWWs1dlJGcnV5UDlVSU9Zd2VPRThqa05kQ1ZTcXVYdHlnalBuUTdaV3FmTWxScVRmc05lcVpVdjlkVUtQY0VUSVgwc9IBaEFVX3lxTE5TMnBYY3dFV0xERE9ZbG82R3pPTFd6aG0xY1RSNktiZnE1QlhhS3FJWlZjZi0tNlA3UGlqbzZwYXN2T0hKWUZWLXJhRDdmSHpHWXpHWjNUSmlvaDZhVWMxY01sdEwzSFdL?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX1dPZkt2SzhHeTVTMXN2S25DS3hHYm53djJKbEotcFRMWURUdlIydG9oaGtkdUhSR25JelhFXzBPVVlOcHRsRlRhUWdRUDhKVTlvTmdwcU95S2RWTWpDRHhvYTRldEJDVVdNd3BjT3ZtNl96UV9ITHV0bm4zcTk0Zl9nZlVMQ1plVmQxdXFJckZtdGMyOVA1R3BTVGVvQl8yV1ZmWVZIUXdNaUhIdkZsYUliX0tZSUduZS1SY2FqTlR5QWJNOVN2QnUtZXo3bWtxNC1Pd0Zpd3ZzS2MwMnd3SVd0TmVuc1ZweGdHZ2ljWjd2OTVweG9YNE9sdw?oc=5": {},
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0pTTjl3bVM2YW5EcktxRnU1cjJkSGY5QS0zdzFfYnJMaVdQMmstWnE2aU5RTzZPWmVhYW5IUXBRNjBCaGN4Z25FVnNWMTFMS1d2RURySDJFMnhJRU5DZVJrZFk1ZHFRRWZicjBNRWI2UkU0dEVwUlBUcUlSWXlPck5ZdHRIRkRkeVpZcTRveGZpQU9uUm5oNnFuTmprSi1ncWdFcTA0cmxmWmoyQ2Jxb3pteG1Zc2ptLTFXc1FGUUVtNUR6?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2ZXY3RsUldMSGxYN3R3X28zQVhjWGEwaUhEc1FjSThJamNJRkI4VmNGdWFTeElhdzZubHJfVWFISjJmLVlsTkRYYTJBU0ppcXhYMm9EUWxPaVhXQzFxaEtvMmhITVQ5NmxPNlc4eW10RGttTHhVU0lwTWY5Y25tRG5kdFM2dFpXVkZoVzFWZGpuejNUcm1weUk1WWdOR3FsQWc?oc=5": {},
   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOck1VTnlBWmdKZmhjYlZFYmZKNWVOaHU1eUt6T1RaRmJwU2VmR2dkTmFmMUZicDYwZ1BKcF9FQkVkWTRuT3FFak53TkIxa2NmaWtyRF8wY1lrYndXODQ1NG8wRnUxSE9BbXRxbWJQU2x6QnBZZDlFclhGWWpKU0VxVGs4Ung0SEM0dzlkS2ZMSC02LUR6eDVMaTRQbVB6eDlCYzhKVHktZHdzY0tUV3J4ZG40Xzd6TUsxbDdxVU43Y1htVTEzTHRIRFM3NS1EQnp6NThfME45VTJXQ2dFczhCdENXTGVfSWvSAfYBQVVfeXFMTy1EVTdhZDhhX2UxbzdEdF9CcjQxVXdhWHd5aHNMYm04ZUZhZm9lb3Z2a2VIM1JkSTV2ek9aOXdybVYzTXpEN2NOZFN5Rnlkd19MMUlJLWFmSE1SZno5VWEzN3FvT3VPUDRadUpZRVhfZzBwZlJqNFlMdW9nMVVWc1h3SFM3QVRWSG1pcnB2RGxtUHJCTlhueVNQNkNmeEUzMUpoS1hSWXEwNXI0Ul9NZFY0TWNBTjlDMW9RcnA0S3ZaZHZfeTc5bThBamVsVElXRXBaanUzNmxrRHp6MnpYcjlvdF90WWlhRTFMTm1CWTNyZlV3c2xB?oc=5": {},
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzJadm5jaDJHZTFkMzQ5MkxrX09xMkwtNk9rSTl4VTBqalJGUVJLOWNhNUlodDVBdFgzUVVwSkZwVkIwcm5TN25SNzNOTm1JcnIxSHRoMlA2dV91dm9kTVBmb3lGTVZKOF9yUU1vQlMyQ1RQTW1Ya0lHT3ZvZVhfRHpLdkZ5NjhrM0d4Y1Nfazc2c1hMUEhFNTNPd3BKX0tuclF3NGUtSWdEQmZpUkJzWmQ4YTY?oc=5": {},
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IV1JBVC1jZHl4UUdYOEtoNHVVbHZxSmZoWEJZaTdMVk92QnA5TkIxbmQxZzBJay0tR2lqcExwSURoMDV1SWRtTURUZ2pRTWxTWGdRbVRDcG45N0I3Q3JUZlhjd9IBaEFVX3lxTE9uNE1HbDQ1SEl2Q2RHc0NBcFpfX2oyZ1BnWEhqWWFJR3FuQnVlbUJ4YUFQcTBBekJRbFdVUlh6V1lIZktvMjBfb2o3Vl80eURRU2NWdXR4UUlyd2hwRU5ERGpOdjBjeUwt?oc=5": {},
@@ -459,11 +558,8 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnhFOXdpLUUtSmoyeHdkUTBDWkhIWGlSckM5MlA0bFBMV2lLeE45UWpJRC0yOWZGWVk5S1hEUmhfczM1Vmh4RmJKRUpLaFotYnZuMTdnRGJzeXFsd18yRlpfeGNNNHhGb3lEN0tGU2ttSWsyaElkY2taN2JnSnYtRDhMcFVFR093ck1uNTAwdGFEb29fZzJHYnhHYnM?oc=5": {},
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5": {},
   "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece": {},
-  "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece": {},
-  "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece": {},
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE95SUZhNGJqUDFwTUM0RHRrZENVRmd5N242Tk5DRnR3UnVWOUlNNndHSHNzQjFhVzJxN1poR1l4QmJ4Q0dFbFhiR2V4Z01fYWY3VVI2V2VhMURWWkxHajNES0JJdkdTSW1samEzQ2loRmJrdkk?oc=5": {},
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGVvS01OVzJwZzd3Mjg5SG9NaTFJYzZham9IU1cyZWRJTENRTWgxYjZ1RUN6eW1KblJ4d1JNazdfb1o3VHRvNkRZZURzUkVZbUQwcGhkQkxxU2YzaGdBek55djFhMFYxdUM4eWV5bmx5THNON0puSzBJTWVkaWxGOFZJRjhYbV85V0FjMVZVR1pybUJmMG4takxlLUs1M2VwVkdSMDc2Y0YzOWFHSUxELW1OSTItZ0otMzVzblBQTU94QzZrU2c?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ01sNXN6bkRfWHMxVXFYdC1VLVozYmlNb1JzbEViWU42Wk1OdHVZWE8zbjR1QUh2aU8zUThzdk92dTQ5LUVpMVJ4TWI5OFZFQ09LQlVWWGNaNzVnQW1rZVE4b0J1SUcwR205eWlHbE42NnU0M0c3RjlENHZIdDg5RFV0RGZhaEw4Sk5wcVJ0MlEyUExlNFg0dUZWV2k3ME5pdnN0VzJwRDdSdVhHUUhuUXFnSEIxQ05hYnlnLWFyNTNfQTR0cTd2QzhtaUVjajQxM2dFVFRYTUIxdnRidDRubnMyenlLYUpP?oc=5": {},
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnAyTF9uaGtmYnd3aUJzWmRkYzBRb2NGVDRqek1PSW5lVTNQQUQ5TUN3NnE0Mzk5SC1MRUZhZ3lXd01fNFI0NXNESzlJTW12d3B6NEZnall3UE9EMHZ6YUFfQkwzTjBwU0xQLUlnNFVHNjhIN3gtQjYzX3hyMTJ1dDRUNmxWclprekNNWnVqSHhBZUdXbkJybXNpMlhRaXU5aXpYbzI3bjdfSnFVYnU5bFJwaE0?oc=5": {},
   "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSFJpSm03Y191ZmJRd3VuSnJnTG92UXcwUk1QSWVUY0RvQjk2NkQxR0s2cXhmUDNwV2xmbGVPbl9CZVl5X0FncXB5N2dncVp6QU13bWtrN0dmVFFNbDdzb3BxYy04OThNWWdWZ0JhbWNHempJODBtQzdqcDZ4XzU1d0lWUHc1ei1xMUxHZDhZVFZpenh4SlVjdjY1eC1SWTM4eDRoNGtFcGRCbHZTNm9CNHEzaTBic0x5dExLbjFtcFpjeGFUTG9ZWGNZb0Vud1Vrb2Z2TtIB2gFBVV95cUxOeEVvOXlTYlBOcVNGVnVtYzduR0xYREhEcG1VSVF0eHR6OGpaZzN1YVFRRVF6VWpITVFPMVdLVTRhRzZmNXZ4REJOMTd4d25KUGlnR1dNdzJIcFYxbllOcHJaeHBFSnVLaHNZNVZYbUVGeUcyUTVIWDVQeGowZE55V08zbHVlRjRqWnBqak96eEd1ZEJkRkVJYkd5OVZHejZPY2dGYVoxcVQ4aS1KM0d2Q09FQnpLcVFBck1XRk9xUnlDNUFFbXluY0ZZTkhKTGtfSWZ2bm9yVEprQQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZUHlvREd2ajV5LW9XUUVHSmpuM0d3OFhnQmJaTUY3b0tXWTBzeFBnS3lXaFVINV9LY0NyeU5nb0hvR2RmZDNremx5OFZIdjJQZmprbkhHcjYzZjdDZkpQMmZWREZfamNJMHlVc2hocFQwbHUxRnNsUk1SSQ?oc=5": {},
@@ -484,16 +580,6 @@
   "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/articles/cr0jx0nd63y2o?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/c6y4j3vzx792o?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/c6zxvj0kkjvjo?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss": {},
-  "https://www.bbc.co.uk/news/articles/ck987z47ymz9o?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/sounds/play/p0pt687w?at_medium=RSS&at_campaign=rss": {},
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHhxNVNhaWxDRzFxek5RUEotYlJ2ZFhOQlJLclNQRFFrVlRESXNZLUN5Z2twcTgwelAzOHE1MUUtYy1Sekkwbk51cEs0ZW54czhFajdQeV96cGtGX2xHUVlpLTFPNzJoNEtSS3BpYVU2c1gyZkNUT1VrM0xhN0pxd1ZENEJVbXZEbnV0dlBuUUtEUVZhcm8yMExrSEY1ZS16ck5CbEN2X083NTBqNnFnOEJ5aGZucXBjeWF0OGlmNzZjY01BTV80N09PNjA5ZDhSR2xOa1oyX1VRV1dwSGc?oc=5": {},
@@ -503,32 +589,26 @@
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeEs1M0dwZVBBd2tneDFnSEhNSng4VWI1ZW5qSHBXNFJubUZyTE9jN0FsclFDdDdpNE03SlRfbDJncDV5UmNFQmNLQmI0d3N4c1Q0M0dUMElQeVVkLXJtLWdXMFFpaXhCZzZVTi1BQTFMT2I0QlFpdzdxZ1g5cmoteFdYdk5wWXkzamV3RXVKaFA3OTdrTUNPQnhoMk1IX0p6WVU1RzI4bGhVTHdRRDZpRjhaWDFTLWVRdGt5aEpLak1YMWFzY1lTQWo1Y01SeHhhOFpPYWZEb0V6dw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmY5blZfMlo1WmJFWkR0WWluMVZPZm5yRVFka1JvWHlyMHRTeU5fUE5aQl9tSmkzTXd6RDU5SEZYUzAyWjNRYUxuVzVNTGxNZHZfXzVsRFlHUy1DSG1iZU8zTzY5dUIwbFJjRk9NaG1DRUxMVVNiNUxOa2hvQWg2MFpCLTAtQl9kTFFJODVNZFR6eWJPMnhrVllwZlVLWEd2UEdmMlhrcFlfcHYzVGtvUDFDTTUtMlJUMzhWRWN6MW01X1dhanBSaXpoT2c5RWJPU2c?oc=5": {},
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWm5YY3VtcXpUeFptWUVFdkFUWXNDbGlSSDc1Zl9wNEFuRVdTLWFrdE5iczJEdWdXNXU1VC1Xc2I5Z1U4aFY2MWg2bjJCc0c2cDJpRjJnOTQ4dXA4Y3VzUnJwRjFtTFJQWGM4R1hTMmlLd0ZnaExYQVRRWHBfcHJmendyUEJpXzNFODZwemQ2ZzRGN25QbkI1YXdxc0FzVG5ZdEVV?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EazgtM2FyNjVZVnhTVEpfcjcwVEhVZDVBNkNSZmRFT1A2N2RxYWt2VXZqeWQ1QXc3by1fUjZ5Vk5OamxWVFctYmR4bGJoaE1Sb1R5MHE2ZmlHQQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUm5vMk9oZ2Z2VmV5OS1KRGxHY1kxbDU0Wk5RVURSX1FOenZKV3Rjb1FhTndPdnZaN3RlcnZqRmRQaGxoUmlPMldHM1BJdGpFMENNVzlFRFc2NGVHSzB6VmFtdUdmSXl3dl9NNXNlYkhDWXR1Q28xcWZ5ODhLbVp0N20zTGVfM1BvY0VDYmVlTjNZZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVkxZVm8zMTJUSXd0SEtvdlc1YWFKOHBKdmRiOXdnS3VEMEo5enZMejZiSDllMDhiY29sVG5IRVNlTDF1eGVwYlpFRE5jS2RiRGtUMHdRdWRkZVpCd1A3LVBMZ1ZQYXpybG1OZjFOTlVKeFB3MTZyYVVPY0ZFb1hTcDBIU244YmZTeVZoNHVB?oc=5": {},
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQTNLd1dKOEdRWm5pSm5DOWFzeHBiOG1BRmJMY01DbHV1Q2ZWSHpzRnNEWDZLbHNpWklxRnA5WkVkeWtXTm9Hc0JUVHlFb0Z0YmRfNEJaRTh1Q05BeWRqWno4Q004aWJ3X01lNUVNenBwS1c4WGpOQ2dR?oc=5": {},
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVRGXzdzRmxXX0s1bDZPSkE5UUhmMGc1ZnBjNTlLdXB1X0lrbFI0d2FkbXJMQ0lIZWMyRE1BVzh1eHZYVHNndnFYZEgxRWRBYUEyT291THpPMWRWUUNmUmdLVmpNMXdZcWxUQTlROWhjSEFZVS16c1RCTVF1VE1RSDJmcV9nUlpNckxzb1NsWG5hOHVMZ0Y3bWJiVlBrUjRJUFh4TnlQRW9pdWRHaldIMG5hMUhlNDdObE9Pb193akJIcUJWU2o1bkFIZUg?oc=5": {},
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlhsTER3Zk95bVBETVIzNjNMem1JbEdGSkk1eUNUT3FoZVlVNmR1czE4WTZOXzVCdXowR2dWZHJJMlBISkk0YS1fbVJXNl9QakUyNzNCQ0Q4cEVPY2J1Rjg1d3p6NjRCenliRjgwcTEwaHJfZmRNWG9ZSkt1YThLVS1Cenc5bUtMN3NNdTZ1VQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZCX3ZVbGFSUEpMcGRNS0RLWXNMaGdzWXdQOE9hQ3FCWk1UdDh5aGFiRm5WNmpFNGFjQXdlWkIwU1MzOWU3eVplRjJRLWxqLVVfYkZneDJFcGlmUzhfTEhJQWNRZndDb2xYQURFVldiaTNVMm1mN0tsd0hQOWNwY3pybXpjYjdSdDI4dmd4dW0?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejNaQWptZlNDT3FLcVlWQU9pbURxc2U1RXo3Mzd2OURnZmVVZU1iQkhNaHFWU1lZVHpaSGUxMTJZNTY5clE1a2Q3cDF4ODZHeFd6ODU2eVR2RjFwR2pHblR5ZTJOdWRRajlTWkdabUM0RC1MZG9qbUJLdGFmeVk4UmhpTmdmSzNIR1BDTF95NTJLeEZheVdhT2pwZUNEOVEzVWRj?oc=5": {},
   "https://globalnews.ca/news/12194100/kelownas-top-cop-replaced/": {},
   "https://globalnews.ca/news/12194217/bjorck-scores-shootout-winner-skinner-stands-tall-in-net-as-winnipeg-jets-edge-blues-2-1/": {},
   "https://globalnews.ca/news/12194270/laguardia-controllers-fired-air-canada-crash/": {},
   "https://globalnews.ca/news/12193298/enmax-surprised-by-74m-city-of-calgary-contract-for-billing-services/": {},
   "https://globalnews.ca/news/12194077/icemakers-film-explores-challenges-of-making-outdoor-rinks-in-time-of-changing-climate/": {},
   "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/": {},
-  "https://globalnews.ca/news/12194073/stanley-park-storm-20-years/": {},
-  "https://globalnews.ca/news/12194112/indigo-cyberattack/": {},
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnRPYlRDVFJhVGdBeGJhbW5CRE1zZjN5bkRtN3NXMzlYWkQ1VmpPTm1oU3ozU25iQ2FGSWhoblFrQndxM3RWQzhUNnNVdFJ2RnZDUmhCYk1hNDA0eElWbkRPWnpDN0kyamNDa29RalVKUmd0M3lLbHBDUjNtTE1ZS01XXy1NcE5Jb0dOZA?oc=5": {},
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdU5jbGNfNEFCcEFXNTJIZWF3MGowNGI0UEx5UHA0WEJjZFZZMHB0RmxkR1Qza09NQ2d6UC1WS3ozZ1RQZ0JpaFZFUDhkNzFKcXRNQXJ1X0FRcGk1Z1FMR2hwZmtvRlkwRHZCWEpydFE5MGFveE03R2VWWDNnUk1acnNld3FWRDh5Mm9ZWE5MWlBRNTRpeVFtUWp3c1NsTGF1RkF2V3dGclFLR0xaN29mOXgxUVJPdw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hXa0gzUDlfN1JSQk9jMGR4Y1V0UHZUVFpITVNzNkI4QmszRkJvUFNxM2NtU1Z4bEdXR3NxSXNPTnBwSWN1QmJGWW5fYVZQRzVXSGhia1BSVy05dWVsdzQ5X3cyaEVKeGg3R0llYTV0VE50Q1BoLTNXdkRueEFDQ0duTGFXSkxyeUhyMmFxVHhZVkppSzhacHZ5MGN0NHNZVWxxWUNHS3VYVWxDUkZLLWpOR1U5UzBPV0Fvd0dBOHdEZUtWYkIwa0tENThGWmU4?oc=5": {},
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEJObzBia1FQRUFPeVVjdkdMbjRJZmY5Z3RxcWh6UzJ4ZWJUajNmUFEyZEhfZVpnTGlsckQyOWhQQXd2U1VXVFh1c1g4MmFkbW5Ua1I0d2lTZ0c4WTJPWHFpc2d4dHlrNWpFWlZYVFRqcDY4dU5tTXhRbzFJdEVzZm1FVzNneGtPTTBvZA?oc=5": {},
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczcwMDJ4ZHUwU2NxRmJsQlBjRjJRNzdzTDNZV3dYUi14TnBuLXk0LTJONDhDNG5VRzl2cXRGQ0dET3RBRWQ1eHF1QW9RcnkybGs4TjgwcjJRNEVwVlFTb1ZzV3NQXzV0QnlsTXA0WEVoUWtVdUZRRzM1eEFFVHlQdzNrcEZraHJ5QWR0amVRVm4teWEtM1B6M2RWb1RkeGlxY21GOQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaYzZhVVVsVV9BSC0wbEhUVGtfTmUxTDh1cGxGRDYyLVRnMVc4Z3VMb3FNcUktOFRVenpWN3MtUVZIUVhyb2R2WUpZaGRub1dDZktoakkxbmZTMlRHbXFfTjQ4dTQzRThrdG9xckplU0k4UlYxMFRnS0lsUQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fZERqX29QLWhnMzAzYTVaWnlGakxkN0Y3TVR4UFRxdTQ1Z3lMaVZ6WGQ0OS16R2Z5OWU2dDMzb2cyRy1pRi03Q18zTGZhQlNFT05yNW8ydzlQZkZldGZJMA?oc=5": {},
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2RtWk9iV3F2VFpiLUtWLVJNY1pHZVhPWWE5Y0xuMFVXdjdadU04Z3R2cXRqaUxJcFA5cjJsdy1seDlkS0p3SndDNkVuMmtRMU83ZmF4NWhwU25sMThSSkhla2JuYzVqX05TRjlsZnhlODVYYnhuSXduUGVOd01tYlNUSXd1LVhCOEh3bmNsdmlEdw?oc=5": {},
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODBOUGY5LV9vbTExUU15SXhGc1dBWmN2VF9Xc2V6YnZ4SWpNWHFCZ0JCNGJGRXZlYkkweVZyWWRNSUdIZjRIZzMwbDVKRmlXSEJ1ZF9HOGwwSjhmN2VvTUxjVTliZDlUQVdtdWpIdVg3UmNNNVkzVTZLU09nQjZSNEF3bE51dVZMQ0JUN004cEJLOFoyczdDbG55ZHlxQi0tU3Y1TEhkLTNKOXFWT2tSMGJSaXpIQQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZZkY0cU5DU1dQUHB4TkNJaDVuWk9mWnRVX0Y3MVltYm5YTko5cWhNWjVFb1ZWSk9UYUozWUVKMUdaQTYxSUUzekRva0xvclFrMXc?oc=5": {},
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE14NXFWX2tlRHpGUUZzZDBkV3NEaXNkMXY3REhpTXJlQ2tnRHlPUE5xalI4cFFlY3liUnNkMzQ3SzJfU1FJc1NkckpZYkppdDNmR29kdUppY1RycVRySVJoZkhpU3JpM1NseWc?oc=5": {},
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRzFwUjNWME04REZOTFRPWVRCRnZYdkRPMWlnWFdmVlJaeTZKTmJOZ0JrSWdQMFdfQVRROXFUVEpZREtNOUpsZUVPYkQ1dk8zUzRvN2oxNFNtRVRvZjBfZE1nMDBCYXA2bmowUDBoNHdjMnJmTnRKeFZLal9TUFl5M2JoVTFjOEdvTlJ3LXdNNDhLUmk4Q3hKelpLTm9YYzBfYTlVWHFNVDhLQzRyQjhzVHF0N0RnS1dPNVMtY3BTcGRkSHluS0dPOFRvXzZjc1doTVFDQkkybWY1SnJZMzVRUEhB?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDRoVEUwdkVwWjR0TjV4TlpYeHBkQV94Z2RxOVJKUWJlaTEwcG5RRGNOTzlac0FNUmlvZmVDcHhpMlhhbndZTkFqTTFQYWVCeEZlSG1uOGlyV05YUkxEQVhFMV91RkM5Q1hlaXV6MnpmOHg4VmdYT2dCcWFRQ2Ixd0o1M3YyeGota1NaLUNNVV9tT2dqZG5IcmFLZEtFb1dGbUhvQ0tMQUowYzJVeEpDb3o5M1BTSWowZ0Z5TUV4cVE5eHR4cnFHQTVDTVdUcy13dHJB?oc=5": {},
@@ -545,10 +625,6 @@
   "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html": {},
   "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html": {},
   "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html": {},
-  "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html": {},
-  "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html": {},
-  "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html": {},
-  "https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html": {},
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWVxWjNKbmM0LVAtYjJCY2RPV2tLajRram1TekU2VGhSdjJMdmw3SVFGcE9WNTNmNWE5VnBsMWVuNEVpMHRZdEZvUl9KRS1OSFRWa0VkcWZjdW5KaEkwRk9mTEV6RE10SllkaThnWTByYXBYWjJlaGdwX0h5d2NCb2hwWjREdGRnMkRnR090NFZzRVVmTzBHeTloWE5tNVdIQkVoWUFLNDh1UVpjeUU4ag?oc=5": {},
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTllWNXlleHlQa3Z1TUxqOWhYak8zclpVWjl5S3B1MWg5NVRzTk5yQkxLblQ0ZmpiQWhYZGJJM18tQjctRkh6QXVmOEVUNU5nekdZcDRKZDE4cmQtYWF3U3p0OGRiSXVxQnNsZGJwRUdIVHo3OXZfYWRkTlg3WkEwTGFRZ2F3Z9IBhgFBVV95cUxQcFBBYVotYlFyVWdqeVBtVm9DSHlTMy1EVHRqWkd6TmItU2d5NlpfYnM0OWxJcUNtMndhdndld1JVc3ZrTVBZVTR0X2otRW9DazhRb2dWVWZ6NkRydEFob0dQb0poZW1nQktkMjIwYWRRYS1DTzQxS1hMVElqZ1dQemxJaGNIZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBma3c2YmJZNnEwdVlxRmRjS1VIeGVDNjR0TG1SQWppOHhqejd6WS1zRjE1U3drREtFT3ZFRUNMM0JUbHRfeUgwM05MbkZ0dFAzX2hPaHVvQkZCZ3BVdVlxQ0liMXNZZmxxSGFOOFZpR2FhdV92RUh3?oc=5": {},
@@ -577,8 +653,6 @@
   "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi": {},
   "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard": {},
   "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi": {},
-  "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france": {},
-  "https://www.france24.com/fr/france/20261213-%C3%A0-mayotte-marine-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-%C3%A0-macron": {},
   "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRHdNWFpYOURWZ3NzOUtVeUxaV3hwX3lTd3NzazR0UHcyZ0dVM2plUmVKSWNOTS01TUZUbl8yRHVyWWI1ZkpyUHh1bWhxSi02bVBtbVpRc2kxX3JnaFlpOGJkc3NxTHZ2anNERHpkd1JvVFZpb0tKQ2NvRWJWMXQ0SnZReGZLMHdqSEpJN3VEQXM3dzJPakhONjhXQk1nTVNaMllJQTliUjgxMmdqTkxBUlZqTFdRLWVOdF9hTE1aem8wVXo5NjlScG91alNkOEw0TWZTUncxeXJ3RW1HTUg1QXQ0Ym1LbFN3d19Pb0RWQmFOVGxncnVjZldZU0stT3pnbG4tUktlUlJuX1BOb2hjcg?oc=5": {},
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQeUZFSlZpcHFHSlNPSnBaOFZHMHlDdGs4SXRHb20ybzRzTTBobHZicGRGc2EtZTVick9WUDBtUFRsRm94YTNGeUNNNzFHMDJ1bGh1Q0V3SWI5Q2NJNlZscDlmWFRWN0V5UURXWF9nRTBqa0hERDVYUFZBN0ZSSTRwWGFJVFJ6NTNEWksxMUJuZ1lKQWVlTXFQb0hJb1kxbXE1RlZWeVhJdHRRYXN6bTR1SGx5dzJMZ19WbUlOcHlXV3FCT0VLVDVKUDlLYkxmZF80aFBJNXBIQmRseTZtbGZWNWVQTGpMdFRwdlExbUpqYTl2RDhkRW1FbzdtMDVjRjk2T1UxQWF6VC1jYm1sX2xPLUhST1lQSU9taVFoWmZ3RENQak01U05NcjRlWXp1TmtUT0xZZS1BOU0?oc=5": {},
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSkQxR3FENmFZOHYxVElfa2x6a3ltM0R5Nml1TDZmZHRWendEZ3dPTzdJSV9Nd0s4MFY5Wl9jWjNnN05heHZOSFJpbmNxYW95MkxGTVJmSEdIUXo1MmRYTGR5YU45RU0xMmtnZUoyNGN0Z0t4YWV2MndhNzQ5aDlMeEFXQm9xd2kwWXcwVVdGLVZWM3M0T2FIZWVhT0V5NWJ5QlpacTNoTDgxdjFzYWFQQVd0MVJ3bEhwbENTTXljZElkUHh3TFNyb01LdEhTX09XSmE5YXdmcFZ1SFdsQzQ2S0tYel9ZQ0N4ZXRlNQ?oc=5": {},
@@ -590,7 +664,6 @@
   "https://news.google.com/rss/articles/CBMikgJBVV95cUxPS1IzX3VrVHRWYnUzaG9FeE1TcVJRdm9RcG1xR2UxSnFCQklIVFR3QklidGlYTHZWcXJodDl1Yldmc3BHTkYwWmU1TVVHRFR5VDJGLTVKQTZQQ2pib3o3cWR6UnM1MVo4V2lxd3BYVEE5TzFreXNYMVl2bHptaDJrQThKV21PRUFWcWFXS2ZfOFBOSHB5MThkcXJNRFFraGRhZnlSX3U5TUFtVVUxcF82U3ZYTWRSMmZwZmNfZ0g1bUp0ZkxQcnNRUlN4a1k2T0lUZERqZnhNRmEwUmhSS2F6X2RaUjA1UzF3S3pVd0pFZTZuZ3VvemtSRTd1dmh6bGstcWJqV2F5RVNyZWFDd2ZsM1NB?oc=5": {},
   "https://news.google.com/rss/articles/CBMinwJBVV95cUxQLVVXTXA5aTNyaW9WMzJ3U1Uxajk5V0hwMFFydS0tYWNuOWJuT0p1Qm5hWlJJengzTmd3S3hRdndBdWx6M1pDNl9STGtna1ljeE9wUUp2QW9yWUt5b3pSdmNzUDFuVGpPS2RkeVdBQUlLT2FuZFlqUURMeVExc3lFanFVU3NkUmRBcTlrRHp5aTNxWFVEZlp1elB0NnNQR29Tak44TXRmYS1GWmpSclE4alRmMm1lRHFlaVEwVkRMWjRfc0szZGZlYVJEZ1NXZTMxTDhPNGV0M2wxSjNFVkFxX1FrZVgybXNqc3NzOHdrRmhpcnU1bkhSY0RtMzVnOGVLb0V0Um9rLVd5QnYxMEZFNlpTM3RHSFdEam5TenIwUQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUtlQkJXTWl0YWJTNmhmLWlYbDdyb1lhV3JVMHgwLVV0ekh6Uk9SNkMzeFhjT3dud1B5S3FxVlAwZ21RTHMyQWw1eDMwc0JzT0s3dV9LVWh5Q0U5YW9UZ3lIYmd3OEV0UjZhSTBKWjUzOWVoVWZkRm5XT1MyaEZvSWNDNTlTdw?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzN3MUZSbVF5TXBEQ0NIT2YzampubkNTd3NCYzl6VHJrSGVncTJiLVFfeDBjeDhMbGlmT3k0VVgybWxlOF9WXzQxNmpOWk9qYUl2YVVhNVhoQkQxM0J0WFRGM1RtUnV3WlY5dXFHNzhlb3BOTDV4aWJSd29jY0ZtUmhqTnJTWTIwUGhwQW9pc1ZNV2l1ZHRnVHdYZ1FPa2RjT3c?oc=5": {},
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnNEVGtueTNrWVFTX3dSTVZIemhHRjF6QjhYMHU2SUxoTnNKX2ZlY2dqdnRkNVBNSUZaR2x5RVQwWkV4M3dabWZyREpvQ2J4S2UwTDlEbjR0U0pzZklHVUxpQTZ3YWNJTEZQZXJhOHpGRnB1VExsd2lQTzV3MzUtRFZhYlpOQ2R5b2VlQ1dFbk93NmZLd2NHV2pyUVhMVjI4SFhzSEkxZ1JYanJBY0JZYTA2dWpxNzVj?oc=5": {},
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTQ4N2xIdjVMVTg1WWI1aExJSGpBQW9FZ0dyVkJBTlhxcGhJWmNOUThnSS1HMko1M1J2eEh3X3hzRjNLM0FRakNVdkNEOFdSOUR5bTl6eWVPZkZYLUhUenBPUmhWTVVzMW9tdDJSUThRNG1tbnVUYWdCbUs3dzF0ZWJxdEhLdnZWczhETzZKVjRsc2dhMUJBVUEzYkJMUWdxMW1PbFZaMEptNS1YUWdsdUw4eElHU2lGVVk3aHVqRzhRRVgyQ2ZWRQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMijAJBVV95cUxQX21ZZXg5RnBQeVhGOFRFckRVaGRuZm5zUjFTQmE0dUpJcG1vblpXY19HTHlERXFROGN6MTVkaTJJbjZ2djAyMG5HRFdwaGItZHUxallrekN6aXFVcE10UzlYMWx0VDY0djBEaDU1WlJWMUN3NmNyRzd4RVVkd19CQ1VseVczMjZKS1dnQmQzZ2VLSEFkUkdiYU9VNE9wMHpMa1doLXRCeE1jc0l4QTZSRUxocW5FdC1QYUFKSWI3NzFIc0piQ0Q4RXYyWW5vaXZObG5hdDJyQ2IxOTdZMGtfZFNVVW1sd1lLbTdKSEQ0alVvRF9VbU14a3I2WGppcEhaU2FHSzFsN2FWM0Zx?oc=5": {},
@@ -614,7 +687,6 @@
   "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360": {},
   "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856": {},
   "https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064": {},
-  "https://www.abc.net.au/news/2026-12-16/police-search-for-missing-teenage-girl-miner-rest/107507118": {},
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JaFdtUDdNYXk2OGUxZ3JSdGxOZndmOUZYZ05GLVY2TjlnelJ6RHpQZmc3VVVneDNBZUZMUXdaWDZNMnIxa1lTWmdTb05BeWhtOE1rS0hKVmlueVNRSWloT1JnRTF5REhr?oc=5": {},
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnZ6eUhwX0gwUG5waUxPY1JqdnFJSUp4aC0wamotZWZLVUpBSm5fOEQ0RjFRb0RBU0NibW9fUEZfUnFZS2c3cjBuWnVuSlFvdERBUHB5OExMcW82NW96M05ZeU5GRlJYRTRXQnQ2c2hFUEpLd0dzcnBZU0F2bXdxcktEZElMRDQ1dUV3ZHk2NktwMDdrSEkxVENhS0xROTNrUjVqOERGYVpWc05iQzk5c29iblFDS1FHY1dMZ2U4XzRtYlRyRElxbWI5YTJpU3dIWmswVGNaRzBjWU51YVp3MHBTbGxycG5KRHUwcA?oc=5": {},
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzBYZElxMzBUajhKLVhndWRYYmJRN0VscUxvS0x3Y1lXV1RzbmdkVkNUa3BlM0hFaW1zVDItek1CWkRRZVN4MkxGaVRXR3haZHNNTTJTMjRRVXZNb1g0YlNQSkdhOGhmVFBWcm44aHp0XzljODIyekxvTFUwcXgwdURuVmFPWWJrekJmcXJLWmtNVEdDNFZlZUVXYnBjY1pBV1VUWm9UVzB2VWRqdnhsNTJRRFQ?oc=5": {},
@@ -650,7 +722,6 @@
   "https://www.japantimes.co.jp/commentary/2026/12/16/world/china-shock-30/": {},
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5": {},
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sdmYyNHZ3NzVjWU8weW1OSGpJZVVaNmowVDhxRTIxTHE0Q3pUaHJzcmZXdDQ3c1NQYXh5SGU4NERWSFJlQjJyZ05nZ3pXck9rRzlwVzdhcGZ1YXYzLWpNSVdENlNpV0ZyLTVEVEpyOEpEQkxGZmtwVUVfZjU1dw?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtcWg3TkFHTHNjNGZ5eVNUM3B0R1RPbGRNb2JJek5sTHJwUVNTdmhLWlFCb3ktTUF2dXA4MG1EUG9Oc3BadnBF?oc=5": {},
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41VEpFb2M4aVFhTWtaTUNZS0NrTjdKZmFUa25pd3JPMWRJQXRGOFR0blZYdlZWWUU1MFVnUnRHaldJOTZjZUVWbXVWZE0tUnBYdi1samo2bmVNSHliWnlLbTVR?oc=5": {},
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GTHFxa0F5elpqdEpNNGt4NHo5S0R1UUdSWnhiekNMWXc3UnJyekwwNTJNMC1CTkVzdEhQaVZ1T3RMTVpaQk1rLUk0cU9RaDd4cnR6QkllZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZdVBmX3hYNWFOR0E1RVZrNVVUSHlCSXduOEF1Q3VTYjY5UU02bTZTRUtjQmpnSENveDhVc1VSSFpGZUhKQjBfTjFZRU1xbHc2UmNyWXpKN0hCR0hPMXEtVUcyd2dDb0dWZ2c?oc=5": {},
@@ -672,8 +743,6 @@
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3JIVGxIMzRFTlpTNUVPdDZ0LTFQV3I4UVM1UTFYZERsdTV3MEFKVmJMdmNMMFNjTU5wcW9GNUNJZmJlMVdEMl8xcmZ5UlVSTXh3X0o5RnVSU3M3MkRHOW16cTM1N0gyVS1uMTEyX0hGa0hqZHZGTDg3MWdEYkE3b1JBMFNYSmcyQk92cjBfV1ZULUs3R2tsU2FRNnJ1cVV4ZkdxRE94djBNN3BOM3dMWmRITEtBbm9MdDdB?oc=5": {},
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLU54R3F2REk2QTV5dl9kcnRSZTNKTldfUUIwVkg2TmZoTll1bGNGZU9pUjVPdVVuMlZsRUVpQ0doRFhQaWdSb1VOcWZCa3RGVWNBRkQxRWFOMlRrdzFXZ1NDOGNBbzZZeE9uTl8xNmI2RExsaVVuZEszOE1kcFdLTjRmS3RtcnRUdW9Z?oc=5": {},
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UMVFMMEtSQXc1SlZwbzRXNFlIcE15aW1KYlFSa3p5WHRQbUQwMkp0WXVjblRhMExuQU5EM2pVb01VTjVMYUxPMXhrLXNLajg?oc=5": {},
-  "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWGdtYmp1U1lIejByQnZURDhQV3llcFBVRzVJcS1DLW5JTE14YUlyU2dmd01VQ0lhQTRFVjAwa05xdTVFTng0Y0tMWXVMcG45QzFVWW5LOG5FdU1lUFc3YXJ2SEdwUFZnb3gwMEdNR2N5SDV3M1g1LV9mRzA5elZ6T3o2YTJldGdwaVNyY0JJaWN6SF9LZGtZUnV0Z1FRcTFLSkxRdWluamt3S0VJNG9tNGxMV09pdXFoX2xrSkV5TnJ6NE81MlBjWDh4TXpUUzF3MWx3UHBjb1plQ21fTjZiUXFtWXB3X3NRUWFPbGEwSFBMOWI5UWxXdkVHdy1uQ3prdVV1QW1NTQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjN4d2M4Z1BaY3lXQTA2NjZEbnQ0V3Vvd19HUUJKNzBNR2VaOUxNS2tMQ3NMLW1NQi1jT2pBRFo2NWFtUmdLbWlOdE5mX0dDVUVyODhYU3JYV0lTVnZTNmQwRUlidVJXZl9NU1FMYkJtTmx0MGg0VlQtdFVHS2Z1MGVTT2pVUEU?oc=5": {},
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xdTRYZTlfblk0SGcwd05zWVQtbDh3emdINDB6UWxvd3J5cWpVbUhhcUNKS1BnWjRLbHh2SnlXMXdOUHlNMlpOREJlb1cxXzA5WnpBa1NRVHFpVkUxaXlXSHFRZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4cTZ4UG9XRk1pN21Hb0VNVExZSnBKQlNjbk8xNlI5aDZLdEZSRnlySTdVZjI1VU1WUWU2Y0tZdlBfWjYweWNsMVM0eWpwaTRrVVpldmF0WTBXNFFzRl83SEFpS3RqT1FuQnYzR2RMNA?oc=5": {},
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2E1UThJSWtHTzY1SHhRemVDS25UVC1jcTRkYXpuSWd3VGltUzFkNmpEbVljZ2EzWFpWMUwwaV84dzZaS0Q0b21FcTA4WHVXeFVOSGJVMWZKSGotNWNSWFM3NEY5a3BiWVFtSGdDbkFBSlFEdFlFd3pWcmlZSkRqaURsV1c4NW04alBaR1lWeWllNURSdFEwR05VYWljR2tCVHJWeHp2YWdkMnRzT3hfd0ZR?oc=5": {},
@@ -729,6 +798,5 @@
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc1phUEw0dTR4N1p1UzlZTEk2R1JObllLNDI0X2Fpb01UX0lMZnpqcF9FdWlpZ2ltOWVvb2kzelJDb1B5M0lDWFJCWHo5dmF1Qmd3YzZoU1IxTXRwVWd5YlNMMDd6bFZaNE5FU3VuNXNLZjJrTGJnOW9lb1hraHc?oc=5": {},
   "https://news.google.com/rss/articles/CBMixAJBVV95cUxQajFfcWNfTGxrd3kyNHdYaDE0OHhpckRkbS1mY2RkV3dnMDNqQk5UX2ZMaU9rUHhINUcwdm5HOWoxckx1b1RXd1g3Y1JKY3ZKam52WHZ2VWZMeDNTX01KcWRVb3hGSlBER1lZWVlmMjFOaDAyOTVEcWVmOXBadGFwcHpDZlN2bkF0SkFtemo3Q3huSUU3XzU3czl3MTZQa2tCcFBxaWZzUm5aZjRaNVRXR2tWd1NCY0JyNnUtSjFNdTEwcDhfU21IRGMzRXBPZ0pjc0E4Uzg0alphRHdaRTRNOVl3bUlwVTd4V1lFOXFGR21wSGZNUmhNWG94NlJjMVRJSC1TRkMtZ0hNSzlySnhzdDl2Y053clNSbVZSS2F0OHRXSWFvQUxMOG80QUxCQ3plcmc4TUdRWHg5M0Q5alFFcFhEYjk?oc=5": {},
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yM0w0UGlLQnpTbVNtd2pYMDA2RF9BaTc5NXdfOWhUV3B1eWpjVFFCdTRDd1hTS3NjV05ZNVRtY29KNnFDSjZtSUtBVTluT19qeVE?oc=5": {},
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWE91LVpyUHl6UDJENmlkb3JFSnBXZ01vTFZpb1dMVjNrMWJvc2VNOVZRSkI2ZHlRR3M1TDU3eV9FWklkdmw5N2RmVF9LTXVNbDVHa1p1SHlLa1JEX3R2OW1JVG5mMlR2eGY5eXBuQ2kwSDl4?oc=5": {},
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdERIUzJFOVVvSWRrNVJERmRpalVqNUZMZnRFUnhaU0pBcTJJdHVqQ1NsOGRFNHl4TVlkOVl5YktCc1hRUzR3Mzdmc01TWWhSSnFzX3p4RjA?oc=5": {}
 }
