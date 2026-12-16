@@ -531,11 +531,114 @@
       "title": "Les lusophones dressent un bilan positif des Jeux Olympiques de la Jeunesse",
       "summary": "Les Jeux Olympiques de la Jeunesse se sont clôturés le vendredi 13 novembre à Dakar, au Sénégal.",
       "article": "Information disponible : Les Jeux Olympiques de la Jeunesse se sont clôturés le vendredi 13 novembre à Dakar, au Sénégal."
+    },
+    "de": {
+      "title": "Lusophone Länder ziehen positive Bilanz der Jugend-Olympischen Spiele",
+      "summary": "Die Jugend-Olympischen Spiele wurden am Freitag, dem 13. November, in Dakar, Senegal, abgeschlossen.",
+      "article": "Verfügbare Informationen: Die Jugend-Olympischen Spiele wurden am Freitag, dem 13. November, in Dakar, Senegal, abgeschlossen."
+    },
+    "ja": {
+      "title": "ポルトガル語圏諸国、ユースオリンピックを前向きに総括",
+      "summary": "ユースオリンピックは、11月13日金曜日、セネガルのダカールで閉幕した。",
+      "article": "利用可能な情報：ユースオリンピックは、11月13日金曜日、セネガルのダカールで閉幕した。"
     }
   },
-  "https://www.rfi.fr/pt/programas/desporto/20261113-portugal-e-brasil-medalhados-no-atletismo-nos-jogos-ol%C3%ADmpicos-da-juventude": {},
-  "https://www.rfi.fr/pt/%C3%A1frica/20261112-portugal-procura-terceiro-ouro-nos-jogos-ol%C3%ADmpicos-da-juventude": {},
-  "https://www.rfi.fr/pt/%C3%A1frica/20261111-portugal-encerra-atletismo-com-medalha-de-bronze-nas-provas-de-atletismo-dos-joj": {},
+  "https://www.rfi.fr/pt/programas/desporto/20261113-portugal-e-brasil-medalhados-no-atletismo-nos-jogos-ol%C3%ADmpicos-da-juventude": {
+    "pt": {
+      "title": "Portugal e Brasil medalhados no atletismo nos Jogos Olímpicos da Juventude",
+      "summary": "A cerimónia de encerramento dos Jogos Olímpicos da Juventude decorre esta sexta-feira, 13 de Novembro, em Dacar, no Senegal.",
+      "article": "Informação disponível: A cerimónia de encerramento dos Jogos Olímpicos da Juventude decorre esta sexta-feira, 13 de Novembro, em Dacar, no Senegal."
+    },
+    "en": {
+      "title": "Portugal and Brazil medaled in athletics at the Youth Olympic Games",
+      "summary": "The closing ceremony of the Youth Olympic Games takes place this Friday, November 13, in Dakar, Senegal.",
+      "article": "Available information: The closing ceremony of the Youth Olympic Games takes place this Friday, November 13, in Dakar, Senegal."
+    },
+    "zh": {
+      "title": "葡萄牙和巴西在青年奥林匹克运动会田径项目上获奖",
+      "summary": "青年奥林匹克运动会闭幕式于本周五（11月13日）在塞内加尔达喀尔举行。",
+      "article": "现有信息：青年奥林匹克运动会闭幕式于本周五（11月13日）在塞内加尔达喀尔举行。"
+    },
+    "fr": {
+      "title": "Le Portugal et le Brésil médaillés en athlétisme aux Jeux olympiques de la jeunesse",
+      "summary": "La cérémonie de clôture des Jeux olympiques de la jeunesse a lieu ce vendredi 13 novembre à Dakar, au Sénégal.",
+      "article": "Information disponible : La cérémonie de clôture des Jeux olympiques de la jeunesse a lieu ce vendredi 13 novembre à Dakar, au Sénégal."
+    },
+    "de": {
+      "title": "Portugal und Brasilien bei den Olympischen Jugend-Spielen im Leichtathletik medalchiert",
+      "summary": "Die Schlusszeremonie der Olympischen Jugend-Spiele findet diesen Freitag, den 13. November, in Dakar, Senegal, statt.",
+      "article": "Verfügbare Informationen: Die Schlusszeremonie der Olympischen Jugend-Spiele findet diesen Freitag, den 13. November, in Dakar, Senegal, statt."
+    },
+    "ja": {
+      "title": "ポルトガルとブラジル、ユースオリンピックの陸上競技でメダル獲得",
+      "summary": "ユースオリンピックの閉会式は、11月13日金曜日にセネガルのダカールで開催される。",
+      "article": "利用可能な情報：ユースオリンピックの閉会式は、11月13日金曜日にセネガルのダカールで開催される。"
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261112-portugal-procura-terceiro-ouro-nos-jogos-ol%C3%ADmpicos-da-juventude": {
+    "pt": {
+      "title": "Portugal procura terceiro ouro nos Jogos Olímpicos da Juventude",
+      "summary": "A Selecção Portuguesa de futsal masculino defronta a Argentina na final da prova dos Jogos Olímpicos da Juventude, em Dacar, no Senegal.",
+      "article": "Informação disponível: A Selecção Portuguesa de futsal masculino defronta a Argentina na final da prova dos Jogos Olímpicos da Juventude, em Dacar, no Senegal."
+    },
+    "en": {
+      "title": "Portugal seeks third gold at Youth Olympic Games",
+      "summary": "The Portuguese men's futsal team faces Argentina in the final of the Youth Olympic Games event in Dakar, Senegal.",
+      "article": "Available information: The Portuguese men's futsal team faces Argentina in the final of the Youth Olympic Games event in Dakar, Senegal."
+    },
+    "zh": {
+      "title": "葡萄牙在青年奥林匹克运动会上冲击第三枚金牌",
+      "summary": "葡萄牙男子室内五人制足球国家队将在塞内加尔达喀尔举行的青年奥林匹克运动会决赛中对阵阿根廷。",
+      "article": "现有信息：葡萄牙男子室内五人制足球国家队将在塞内加尔达喀尔举行的青年奥林匹克运动会决赛中对阵阿根廷。"
+    },
+    "fr": {
+      "title": "Le Portugal cherche un troisième or aux Jeux olympiques de la jeunesse",
+      "summary": "La sélection portugaise de futsal masculin affronte l'Argentine en finale de l'épreuve des Jeux olympiques de la jeunesse, à Dakar, au Sénégal.",
+      "article": "Information disponible : La sélection portugaise de futsal masculin affronte l'Argentine en finale de l'épreuve des Jeux olympiques de la jeunesse, à Dakar, au Sénégal."
+    },
+    "de": {
+      "title": "Portugal sucht drittes Gold bei den Olympischen Jugend-Spielen",
+      "summary": "Die portugiesische Futsal-Nationalmannschaft der Männer trifft im Finale des Wettbewerbs der Olympischen Jugend-Spiele in Dakar, Senegal, auf Argentinien.",
+      "article": "Verfügbare Informationen: Die portugiesische Futsal-Nationalmannschaft der Männer trifft im Finale des Wettbewerbs der Olympischen Jugend-Spiele in Dakar, Senegal, auf Argentinien."
+    },
+    "ja": {
+      "title": "ポルトガル、ユースオリンピックで3個目の金メダルを目指す",
+      "summary": "セネガルのダカールで開催されているユースオリンピックのフットサル男子決勝で、ポルトガル代表はアルゼンチンと対戦する。",
+      "article": "入手可能な情報：セネガルのダカールで開催されているユースオリンピックのフットサル男子決勝で、ポルトガル代表はアルゼンチンと対戦する。"
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261111-portugal-encerra-atletismo-com-medalha-de-bronze-nas-provas-de-atletismo-dos-joj": {
+    "pt": {
+      "title": "Portugal encerra atletismo com medalha de bronze nas provas de atletismo dos JOJ",
+      "summary": "O terceiro e último dia das provas de atletismo nos Jogos Olímpicos da Juventude, que decorrem em Dacar, no Senegal, trouxe uma medalha de bronze para um país lusófono, Portugal.",
+      "article": "Informação disponível: O terceiro e último dia das provas de atletismo nos Jogos Olímpicos da Juventude, que decorrem em Dacar, no Senegal, trouxe uma medalha de bronze para um país lusófono, Portugal."
+    },
+    "en": {
+      "title": "Portugal concludes athletics with bronze medal in the athletics events at the YOG",
+      "summary": "The third and final day of the athletics events at the Youth Olympic Games, taking place in Dakar, Senegal, brought a bronze medal for a Portuguese-speaking country, Portugal.",
+      "article": "Available information: The third and final day of the athletics events at the Youth Olympic Games, taking place in Dakar, Senegal, brought a bronze medal for a Portuguese-speaking country, Portugal."
+    },
+    "zh": {
+      "title": "葡萄牙在青奥会田径比赛中以铜牌收官",
+      "summary": "在塞内加尔达喀尔举行的青年奥运会田径比赛迎来了第三天也是最后一天，为葡语国家葡萄牙带来了一枚铜牌。",
+      "article": "现有信息：在塞内加尔达喀尔举行的青年奥运会田径比赛迎来了第三天也是最后一天，为葡语国家葡萄牙带来了一枚铜牌。"
+    },
+    "fr": {
+      "title": "Le Portugal clôt l'athlétisme avec une médaille de bronze aux épreuves d'athlétisme des JIOJ",
+      "summary": "Le troisième et dernier jour des épreuves d'athlétisme aux Jeux olympiques de la jeunesse, qui se déroulent à Dakar, au Sénégal, a apporté une médaille de bronze à un pays lusophone, le Portugal.",
+      "article": "Informations disponibles : Le troisième et dernier jour des épreuves d'athlétisme aux Jeux olympiques de la jeunesse, qui se déroulent à Dakar, au Sénégal, a apporté une médaille de bronze à un pays lusophone, le Portugal."
+    },
+    "de": {
+      "title": "Portugal beendet Leichtathletik mit Bronzemedaille bei den Leichtathletik-Wettbewerben der YOG",
+      "summary": "Der dritte und letzte Tag der Leichtathletik-Wettbewerbe bei den Olympischen Jugendspielen, die in Dakar im Senegal stattfinden, brachte eine Bronzemedaille für ein lusophones Land, Portugal.",
+      "article": "Verfügbare Informationen: Der dritte und letzte Tag der Leichtathletik-Wettbewerbe bei den Olympischen Jugendspielen, die in Dakar im Senegal stattfinden, brachte eine Bronzemedaille für ein lusophones Land, Portugal."
+    },
+    "ja": {
+      "title": "ポルトガル、YOGの陸上競技で銅メダルを獲得し陸上を締めくくる",
+      "summary": "セネガルのダカールで開催されているユースオリンピックの陸上競技の最後となる3日目、ポルトガルというポルトガル語圏の国に銅メダルがもたらされた。",
+      "article": "提供情報：セネガルのダカールで開催されているユースオリンピックの陸上競技の最後となる3日目、ポルトガルというポルトガル語圏の国に銅メダルがもたらされた。"
+    }
+  },
   "https://www.rfi.fr/pt/%C3%A1frica/20261110-portugal-na-final-do-torneio-de-futsal-dos-jogos-ol%C3%ADmpicos-da-juventude": {},
   "https://www.rfi.fr/pt/%C3%A1frica/20261110-primeira-medalha-de-ouro-para-o-brasil-nas-provas-de-atletismo-dos-joj": {},
   "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80aGQ4bFhvZjBOalpMRU9KT01fQXoxQ04yaWFCUG5SWHU4NTQyVkVxTVhQaTYxYk1nYUEyZ3BOdkwzZFpBV1NjazJ3eE4?oc=5": {},
