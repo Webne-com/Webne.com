@@ -25,6 +25,16 @@ body{margin:0;font:16px Arial,sans-serif;background:#f4f7ff;color:#172943}
 main{max-width:1100px;margin:auto;padding:16px}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;background:white;padding:16px;border-radius:12px}
 header strong{color:#0b2b5a;font-size:20px}
+.header-tools{display:flex;align-items:center;gap:10px}
+.menu-wrap{position:relative}
+.menu-trigger{background:#e5ecff;border:0;border-radius:9px;padding:10px 13px;font-size:22px;color:#0b2b5a}
+.site-menu{position:absolute;right:0;top:calc(100% + 8px);width:min(290px,85vw);background:#fff;border:1px solid #d9e1ef;border-radius:13px;box-shadow:0 12px 30px #0014;padding:9px;z-index:30}
+.site-menu[hidden]{display:none}
+.site-menu a,.site-menu button{display:block;width:100%;text-align:left;color:#172943;background:white;border:0;text-decoration:none;padding:12px;border-radius:8px;font-size:15px}
+.site-menu a:hover,.site-menu button:hover{background:#edf2ff}
+.site-menu small{display:block;padding:8px 12px;color:#596a82;line-height:1.4}
+.menu-feedback{font-size:13px;color:#596a82;line-height:1.5}
+@media(max-width:480px){header{flex-wrap:wrap}header label{font-size:13px}header strong{font-size:18px}}
 select,input{padding:10px;border:1px solid #ccd4df;border-radius:8px;max-width:100%}
 .hero{background:linear-gradient(110deg,#0b2b5a,#2052dc);color:white;padding:30px 22px;border-radius:16px;margin:15px 0}
 .hero h1{margin:0 0 10px}
@@ -67,9 +77,22 @@ a{color:#2052dc}
 <main>
 <header>
 <strong>Notícias Webne</strong>
+<div class="header-tools">
 <label>Outros países
 <select id="country" aria-label="Escolher país"></select>
 </label>
+<div class="menu-wrap">
+<button id="menu-trigger" class="menu-trigger" type="button" aria-label="Abrir menu de utilizador" aria-expanded="false" aria-controls="site-menu">☰</button>
+<div id="site-menu" class="site-menu" hidden>
+<button type="button" id="menu-account">👤 Criar conta / Iniciar sessão</button>
+<a href="#privacidade" id="menu-privacy">🛡️ Privacidade e dados</a>
+<button type="button" id="menu-notifications">🔔 Activar notificações</button>
+<button type="button" id="menu-language">🌐 Escolher idioma</button>
+<a href="#contacto" id="menu-contact">✉️ Contacto</a>
+<small id="menu-status" role="status">Escolhe uma opção.</small>
+</div>
+</div>
+</div>
 </header>
 
 <section class="hero">
@@ -94,6 +117,8 @@ a{color:#2052dc}
 
 <section class="info" id="privacidade">
 <h2>Política de Privacidade</h2>
+<p><button id="clear-preferences" type="button" class="read">Apagar preferências de país e idioma deste navegador</button></p>
+<p id="privacy-feedback" class="menu-feedback" role="status"></p>
 <p>O Notícias Webne utiliza o Google Analytics para analisar visitas e serviços de publicidade de terceiros, que podem utilizar cookies ou tecnologias semelhantes de acordo com as respectivas políticas. O site consulta o serviço ipwho.is para estimar o país do visitante através do endereço IP, de forma aproximada. As preferências de país e idioma são guardadas no armazenamento local do navegador. Ao enviar um email, o endereço e o conteúdo da mensagem são utilizados para responder ao contacto. Para questões de privacidade, escreve para noticiaswebne@gmail.com. Esta informação não substitui os avisos e mecanismos de consentimento exigidos pela legislação aplicável; esses mecanismos devem ser configurados antes de activar publicidade ou cookies que os exijam.</p>
 </section>
 </main>
@@ -166,6 +191,75 @@ const regionalLanguage={mz:"pt",pt:"pt",br:"pt",us:"en",in:"en",gb:"en",ca:"en",
 try{const saved=localStorage.getItem("webne-language");if(allowedLanguages.includes(saved)){language=saved;manualLanguage=true}}catch(e){}
 function syncRegionalLanguage(){if(!manualLanguage){language=regionalLanguage[country]||"original";languageChoice.value=language}}
 const languageChoice=document.getElementById("language-choice");
+const menuTrigger=document.getElementById("menu-trigger");
+const siteMenu=document.getElementById("site-menu");
+const menuStatus=document.getElementById("menu-status");
+function closeMenu(){siteMenu.hidden=true;menuTrigger.setAttribute("aria-expanded","false")}
+menuTrigger.addEventListener("click",()=>{
+ siteMenu.hidden=!siteMenu.hidden;
+ menuTrigger.setAttribute("aria-expanded",String(!siteMenu.hidden));
+});
+document.getElementById("menu-account").onclick=()=>{
+ menuStatus.textContent="O registo de contas está em preparação. Ainda não recolhemos palavras-passe nem dados de registo.";
+};
+document.getElementById("menu-privacy").onclick=closeMenu;
+document.getElementById("menu-contact").onclick=closeMenu;
+document.getElementById("menu-language").onclick=()=>{
+ closeMenu();
+ document.getElementById("language-panel").hidden=false;
+ document.getElementById("language-toggle").setAttribute("aria-expanded","true");
+ document.getElementById("language-choice").focus();
+};
+document.addEventListener("click",e=>{
+ if(!siteMenu.hidden&&!e.target.closest(".menu-wrap"))closeMenu();
+});
+document.getElementById("clear-preferences").onclick=()=>{
+ try{localStorage.removeItem("webne-country");localStorage.removeItem("webne-language")}catch(e){}
+ document.getElementById("privacy-feedback").textContent="Preferências apagadas. Ao voltar a abrir o site, o país e o idioma poderão ser detectados novamente.";
+};
+let notifyEnabled=false;
+let seenNewsUrls=new Set();
+document.getElementById("menu-notifications").onclick=async()=>{
+ if(!("Notification" in window)){
+  menuStatus.textContent="Este navegador não suporta notificações.";
+  return;
+ }
+ if(!window.isSecureContext){
+  menuStatus.textContent="As notificações exigem uma ligação HTTPS.";
+  return;
+ }
+ try{
+  const permission=Notification.permission==="granted"?"granted":await Notification.requestPermission();
+  if(permission!=="granted"){
+   menuStatus.textContent="Notificações não autorizadas. Podes alterar a permissão nas definições do navegador.";
+   return;
+  }
+  notifyEnabled=true;
+  seenNewsUrls=new Set(news.map(item=>item.url));
+  menuStatus.textContent="Avisos activos enquanto esta página estiver aberta. Não são notificações push com o site fechado.";
+  document.getElementById("menu-notifications").textContent="🔔 Notificações activas nesta página";
+ }catch(e){menuStatus.textContent="Não foi possível activar notificações neste navegador."}
+};
+async function checkNewArticles(){
+ if(!notifyEnabled||document.hidden)return;
+ try{
+  const response=await fetch("./noticias.json",{cache:"no-store"});
+  if(!response.ok)return;
+  const data=await response.json();
+  if(!Array.isArray(data.items))return;
+  const fresh=data.items.filter(item=>item.url&&item.country===country&&!seenNewsUrls.has(item.url));
+  data.items.forEach(item=>{if(item.url)seenNewsUrls.add(item.url)});
+  if(fresh.length&&Notification.permission==="granted"){
+   const item=fresh[0];
+   const notice=new Notification("Notícias Webne — "+fresh.length+" notícia(s) nova(s)",{
+    body:String(item.title||"Há notícias novas disponíveis.").slice(0,140)
+   });
+   notice.onclick=()=>{window.focus();notice.close();window.location.reload()};
+  }
+ }catch(e){/* Sem avisos quando a rede está indisponível. */}
+}
+setInterval(checkNewArticles,120000);
+
 const languagePanel=document.getElementById("language-panel");
 const languageToggle=document.getElementById("language-toggle");
 languageChoice.value=language;
