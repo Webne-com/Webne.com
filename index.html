@@ -346,48 +346,16 @@ document.getElementById("clear-preferences").onclick=()=>{
  try{localStorage.removeItem("webne-country");localStorage.removeItem("webne-language")}catch(e){}
  document.getElementById("privacy-feedback").textContent="Preferências apagadas. Ao voltar a abrir o site, o país e o idioma poderão ser detectados novamente.";
 };
-let notifyEnabled=false;
-let seenNewsUrls=new Set();
+// As notificações push são geridas pelo módulo Firebase no final desta página.
 document.getElementById("menu-notifications").onclick=async()=>{
- if(!("Notification" in window)){
-  menuStatus.textContent="Este navegador não suporta notificações.";
+ closeMenu();
+ if(typeof window.webneEnablePush!=="function"){
+  menuStatus.textContent="O serviço de notificações ainda está a iniciar. Tenta novamente.";
   return;
  }
- if(!window.isSecureContext){
-  menuStatus.textContent="As notificações exigem uma ligação HTTPS.";
-  return;
- }
- try{
-  const permission=Notification.permission==="granted"?"granted":await Notification.requestPermission();
-  if(permission!=="granted"){
-   menuStatus.textContent="Notificações não autorizadas. Podes alterar a permissão nas definições do navegador.";
-   return;
-  }
-  notifyEnabled=true;
-  seenNewsUrls=new Set(news.map(item=>item.url));
-  menuStatus.textContent="Avisos activos enquanto esta página estiver aberta. Não são notificações push com o site fechado.";
-  document.getElementById("menu-notifications").textContent="🔔 Notificações activas nesta página";
- }catch(e){menuStatus.textContent="Não foi possível activar notificações neste navegador."}
+ menuStatus.textContent="A preparar notificações...";
+ await window.webneEnablePush();
 };
-async function checkNewArticles(){
- if(!notifyEnabled||document.hidden)return;
- try{
-  const response=await fetch("./noticias.json",{cache:"no-store"});
-  if(!response.ok)return;
-  const data=await response.json();
-  if(!Array.isArray(data.items))return;
-  const fresh=data.items.filter(item=>item.url&&item.country===country&&!seenNewsUrls.has(item.url));
-  data.items.forEach(item=>{if(item.url)seenNewsUrls.add(item.url)});
-  if(fresh.length&&Notification.permission==="granted"){
-   const item=fresh[0];
-   const notice=new Notification("Notícias Webne — "+fresh.length+" notícia(s) nova(s)",{
-    body:String(item.title||"Há notícias novas disponíveis.").slice(0,140)
-   });
-   notice.onclick=()=>{window.focus();notice.close();window.location.reload()};
-  }
- }catch(e){/* Sem avisos quando a rede está indisponível. */}
-}
-setInterval(checkNewArticles,120000);
 
 const languagePanel=document.getElementById("language-panel");
 const languageToggle=document.getElementById("language-toggle");
@@ -648,6 +616,7 @@ detectarPais();
 <!-- Autenticação Firebase. O site continua alojado no GitHub Pages. -->
 <script type="module">
 import {initializeApp, getApps, getApp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {getMessaging, getToken, onMessage, isSupported} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-messaging.js";
 import {getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, signOut, RecaptchaVerifier, signInWithPhoneNumber} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
 
 const firebaseConfig={
@@ -661,6 +630,43 @@ const firebaseConfig={
 };
 const app=getApps().length?getApp():initializeApp(firebaseConfig);
 const auth=getAuth(app);
+// Cola aqui APENAS a chave PÚBLICA VAPID gerada em Firebase > Cloud Messaging.
+// A chave VAPID não é a apiKey do firebaseConfig.
+const WEBNE_VAPID_PUBLIC_KEY="COLOCAR_AQUI_CHAVE_PUBLICA_VAPID";
+const pushStatus=document.getElementById("menu-status");
+let messagingInstance=null;
+window.webneEnablePush=async()=>{
+ try{
+  if(!("serviceWorker" in navigator)||!("Notification" in window)||!window.isSecureContext){
+   pushStatus.textContent="Este navegador não suporta notificações push ou não está em HTTPS.";return;
+  }
+  if(!(await isSupported())){
+   pushStatus.textContent="O Firebase Messaging não é suportado neste navegador. Experimenta o Chrome actualizado.";return;
+  }
+  if(WEBNE_VAPID_PUBLIC_KEY==="COLOCAR_AQUI_CHAVE_PUBLICA_VAPID"){
+   pushStatus.textContent="Falta colocar a chave pública VAPID no ficheiro index.html.";return;
+  }
+  const permission=await Notification.requestPermission();
+  if(permission!=="granted"){
+   pushStatus.textContent="Não autorizaste as notificações. Podes alterar a permissão nas definições do navegador.";return;
+  }
+  const registration=await navigator.serviceWorker.register("/firebase-messaging-sw.js",{scope:"/"});
+  messagingInstance=getMessaging(app);
+  const token=await getToken(messagingInstance,{vapidKey:WEBNE_VAPID_PUBLIC_KEY,serviceWorkerRegistration:registration});
+  if(!token){pushStatus.textContent="Não foi possível obter o identificador de notificações.";return;}
+  // O token FCM identifica este navegador. Não é enviado para nenhum servidor por este HTML.
+  // Para notificações reais com o site fechado, é necessário um backend seguro
+  // que guarde os tokens com consentimento e envie mensagens através da API FCM.
+  pushStatus.textContent="Permissão concedida e navegador registado. Falta configurar o envio de notícias no servidor.";
+  document.getElementById("menu-notifications").textContent="🔔 Notificações registadas";
+  onMessage(messagingInstance,payload=>{
+   pushStatus.textContent="Nova notificação: "+String(payload.notification?.title||"Notícias Webne");
+  });
+ }catch(error){
+  pushStatus.textContent="Não foi possível registar notificações: "+String(error?.code||error?.message||"erro desconhecido").slice(0,140);
+ }
+};
+
 auth.languageCode=(navigator.language||"pt").split("-")[0];
 const $=id=>document.getElementById(id);
 const modal=$("auth-dialog"), msg=$("auth-message");
