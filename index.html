@@ -48,7 +48,12 @@ dialog{width:min(92vw,680px);max-height:85vh;border:0;border-radius:16px;padding
 dialog::backdrop{background:#081c35bb}
 .chat-button{position:fixed;bottom:18px;right:18px;border-radius:25px;z-index:10}
 .chat-panel{position:fixed;bottom:75px;right:18px;width:min(350px,calc(100vw - 36px));background:white;padding:15px;border-radius:14px;box-shadow:0 5px 25px #0015;z-index:10}
-.chat-panel[hidden]{display:none}
+.chat-panel[hidden],.language-panel[hidden]{display:none}
+.language-button{position:fixed;bottom:69px;right:18px;border:0;border-radius:24px;background:#0b2b5a;color:white;padding:10px 14px;z-index:11;box-shadow:0 3px 12px #0013}
+.language-panel{position:fixed;bottom:117px;right:18px;width:min(290px,calc(100vw - 36px));background:white;padding:15px;border-radius:14px;box-shadow:0 5px 25px #0015;z-index:12}
+.language-panel select{width:100%;margin:8px 0}
+.language-panel p{font-size:13px;color:#596a82;line-height:1.4}
+@media(max-width:480px){.language-button{bottom:72px}.language-panel{bottom:119px}}
 #chat-log{height:150px;overflow:auto;background:#f4f7ff;padding:10px;white-space:pre-line}
 #chat-input{width:70%}
 footer{text-align:center;padding:25px}
@@ -91,6 +96,21 @@ a{color:#2052dc}
 </section>
 </main>
 
+<button id="language-toggle" class="language-button" type="button" aria-expanded="false" aria-controls="language-panel">🌐 Idioma</button>
+<section id="language-panel" class="language-panel" hidden>
+<strong>Idioma das notícias</strong>
+<label for="language-choice">Escolher idioma</label>
+<select id="language-choice">
+<option value="original">Idioma original</option>
+<option value="pt">Português</option>
+<option value="en">English</option>
+<option value="zh">中文</option>
+<option value="fr">Français</option>
+<option value="de">Deutsch</option>
+<option value="ja">日本語</option>
+</select>
+<p id="language-note" role="status">As traduções disponíveis são preparadas pelo Gemini.</p>
+</section>
 <button id="chat-toggle" class="chat-button" type="button">Ajuda / Chat</button>
 <section id="chat-panel" class="chat-panel" hidden>
 <h3>Assistente Notícias Webne</h3>
@@ -140,6 +160,29 @@ const categories=[
 ];
 
 let news=[],country="mz",category="Início",manuallySelected=false;
+let translations={},language="original";
+const allowedLanguages=["original","pt","en","zh","fr","de","ja"];
+const browserLanguage=(navigator.language||"").split("-")[0].toLowerCase();
+if(allowedLanguages.includes(browserLanguage))language=browserLanguage;
+try{const saved=localStorage.getItem("webne-language");if(allowedLanguages.includes(saved))language=saved}catch(e){}
+const languageChoice=document.getElementById("language-choice");
+const languagePanel=document.getElementById("language-panel");
+const languageToggle=document.getElementById("language-toggle");
+languageChoice.value=language;
+languageToggle.onclick=()=>{
+ languagePanel.hidden=!languagePanel.hidden;
+ languageToggle.setAttribute("aria-expanded",String(!languagePanel.hidden));
+};
+languageChoice.onchange=()=>{
+ language=languageChoice.value;
+ try{localStorage.setItem("webne-language",language)}catch(e){}
+ render();
+};
+function localized(x,field){
+ if(language==="original")return x[field]||"";
+ const translated=translations[x.url]?.[language];
+ return translated?.[field]||x[field]||"";
+}
 
 const select=document.getElementById("country"),
 nav=document.getElementById("categories"),
@@ -215,10 +258,13 @@ nav.appendChild(b);
 
 const term=search.value.toLowerCase().trim();
 
+document.getElementById("language-note").textContent=
+language==="original"?"A mostrar o idioma original.":
+"Traduções Gemini disponíveis quando preparadas; textos ainda não traduzidos mantêm o original.";
 const items=news.filter(x=>
 x.country===country
 &&(category==="Início"||getCategory(x)===category)
-&&(!term||(x.title+" "+(x.summary||"")).toLowerCase().includes(term))
+&&(!term||(localized(x,"title")+" "+localized(x,"summary")).toLowerCase().includes(term))
 ).slice(0,20);
 
 status.textContent=items.length
@@ -251,22 +297,22 @@ a.appendChild(im);
 const meta=el("p",(x.source||"Fonte")+" · "+(x.date||""));
 meta.className="meta";
 a.appendChild(meta);
-a.appendChild(el("h3",x.title));
-a.appendChild(el("p",x.summary||"Resumo indisponível."));
+a.appendChild(el("h3",localized(x,"title")));
+a.appendChild(el("p",localized(x,"summary")||"Resumo indisponível."));
 
-const b=el("button",x.article?"Ler artigo no Notícias Webne":"Ler informação disponível");
+const b=el("button",x.article?"Ler notícia completa":"Ler informação disponível");
 b.type="button";
 b.className="read";
 
 b.onclick=()=>{
-document.getElementById("dialog-title").textContent=x.title;
-document.getElementById("dialog-summary").textContent=x.summary||"";
+document.getElementById("dialog-title").textContent=localized(x,"title");
+document.getElementById("dialog-summary").textContent=localized(x,"summary");
 const article=document.getElementById("dialog-article");
 article.replaceChildren();
-const paragraphs=String(x.article||"").split(/\n\s*\n/).filter(Boolean);
+const paragraphs=String(localized(x,"article")).split(/\n\s*\n/).filter(Boolean);
 paragraphs.forEach(text=>article.appendChild(el("p",text)));
 document.getElementById("dialog-note").textContent=x.article
-?"Artigo produzido automaticamente com base nas informações disponíveis. Confirma os factos na fonte original."
+?"Artigo produzido automaticamente. Consulta a fonte original para confirmar as informações."
 :"Esta notícia ainda não tem um artigo desenvolvido. Mostramos apenas a informação disponível na fonte.";
 const photo=document.getElementById("dialog-image");
 photo.hidden=true;
@@ -357,23 +403,16 @@ render();
 }
 }
 
-fetch("./noticias.json",{cache:"no-store"})
-.then(r=>{
-if(!r.ok)throw Error("Ficheiro indisponível");
-return r.json();
-})
-.then(d=>{
-news=Array.isArray(d.items)
-?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url))
-:[];
-render();
-})
-.catch(()=>{
-news=[];
-render();
-status.textContent="Não foi possível carregar noticias.json.";
+Promise.all([
+fetch("./noticias.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Ficheiro indisponível");return r.json()}),
+fetch("./traducoes.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))
+]).then(([d,t])=>{
+ translations=t&&typeof t==="object"?t:{};
+ news=Array.isArray(d.items)?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url)):[];
+ render();
+}).catch(()=>{
+ news=[];render();status.textContent="Não foi possível carregar noticias.json.";
 });
-
 detectarPais();
 })();
 </script>
@@ -382,4 +421,4 @@ detectarPais();
 
 
 
-  
+                                                   
