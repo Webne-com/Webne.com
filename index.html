@@ -56,7 +56,7 @@ dialog::backdrop{background:#081c35bb}
 @media(max-width:480px){.language-button{bottom:72px}.language-panel{bottom:119px}}
 #chat-log{height:150px;overflow:auto;background:#f4f7ff;padding:10px;white-space:pre-line}
 #chat-input{width:70%}
-footer{text-align:center;padding:25px}
+footer{text-align:center;padding:25px;line-height:1.8}footer a{display:inline-block;margin:3px 9px} .info:target{outline:2px solid #2052dc;scroll-margin-top:15px}
 a{color:#2052dc}
 </style>
 </head>
@@ -80,19 +80,19 @@ a{color:#2052dc}
 <p id="status" role="status">A carregar notícias...</p>
 <section id="cards" class="cards"></section>
 
-<section class="info">
+<section class="info" id="sobre">
 <h2>Sobre Nós</h2>
 <p>O Notícias Webne reúne notícias de vários países, com resumos e identificação das fontes originais.</p>
 </section>
 
-<section class="info">
-<h2>Contactos</h2>
-<p>Os contactos oficiais serão disponibilizados em breve.</p>
+<section class="info" id="contacto">
+<h2>Contacto</h2>
+<p>Para dúvidas, sugestões, correções ou pedidos relacionados com privacidade, escreve para <a href="mailto:noticiaswebne@gmail.com">noticiaswebne@gmail.com</a>.</p><p>Facebook, Instagram, YouTube e WhatsApp serão adicionados quando estiverem disponíveis os contactos oficiais.</p>
 </section>
 
-<section class="info">
-<h2>Política de Privacidade — provisória</h2>
-<p>Este site utiliza serviços de análise e publicidade de terceiros e pode consultar um serviço externo para estimar o país do visitante pelo endereço IP. Essa localização é aproximada e pode estar incorreta, por exemplo, com VPN. O visitante pode escolher outro país. Antes da publicação definitiva, esta política deve identificar os fornecedores, as finalidades, os cookies e as opções de consentimento aplicáveis.</p>
+<section class="info" id="privacidade">
+<h2>Política de Privacidade</h2>
+<p>O Notícias Webne utiliza o Google Analytics para analisar visitas e serviços de publicidade de terceiros, que podem utilizar cookies ou tecnologias semelhantes de acordo com as respectivas políticas. O site consulta o serviço ipwho.is para estimar o país do visitante através do endereço IP, de forma aproximada. As preferências de país e idioma são guardadas no armazenamento local do navegador. Ao enviar um email, o endereço e o conteúdo da mensagem são utilizados para responder ao contacto. Para questões de privacidade, escreve para noticiaswebne@gmail.com. Esta informação não substitui os avisos e mecanismos de consentimento exigidos pela legislação aplicável; esses mecanismos devem ser configurados antes de activar publicidade ou cookies que os exijam.</p>
 </section>
 </main>
 
@@ -119,7 +119,7 @@ a{color:#2052dc}
 </form>
 </section>
 
-<footer>© 2026 Notícias Webne</footer>
+<footer>© 2026 Notícias Webne <div><a href="#sobre">Sobre nós</a><a href="#privacidade">Política de Privacidade</a><a href="#contacto">Contacto</a><a href="mailto:noticiaswebne@gmail.com">Email</a></div></footer>
 
 <dialog id="dialog">
 <button id="close" class="close" type="button">Fechar</button>
@@ -300,7 +300,8 @@ a.appendChild(meta);
 a.appendChild(el("h3",localized(x,"title")));
 a.appendChild(el("p",localized(x,"summary")||"Resumo indisponível."));
 
-const b=el("button",x.article?"Ler notícia completa":"Ler informação disponível");
+const hasArticle=Boolean(String(x.article||"").trim()||String(translations[x.url]?.[language]?.article||"").trim());
+const b=el("button",hasArticle?"Ler notícia completa":"Ler informação disponível");
 b.type="button";
 b.className="read";
 
@@ -309,9 +310,11 @@ document.getElementById("dialog-title").textContent=localized(x,"title");
 document.getElementById("dialog-summary").textContent=localized(x,"summary");
 const article=document.getElementById("dialog-article");
 article.replaceChildren();
-const paragraphs=String(localized(x,"article")).split(/\n\s*\n/).filter(Boolean);
+const fullText=String(localized(x,"article")||"").trim();
+const paragraphs=fullText?fullText.split(/\n\s*\n/).filter(Boolean):[];
+if(!paragraphs.length){article.appendChild(el("p","Esta notícia ainda não tem um artigo completo no ficheiro de notícias. Consulta o resumo acima e a fonte original abaixo."));}
 paragraphs.forEach(text=>article.appendChild(el("p",text)));
-document.getElementById("dialog-note").textContent=x.article
+document.getElementById("dialog-note").textContent=fullText
 ?"Artigo produzido automaticamente. Consulta a fonte original para confirmar as informações."
 :"Esta notícia ainda não tem um artigo desenvolvido. Mostramos apenas a informação disponível na fonte.";
 const photo=document.getElementById("dialog-image");
@@ -364,7 +367,7 @@ reply="Podes mudar de país no seletor no topo.";
 else if(/desport|econom|tecnolog|cultur|pol[ií]tic/i.test(q))
 reply="Escolhe a categoria no menu horizontal.";
 else if(/contact|email|e-mail/i.test(q))
-reply="Os contactos oficiais serão disponibilizados em breve.";
+reply="Contacta-nos por email: noticiaswebne@gmail.com";
 
 log.textContent+="\nTu: "+q+"\nAssistente: "+reply;
 log.scrollTop=log.scrollHeight;
@@ -418,6 +421,7 @@ detectarPais();
 </script>
 </body>
   </html>
+
 
 
 
