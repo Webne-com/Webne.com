@@ -1,0 +1,46 @@
+
+name: Traduzir notícias com Gemini
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 */3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: webne-traducoes
+  cancel-in-progress: false
+
+jobs:
+  traduzir:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter ficheiros
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Traduzir notícias
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash-lite
+          MAX_TRANSLATIONS_PER_RUN: '20'
+        run: python traduzir_noticias.py
+
+      - name: Guardar traduções
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add traducoes.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualizar traduções Gemini"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          
