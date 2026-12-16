@@ -639,14 +639,74 @@
       "article": "提供情報：セネガルのダカールで開催されているユースオリンピックの陸上競技の最後となる3日目、ポルトガルというポルトガル語圏の国に銅メダルがもたらされた。"
     }
   },
-  "https://www.rfi.fr/pt/%C3%A1frica/20261110-portugal-na-final-do-torneio-de-futsal-dos-jogos-ol%C3%ADmpicos-da-juventude": {},
-  "https://www.rfi.fr/pt/%C3%A1frica/20261110-primeira-medalha-de-ouro-para-o-brasil-nas-provas-de-atletismo-dos-joj": {},
-  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80aGQ4bFhvZjBOalpMRU9KT01fQXoxQ04yaWFCUG5SWHU4NTQyVkVxTVhQaTYxYk1nYUEyZ3BOdkwzZFpBV1NjazJ3eE4?oc=5": {},
+  "https://www.rfi.fr/pt/%C3%A1frica/20261110-portugal-na-final-do-torneio-de-futsal-dos-jogos-ol%C3%ADmpicos-da-juventude": {
+    "pt": {
+      "title": "Portugal na final do torneio de futsal dos Jogos Olímpicos da Juventude",
+      "summary": "A selecção portuguesa de futsal masculino apurou-se para a final da prova dos Jogos Olímpicos da Juventude que decorrem em Dacar, no Senegal. Portugal venceu por 2-0 o Afeganistão e vai agora medir forças com a Argentina que derrotou Marrocos por 4-2.",
+      "article": "A seleção portuguesa masculina de futsal garantiu a presença na final do torneio dos Jogos Olímpicos da Juventude, que se realizam em Dacar, no Senegal. O apuramento foi assegurado após uma vitória por 2-0 frente ao Afeganistão.\n\nNo jogo decisivo, Portugal enfrentará a Argentina. A equipa argentina chegou à final depois de ter vencido Marrocos por 4-2."
+    },
+    "en": {
+      "title": "Portugal in the Youth Olympic Games futsal tournament final",
+      "summary": "The Portuguese men's futsal national team qualified for the final of the Youth Olympic Games event taking place in Dakar, Senegal. Portugal defeated Afghanistan 2-0 and will now face Argentina, which beat Morocco 4-2.",
+      "article": "The Portuguese men's futsal selection secured its presence in the final of the Youth Olympic Games tournament, taking place in Dakar, Senegal. Qualification was secured after a 2-0 victory against Afghanistan.\n\nIn the decisive match, Portugal will face Argentina. The Argentine team reached the final after defeating Morocco 4-2."
+    },
+    "zh": {
+      "title": "葡萄牙晋级青年奥运会五人制足球锦标赛决赛",
+      "summary": "葡萄牙男子五人制足球国家队晋级了在塞内加尔达喀尔举行的青年奥运会比赛决赛。葡萄牙以2-0战胜阿富汗，接下来将与以4-2击败摩洛哥的阿根廷展开较量。",
+      "article": "葡萄牙男子五人制足球代表队成功获得了在塞内加尔达喀尔举行的青年奥运会锦标赛决赛资格。晋级资格是在以2-0战胜阿富汗后确定的。\n\n在决胜局中，葡萄牙将对阵阿根廷。阿根廷队在以4-2击败摩洛哥后晋级决赛。"
+    },
+    "fr": {
+      "title": "Le Portugal en finale du tournoi de futsal des Jeux Olympiques de la Jeunesse",
+      "summary": "La sélection portugaise de futsal masculin s'est qualifiée pour la finale de l'épreuve des Jeux Olympiques de la Jeunesse qui se déroulent à Dakar, au Sénégal. Le Portugal s'est imposé 2-0 face à l'Afghanistan et affrontera désormais l'Argentine, qui a battu le Maroc 4-2.",
+      "article": "La sélection portugaise masculine de futsal a garanti sa place en finale du tournoi des Jeux Olympiques de la Jeunesse, qui se tiennent à Dakar, au Sénégal. La qualification a été assurée après une victoire 2-0 contre l'Afghanistan.\n\nLors du match décisif, le Portugal affrontera l'Argentine. L'équipe argentine a atteint la finale après avoir battu le Maroc 4-2."
+    },
+    "de": {
+      "title": "Portugal im Finale des Futsal-Turniers der Jugend-Olympischen Spiele",
+      "summary": "Die portugiesische U-Futsal-Nationalmannschaft der Männer hat sich für das Finale des Wettbewerbs bei den Jugend-Olympischen Spielen in Dakar, Senegal, qualifiziert. Portugal besiegte Afghanistan mit 2:0 und trifft nun auf Argentinien, das Marokko mit 4:2 bezwang.",
+      "article": "Die portugiesische Futsal-Männerauswahl sicherte sich die Teilnahme am Finale des Turniers der Jugend-Olympischen Spiele, die in Dakar, Senegal, stattfinden. Die Qualifikation wurde nach einem 2:0-Sieg gegen Afghanistan gesichert.\n\nIm entscheidenden Spiel trifft Portugal auf Argentinien. Die argentinische Mannschaft erreichte das Finale, nachdem sie Marokko mit 4:2 besiegt hatte."
+    },
+    "ja": {
+      "title": "ユースオリンピックのフットサル大会決勝に進出したポルトガル",
+      "summary": "セネガルのダカールで開催されているユースオリンピックの男子フットサル競技で、ポルトガル代表が決勝進出を決めた。ポルトガルはアフガニスタンを2-0で破り、モロッコを4-2で下したアルゼンチンと対戦することになった。",
+      "article": "セネガルのダカールで開催されているユースオリンピックのフットサル競技において、ポルトガル男子代表が決勝進出を確実にしました。決勝進出は、アフガニスタン戦での2-0の勝利によって決まりました。\n\n決定戦で、ポルトガルはアルゼンチンと対戦します。アルゼンチンチームは、モロッコを4-2で破って決勝に進出しました。"
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261110-primeira-medalha-de-ouro-para-o-brasil-nas-provas-de-atletismo-dos-joj": {
+    "pt": {
+      "title": "Primeira medalha de ouro para o Brasil nas provas de atletismo dos JOJ",
+      "summary": "O segundo dia das provas de atletismo nos Jogos Olímpicos da Juventude, que decorrem em Dacar, no Senegal, trouxe uma medalha de ouro para um país lusófono, o Brasil.",
+      "article": "Informação disponível: O segundo dia das provas de atletismo nos Jogos Olímpicos da Juventude, que decorrem em Dacar, no Senegal, trouxe uma medalha de ouro para um país lusófono, o Brasil."
+    },
+    "en": {
+      "title": "First gold medal for Brazil in the athletics events of the YOG",
+      "summary": "The second day of athletics events at the Youth Olympic Games, taking place in Dakar, Senegal, brought a gold medal for a Portuguese-speaking country, Brazil.",
+      "article": "Available information: The second day of athletics events at the Youth Olympic Games, taking place in Dakar, Senegal, brought a gold medal for a Portuguese-speaking country, Brazil."
+    },
+    "zh": {
+      "title": "巴西在青奥会田径比赛中获得首枚金牌",
+      "summary": "在塞内加尔达喀尔举行的青年奥林匹克运动会田径比赛的第二天，为葡语国家巴西带来了一枚金牌。",
+      "article": "可用信息：在塞内加尔达喀尔举行的青年奥林匹克运动会田径比赛的第二天，为葡语国家巴西带来了一枚金牌。"
+    },
+    "fr": {
+      "title": "Première médaille d'or pour le Brésil dans les épreuves d'athlétisme des JIOJ",
+      "summary": "La deuxième journée des épreuves d'athlétisme aux Jeux olympiques de la jeunesse, qui se déroulent à Dakar, au Sénégal, a apporté une médaille d'or à un pays lusophone, le Brésil.",
+      "article": "Information disponible : La deuxième journée des épreuves d'athlétisme aux Jeux olympiques de la jeunesse, qui se déroulent à Dakar, au Sénégal, a apporté une médaille d'or à un pays lusophone, le Brésil."
+    },
+    "de": {
+      "title": "Erste Goldmedaille für Brasilien in den Leichtathletikwettbewerben der YOG",
+      "summary": "Der zweite Tag der Leichtathletikwettbewerbe bei den Olympischen Jugendspielen in Dakar, Senegal, brachte eine Goldmedaille für ein portugiesischsprachiges Land, Brasilien.",
+      "article": "Verfügbare Informationen: Der zweite Tag der Leichtathletikwettbewerbe bei den Olympischen Jugendspielen in Dakar, Senegal, brachte eine Goldmedaille für ein portugiesischsprachiges Land, Brasilien."
+    },
+    "ja": {
+      "title": "ユースオリンピック陸上競技でブラジルが初の金メダル",
+      "summary": "セネガルのダカールで開催されているユースオリンピックの陸上競技2日目は、ポルトガル語圏の国であるブラジルに金メダルをもたらした。",
+      "article": "利用可能な情報：セネガルのダカールで開催されているユースオリンピックの陸上競技2日目は、ポルトガル語圏の国であるブラジルに金メダルをもたらした。"
+    }
+  },
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFNHeXNnLVdDUVRWeVFjUkJJSDZEWlk5TWZwZ0UtcDlrZUJ3NG9Vbk9YZVVlX0JzMlc1Z0RwV0ZmcENiQ0FWVG1haE5NdG9rRHpXb0xnX2cycjl2VHNaSTdUOGZCOFN6Rk1LQjR4dlk4Tk05XzVmNFc5SFVOZmNpeEZFb2g0b3dTc251T01qNDVlMGxZSUhFNFBnMWtjWVRJcjBBUnhNZHg1NEowdUhwNFMxMXpIN3o1OXc?oc=5": {},
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjZuTTRCUDFVd1ZJRXhfVVJOcm9UWDlNc0E2S29mM0x6QVk4em1XWlQ1N2RzMnBvbkdYbUZzMkV2Q1dMMzRjdUtrcmhHRnJoWU9VQmtzZk1wcmNNbFVVQko3NmtyWFBVeXY5ZzFCOW1KbnlPZzRZekw3cDVMRmRKRk14R3dOVXU0bHh3Q25Wck1UVlFoVXVQQm1lY0xiSy1tRTg1SURrdlBoMHI5QmhFRmdwNNIBswFBVV95cUxQNG1PcEt5eFpNZVM5dm9hSDVjX0Q1cjhUSGpya194UkE2LXN5eEJzNXBXNGNCOVhWTkJ5ZjI4VkxkNXY2aERvYUZCSGdfblFwMEs3aGQ3dVN1TEVGeXJKT1haZVFNbktDd3Axdl96S1otRGFMVG4wWTRlOGxoZGNIYzBvc1JMWDV2czNueHNfTFY4cVl1ZUhURzVrOEZUWE1aUWo0M1VHU0ZwMG1DaUN2VjlBYw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX0hQQ0tITnFhREw5SEVNc1RESU1mYkJtSkpwTjdUd1o2Si1VYTdReFdJaFNPYnQ4Z2VRaUJrM0IzcDdRaWFrN2QzN1FmWDN2Ym4xbFZqbmo2MmQ1MWE4RVRCckdIMnFaOFlzaGNnYmxXREw2ZTNQZHlGV2gwVFMwMVNTUjJ2QWpieUZkZ1BZSnhRYzlwWmFEVTNtUDRuNTdJVzZraWpaQ1NaNHhLdmd5Zlk1cFJOVmFFQTM0Q29sV09sWkR0RGZIV3k3V01lZDU3WHFPd3c2RXB0UE81aHNZN1NsSkUyQUpDZEQ3VXdJODNpN0xBWmJV?oc=5": {},
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUJPUk5rM2I4SUJxeUVrczV5UWxLMWl5X1pfRU1LTDZJeWpBYm5UM0xfUC02Y3hoZEVaNGt6cWx4X3VkeDNHS0F0dHVWVk9mX1o2YkxONlRmb0k3Z2w0ZF9hd1AyV2ZxWjRQNy0xblRFMEZyd1J3V003TzNHenppTDQ4RUx1T2g3VGw4NDk2ZzdoaWpoT2Q2VjhxYjFaRXNiNnBFX1l4Ums0MW8wMzZwelh1Y0d4ckJDcG5WZHkyZEZXa3AxYVZDNThiQ0YyNFMzV2NRWm00WnBURWs?oc=5": {},
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVA5TVpXcXczZE9EM1FiTGxJWmRjei00N1B4TXZaR1pRS3pEaEpKNEozQzd4dnpZcERxenYtWG5vRHl4MThSSFFFOWxvSS16UVRteTI1MV8ybUZmLUpCUVJaRXBDVUZtWFBUQml0RDNkV3BBQ3psNGZGZERtWWdWRm84WnVPT3h3bEJEcEVTTzZpcEM5dnpZWloxWnlncl9aX3I1VU05Yw?oc=5": {},
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTNLbE1WQnUtOTVnZXVtREU1cjhDQ0hXR3F0TWRjTGFfdXdHUi0yWVhTYUVBVi1rZjRORmpFMlNJZWdaeVBLQ3ZXcFhReDcwTE9ubV9wc2d2REpMVXdvOEttLTB4WUtMRHBqMnlXYVZGRnJ4RG1Kb00tZFlDc2lfNUZFcFRyMzIyYjYwNHVVS19DNG9ERFdhOXJSZjlVSGNleFZZMUZlT0d5akhKZ1FMcUZ5X3lkMENxazVuN2xn?oc=5": {},
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmlzUjBJUWFKVzFXSlhWQ3N3YllfMU1hU3hhZ2pUSUs5UlNrX0E2N1ZfMzB1TzhqRllRdjlVX1Z6RWlnTkNiS2pTUXRyZWF2WHpGU0JrSE84d3F1WGdSTXotQkpBVEhaZjFUdEFzQkNRRllhaHZjQ3ROUmpqbzdWa01XWFRMNHJHQ1A2c2JFSDRHTG9TakkxUWxQVWw?oc=5": {},
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56T2Q3dVJiTERJbmVoc3BwbUlCQmFvbi00TkU1NmExaXY4YjlmdmI2bGo2bGJjMEVmT3dBZVNheWpyYWlOb2dzeTFFRVQyLXFtbkJZTWM3RQ?oc=5": {},
@@ -667,11 +727,6 @@
   "https://www.rtp.pt/noticias/pais/navio-que-liga-funchal-e-porto-santo-em-manutencao-por-seis-semanas_v1785649": {},
   "https://www.rtp.pt/noticias/pais/familias-do-porto-recebem-cabazes-da-legiao-da-boa-vontade_v1785648": {},
   "https://www.rtp.pt/noticias/pais/lider-do-ps-quer-reforco-do-apoio-no-setor-social_v1785635": {},
-  "https://www.rtp.pt/noticias/pais/professores-em-protesto-fenprof-diz-que-medidas-sao-cortina-de-fumo_v1785633": {},
-  "https://www.rtp.pt/noticias/pais/ministro-apresenta-reforma-da-escolaridade-obrigatoria_v1785631": {},
-  "https://www.rtp.pt/noticias/pais/sete-distritos-com-aviso-amarelo-devido-a-chuva-na-quarta-feira_v1785627": {},
-  "https://www.rtp.pt/noticias/pais/reforma-na-saude-vista-com-ganhos-de-eficiencia-direcao-executiva-precisa-de-comando-efetivo_n1785558": {},
-  "https://www.rtp.pt/noticias/pais/ativista-enviou-queixa-a-provedora-de-justica-sobre-restricoes-ao-direito-de-reuniao-em-lisboa_n1785600": {},
   "https://www.rtp.pt/noticias/economia/pequim-propoe-partilhar-novo-aeroporto-de-xiamen-com-ilhas-taiwanesas-de-kinmen_n1785778": {},
   "https://www.rtp.pt/noticias/economia/estado-mocambicano-ja-recebeu-quase-285-me-com-exploracao-de-gas-desde-2022_n1785772": {},
   "https://www.rtp.pt/noticias/economia/centrais-a-gas-para-centros-de-dados-nos-eua-poderao-poluir-mais-do-que-a-alemanha_n1785770": {},
@@ -685,10 +740,6 @@
   "https://www.rtp.pt/noticias/economia/divida-tarifaria-da-eletricidade-cai-em-2027-para-valor-mais-baixo-desde-2010_n1785730": {},
   "https://www.rtp.pt/noticias/economia/gas-natural-com-aumento-adicional-de-cerca-de-2-em-janeiro-no-mercado-regulado_n1785742": {},
   "https://www.rtp.pt/noticias/economia/luis-montenegro-confiante-em-goleada-economica-no-final-de-2026_n1785731": {},
-  "https://www.rtp.pt/noticias/economia/erse-aprova-subida-de-1-9-do-preco-da-eletricidade-no-mercado-regulado_n1785718": {},
-  "https://www.rtp.pt/noticias/economia/estrategia-para-o-turismo-vai-ter-novo-conselho-estrategico-e-foruns-de-cidadaos_n1785705": {},
-  "https://www.rtp.pt/noticias/economia/sistema-de-pensoes-nao-garante-uma-protecao-adequada-aos-portugueses-diz-ministra-do-trabalho_n1785688": {},
-  "https://www.rtp.pt/noticias/economia/euro-interrompe-ciclo-de-quedas-e-sobe-mas-mantem-se-no-patamar-dos-1-07-dolares_n1785690": {},
   "https://www.rtp.pt/noticias/outras-modalidades/suica-convidada-pelo-coi-a-organizar-jogos-olimpicos-de-inverno-de-2038_d1785733": {},
   "https://www.rtp.pt/noticias/outras-modalidades/campeao-juan-ayuso-falha-53a-volta-ao-algarve-em-bicicleta_d1785723": {},
   "https://www.rtp.pt/noticias/futebol-internacional/patrice-evra-choca-adeptos-espero-que-o-manchester-united-desca-de-divisao_d1785719": {},
@@ -698,13 +749,9 @@
   "https://www.rtp.pt/noticias/noticiario-desporto/18h30-mais-vozes-contra-marques-mendes-e-a-taca-de-portugal_a1_1785696": {},
   "https://www.rtp.pt/noticias/futebol-internacional/cedric-soares-revela-primeiros-detalhes-apos-afastamento-do-plantel-do-sao-paulo_d1785684": {},
   "https://www.rtp.pt/noticias/sporting/atletico-visita-sporting-sem-medo-ou-mudanca-de-abordagem_d1785680": {},
-  "https://www.rtp.pt/noticias/futebol-nacional/treinador-da-uniao-quer-defender-baliza-como-o-castelo-de-leiria-ante-fc-porto_d1785675": {},
   "https://www.rtp.pt/noticias/benfica/tottenham-com-olho-em-portugal-samu-e-pavlidis-na-mira-para-janeiro_d1785671": {},
   "https://www.rtp.pt/noticias/futebol-nacional/luis-suarez-fora-dos-convocados-do-sporting-contra-atletico_d1785667": {},
   "https://www.rtp.pt/noticias/futebol-internacional/giovanni-van-bronckhorst-deixa-o-comando-tecnico-do-feyenoord_d1785630": {},
-  "https://www.rtp.pt/noticias/noticiario-desporto/12h30-paulo-fonseca-confirma-descanso-para-suarez_a1_1785612": {},
-  "https://www.rtp.pt/noticias/outras-modalidades/neemias-queta-regressa-e-contribui-com-17-pontos-para-triunfo-dos-celtics-na-nba_d1785594": {},
-  "https://www.rtp.pt/noticias/futebol-nacional/taca-de-portugal-filipe-mesquita-garante-vianense-motivado-para-fazer-historia_d1785571": {},
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelhzRFVITjIyTzh0cnB5NlpuMjd3YlJOSFdJamx6ZVV2TW5FT3VxalVZZlhVNnBIa05YdzZIUlJiMW1iRzVTaWVTd3R5RUFXOFVpRWtDQzZYR3BpaHowVTNMa1lCeHV1QW5UV1V2bGVqbmI3aUF0M1ZnUWhVVE9RcHRqSEQ1REk4OGc2N3JLWDNGd2lFTzM3NGd3TWtTSndmamZRakdZeHJybFFPVklIUG5fSFhNd1h2ZWpyMnpKS2Zhb3fSAbQBQVVfeXFMTWJnS2pLQ0t6VHJrZFo0U1dUYm5zOVQ5YVgtRU03TS1nQ0d1eTZaQXc5TFQ2UU44azVpbTRCTHpZbjQ5MWkxeFZydDZPZlBtWE9aY1hRZ0REZ29WTTFwbExLUG1LcF9HVFhXLXFIRFctaXpvT283emJOZ0RGN1dSWjZ5LVhrdW9pdERXZjc4OEtfcGZLUTNYUkhSejFuTlRNZ0FEY1lNd2FxX2h3em96WEstYzZf?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdTZKdk9aTXB1TE1WY3ZRYkdMci1QbkNMR0puMlhYTFNJSG1ZQXNGNzlWdHRIVldkeXlibU9JYnd2TFlOVmo4OWgweDlRdklxWmhuY1lsT1dkaVBTc0tvTzFualZhZnNaZEE3M3VKWUpjck8tYWtkemp2Q1VFX3hvREdwQnBMUmNJV0p4LVhJT29pWFBQZ3BxcDZkR0VlTWZLMnkwVjZhUnZ1dWhfc0dwQ0xmaUhEQU5sZjUyMEZGNzJtbktMeWQ1UmRCMzA0Y1dr?oc=5": {},
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ29seVJxYUE0TTNFVE00NkNWRTNLMjNzUENvbmlMZVhoWnZhc3NYaU5LT2F6QTJiRXg2V3VNeVg0M2Q5N2VBbjR5bDlPN2RSQ1Jjb3lLOGF0V3A4bDhHTUdrMzZBU1VEX2Q2V1lzR2VmTU0xRWUtbU5yUVR4Zl9fUDZzYklPckxIendvcTgwTXFVT1VlcXFjM0RfWWFBaFUwelZ0aHJDMl9KNVpBOURMQjF2NXdqMkJGYW91NXVfZ2otRnVZSV92LWlR?oc=5": {},
@@ -729,17 +776,12 @@
   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros": {},
   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros": {},
   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados": {},
-  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa": {},
-  "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3": {},
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTWRKVFRtVFloaFRUTEFCTHZpSHVwRDlJZXhwOGUxbUMyakZuQ1c5T25sNkNvR0ktclBwNVRaSDdCbmJnMU15SmZzdlJ0bW5IblZtUWY4MVlDTG9oYjVaeVRVRmo2c1pzdG1DdkdJMnZid3hLTWlSVnptcTQwTHczaGxRclNlM1R6SDV0TXNwMmNWOHh2ZjFFVUlLcnpHWjg3MG14RlVVN1Q4NU9LQU52MlA2bFhEYWw3ZDgwaGpFSVJUSmNQSkM5bElNMmF2YURnLXBaSFhjai1TU0E?oc=5": {},
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0pTTjl3bVM2YW5EcktxRnU1cjJkSGY5QS0zdzFfYnJMaVdQMmstWnE2aU5RTzZPWmVhYW5IUXBRNjBCaGN4Z25FVnNWMTFMS1d2RURySDJFMnhJRU5DZVJrZFk1ZHFRRWZicjBNRWI2UkU0dEVwUlBUcUlSWXlPck5ZdHRIRkRkeVpZcTRveGZpQU9uUm5oNnFuTmprSi1ncWdFcTA0cmxmWmoyQ2Jxb3pteG1Zc2ptLTFXc1FGUUVtNUR6?oc=5": {},
   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOck1VTnlBWmdKZmhjYlZFYmZKNWVOaHU1eUt6T1RaRmJwU2VmR2dkTmFmMUZicDYwZ1BKcF9FQkVkWTRuT3FFak53TkIxa2NmaWtyRF8wY1lrYndXODQ1NG8wRnUxSE9BbXRxbWJQU2x6QnBZZDlFclhGWWpKU0VxVGs4Ung0SEM0dzlkS2ZMSC02LUR6eDVMaTRQbVB6eDlCYzhKVHktZHdzY0tUV3J4ZG40Xzd6TUsxbDdxVU43Y1htVTEzTHRIRFM3NS1EQnp6NThfME45VTJXQ2dFczhCdENXTGVfSWvSAfYBQVVfeXFMTy1EVTdhZDhhX2UxbzdEdF9CcjQxVXdhWHd5aHNMYm04ZUZhZm9lb3Z2a2VIM1JkSTV2ek9aOXdybVYzTXpEN2NOZFN5Rnlkd19MMUlJLWFmSE1SZno5VWEzN3FvT3VPUDRadUpZRVhfZzBwZlJqNFlMdW9nMVVWc1h3SFM3QVRWSG1pcnB2RGxtUHJCTlhueVNQNkNmeEUzMUpoS1hSWXEwNXI0Ul9NZFY0TWNBTjlDMW9RcnA0S3ZaZHZfeTc5bThBamVsVElXRXBaanUzNmxrRHp6MnpYcjlvdF90WWlhRTFMTm1CWTNyZlV3c2xB?oc=5": {},
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxONzJadm5jaDJHZTFkMzQ5MkxrX09xMkwtNk9rSTl4VTBqalJGUVJLOWNhNUlodDVBdFgzUVVwSkZwVkIwcm5TN25SNzNOTm1JcnIxSHRoMlA2dV91dm9kTVBmb3lGTVZKOF9yUU1vQlMyQ1RQTW1Ya0lHT3ZvZVhfRHpLdkZ5NjhrM0d4Y1Nfazc2c1hMUEhFNTNPd3BKX0tuclF3NGUtSWdEQmZpUkJzWmQ4YTY?oc=5": {},
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IV1JBVC1jZHl4UUdYOEtoNHVVbHZxSmZoWEJZaTdMVk92QnA5TkIxbmQxZzBJay0tR2lqcExwSURoMDV1SWRtTURUZ2pRTWxTWGdRbVRDcG45N0I3Q3JUZlhjd9IBaEFVX3lxTE9uNE1HbDQ1SEl2Q2RHc0NBcFpfX2oyZ1BnWEhqWWFJR3FuQnVlbUJ4YUFQcTBBekJRbFdVUlh6V1lIZktvMjBfb2o3Vl80eURRU2NWdXR4UUlyd2hwRU5ERGpOdjBjeUwt?oc=5": {},
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNjFWZFNJQmNxRkNrQi05NDZkWXo0Q3FqTFhkSEE1b0Y5VXlUNDFtU1A4MUhOaWNsc3BSVlFfdFA5VzVwU0JRWUhteC1Pb1hwclIwU1lFcHdYSkZSaGFIZXlXUWxVNFl0MGNENU0xejhRb3k2TGktMk1UdWxxOTh0SGpocjBrc1NCTndTb1pqVFFrOVFpd2JlWWdPZmdKc05Ha291MWVSRkl5YzNGS2M3ZWdKU3BBT1BtVl9jRTI0RUxPVHJLZVJFenpwbmd5M0luVU9pVVdkQ2kxaGFIYmc5cnpLaw?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVWNEZEFaR0FWaWhOREFQMGYzNzNFVjI2UHFWcXMyTUU4bTdIQ1FnbXQya3gySENLeS1nT2k1aUdzRG0tdVlVQkRyTWhDTzQyaDhXcUVNVENTbW1uSTdIRDVWdzdUclJIX0lXbHkxREtwYnVRSDZFdXdMNDE4SkFBdDBVeTNxY3BVQVJZU0gxT2RBNk95THoxSWNnR2RsVF9yZ0lmcHV0ZnVNbHd2WDdtUzFPOHpFWm5MaTFGMVdxSWtEc3EyVmFaVE82MVlZMWM2WEE?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BaTJ2MjF5Q1B0TWg3TGJ1b05oUXZZa3N5LUVRMEJpem5iN3RyTlBWT2JZUVdIaFFsMTV3LWV1RHJja3FkeWpPZHp5NllPaDU4RnJjX3ExbGlNZkJuWWVuZzlB?oc=5": {},
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHY3X2wwMHlHQ1NoN1VHLTRrNGxUWE1pUkJGTUpNUHJTcURza1VXLXg3VXNNclpvMEpCd0hCUDRLNEUzal9kbElUdGtINUE2d0p0QkQ3QW5vOFF6Mmp3T2VLNE00LUNfLUZkMkRFalZuWjQwRjdiOVFhSllNYUVXUDJueFdjUzVwRGdZTUxTRTFZS01UWjd2cndVeGdydTVrazM1bA?oc=5": {},
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MTjVPYzkzRWl3X0dVZlN0SkFEemJ6cGE0bFpCUy1GUFpaYnNQaU1wNHROcEQ1WUJhMVN0cV91N0JuZXl6LWpPNXN4WGFtRHkwOVpoWDB3enQzWDZBYXhxQjBOcVZSX3Z6SGZQUWhRd0tQanVDSll3?oc=5": {},
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9Dam9WM3Y4S1llWk52THBubExha0hudE02UFJtT3BzaXNlaHNueE1QZ2p3V2tUOWFPajROVzNfTm8yZ1BodWF4WFIxSzRaWm4za3Nma3N0MEdQNS04dVBPVWJzVlBCWlMtck9KNkozOXlpNXcyX0xrMGRqc0p5OVEtdEYtcUYwdUJlSDYzNjdZUXFUalN4UUxlTG5SVjBHWTFQclB5Z3RkQVNFb3FFYXUtd0dLVy0zWV9CXzlUdw?oc=5": {},
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0RRckRHcVkzUGpNZzRpcURJaUlya2U2VTBmS00xcGJhYThIcjZyYjJyQ25KNi1xZ2JDT2NnclhHZ2FJZmlTSkdvUXdlbmVicy1CTTRCSXZaLXZYTkFsb24tSlVDWmN4LVp1bGZXWmNXQUtUR3FyaHN4YTRqMlJ0NVI0LTNDenNoeldOV21VMWZnZGt5YzdhbEstWk5UTzBzNHpmTkQ4eU9FYktXSGh2R0IyTm9JRGc?oc=5": {},
@@ -748,7 +790,6 @@
   "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state": {},
   "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit": {},
   "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability": {},
-  "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro": {},
   "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways": {},
   "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued": {},
   "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana": {},
@@ -757,7 +798,6 @@
   "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination": {},
   "https://www.npr.org/2026/12/15/nx-s1-6078287/new-york-city-subway-attack-arraignment": {},
   "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments": {},
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2VFbUphcTBFUXhnV1paLU1QMjVIT0UxRWgwUG8td1ZwY0JELUZTbjBXZnJwQ3BUaTQ3aURGdG82OU5nWDlwVWlmVE5Rd0NDbWpEX0wtUk1oZ0kyN1V1MXpDZXRTTEpqdElFZ1BJV016STZrYkNXblhlcExhTlI5RXpOZ0pFRW9ZY1Ywb2tCNVdFUnZxd1d0cjByUmdQZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0RvQjk0SlFPT3dzaGZ6VHhfYlI4UVY5b3YteFl2UXlmbVJ6ZXBDSzFHOFdUYm80U3ZFZ1E1dWJJRjljdVFPb3lwWkxNN0dueV93cmhfLVV3NEw1UWFCX2hWdWR5aGUzRjlDUnNJNWI5X3p2bU03Z3F0V1JsMURlMXd6M1FnWGxYd3BTSy0xaDB5U3AxTlhLT01VbWVuVEZC?oc=5": {},
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1BEdUVlejNxWjdWUDd3ZGFFRnh5Tjl2emh1V0ZBckdRUXhqZkFheUw2cTdYZEoxY1JDSVJINjF1QWZHUDVVWTctM3l0WFlpekZZeDF4VlkybXdaQ1ZpNkhNM1NPby11YWQ4eTl0WVRrNGF5MUFKM0dNMTVZS2VfTg?oc=5": {},
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXTWdkSmlzUGY0R0NfS1BCS0ViM3RhSzEyZnZzZmdFa1RLUXV5a21qV253cnloWkdZV1FCWks0bGUzN0xRWDd2Y0lGX18zQ2dpOElZV0NuOS1JSGhNMDVja0ROa2dTZw?oc=5": {},
@@ -778,12 +818,10 @@
       "article": "Available information: Morocco boosts its defence capabilities with US military technology Atalayar"
     }
   },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOG5MSWFUZ1lxRUhpTEo3VnBlMkZuQjlabS1ROGhaU2lkd29pTFJuY2pobjh0UmdsOXRmczR3bUxDaUx6cktZRmREaW9PLS1SVTJ2SFBGbkJ1QjAza3pEc1drdmZXUmxsdHE1NGlaMmZYcHpISjFUZDE4QWI4ekxlUnNxTzBpeUtqWVJ6SDdDNzZUVWVLTXgwZ3hVMGF3d21XNWtYcUZvY1VDZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KaDRPUjJuT0ZZR2JlMEtJdzFmMFhMemR3eldGdkRfR2FqUkhuT0htV09wbVlWNmFzNGRXRXlfOEJ5d1VBbGZKYjJLUVd0SUZBX0hCMmtKRVVMN2h1djRhS1E1N0VXdE9PQWJMWnluNDBmWEZQOExWTzRB?oc=5": {},
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1SRWN4alBNbWVmYzlaWElGQkdKTENJNEktV2ZsLWJYRGw0OTFFdkxQRmRnTkoxcmYxM0NqZ082S19kR0p0NUxzVHM3MHktdm52b2lJUjFTU2FBSE56WDNlRjl2VUhiNHNlMVlXNWpyYWNPQQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDV6cFI5THVTRXd1SE9aNV9BeDA2X2lwcWJoQkRnVFZiQUR4VTNIMkIxWkUyYld2OFdGc0FsME9hYzFxaHdsbWs4NEh6clh2d19WeGs3Y0hRVHRIU2Roa21Va1I2ZzNOZFM5NmFQYzJLMlpfTTdDdnZhWkE0VGJUV1gwWjhha0ZTNTQ1U216VUdOY08zZEtMcjZ1S3FzdGFWRlV5a2czcXAzUQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelRudEFuN1J4TXVuSmpJNldpQ283dG14Y25xRkJzQl92Ynk0dFB2LXRsZmRjUmZPY1Y5U1NUV3hTa3pLVkpCYUJORk9XV2lJODZiVWlTcXlaeGZwMDFjOTRHbUNsRTd3NjZYSFQ3ZGtPb3hHd09hejZ3QjZmWDNSZFNzaHkzelg5?oc=5": {},
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnhFOXdpLUUtSmoyeHdkUTBDWkhIWGlSckM5MlA0bFBMV2lLeE45UWpJRC0yOWZGWVk5S1hEUmhfczM1Vmh4RmJKRUpLaFotYnZuMTdnRGJzeXFsd18yRlpfeGNNNHhGb3lEN0tGU2ttSWsyaElkY2taN2JnSnYtRDhMcFVFR093ck1uNTAwdGFEb29fZzJHYnhHYnM?oc=5": {},
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5": {},
   "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece": {},
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE95SUZhNGJqUDFwTUM0RHRrZENVRmd5N242Tk5DRnR3UnVWOUlNNndHSHNzQjFhVzJxN1poR1l4QmJ4Q0dFbFhiR2V4Z01fYWY3VVI2V2VhMURWWkxHajNES0JJdkdTSW1samEzQ2loRmJrdkk?oc=5": {},
@@ -810,7 +848,6 @@
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNC1ybWxwQUszUUlJOU1Hd3dOblpwU082NXlPTkt5ZERMdDlJRzBmSGo1eXNhYVBIM0x6NTgxdjZiTENseDhVN24tT1FnVGxZTG1ScS1EcTFkX2VQekNlbmlQTzZWX3hVTVE4c2xPU3FSbXFCTDNZVk5wWFFfdDJ2aDhNeGVPeUoteWg3dU9sby1odjNna0lmLVhn0gGgAUFVX3lxTE5nREZfb1VDUnNJaDItZ2FpaW9lLWRrckVSbld0M3g3NnY2VU5pNF9MdkhaZUlNQU5QZ1lSR0thQkpGNmNzb0djUndiWmpSTVUxdEpNZHlCajMxYnZmSGR3T3ZTTVo3bUh5ZDNPRUR0WDFjd1hMdjh3N2RMa3g5aEs0ZE9FbjdadTlWVzFTSDB1M1Ftb1lnMVZtN0VMUWRWSkM?oc=5": {},
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYRXNvbHI2MExWcnVxcXRGTVpWXzZhbDR0MV9GY0ZQdDBFUGF6bHRKcmdZTk42SFJuWjYxQmNYYTRVMVNrWnR6YU1KVFNla1JCSlkzZ0dSU0k1azR2WThLb2htb1U?oc=5": {},
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5": {},
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0lvRm0tcHNMQTMwSW9zUGM2OWVfTlk0akFzVy1RNGc5SnhXLU5GQVJwejlKYzFVRlczUnRKclJobHp4b0VNOUFlckpWd2taYWNpZlJ4QWhZUi1QMjRmS2huQlE2cGR0d3BGSVQzMkJBVEQxbDlvQmtXM3U3SHZDRDBRMkhSVUNGQWFPTzVza1RBbDdrRFBycnFnYWlnUGtpdkU2NVBCSWRBenQzUUh2M2VrMHhDZ3AzMy1tTmpYdkN1RXpwd0RfcjY4NkZDZw?oc=5": {},
   "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss": {},
@@ -823,9 +860,6 @@
   "https://www.bbc.co.uk/sounds/play/p0pt687w?at_medium=RSS&at_campaign=rss": {},
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHhxNVNhaWxDRzFxek5RUEotYlJ2ZFhOQlJLclNQRFFrVlRESXNZLUN5Z2twcTgwelAzOHE1MUUtYy1Sekkwbk51cEs0ZW54czhFajdQeV96cGtGX2xHUVlpLTFPNzJoNEtSS3BpYVU2c1gyZkNUT1VrM0xhN0pxd1ZENEJVbXZEbnV0dlBuUUtEUVZhcm8yMExrSEY1ZS16ck5CbEN2X083NTBqNnFnOEJ5aGZucXBjeWF0OGlmNzZjY01BTV80N09PNjA5ZDhSR2xOa1oyX1VRV1dwSGc?oc=5": {},
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkNlZEZtX1dKWVFsRUt5MzlUbzNkdTBkWlU5blZ2M0J2Mmpqa2NUNDFIb0xKSlFXRU1vMDlGMzQ2R3dMel9DZEk2WTBxSkU3NEExOE5PYXNtcFQ1ODVRdm9Da1lJSFVPQjJVTTk1dVNvdWZpRUdXT1NkNDhVTHo0LUVoVjktTk4xakdUemtmY3BBdG9kRUphOXVqWUQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaHRic3ROSDE1VTVYVUpXd29iOGRXUFVsaDBhaTVCOXd2UVFlQVZHR2xXMGdCSnNYQkRkNlhaZnUyNkRrdEFqNE9sWjFNVUtmTzRUd3VnZkh6OWozaGxmQ0ZXb205ZFZmTGtFZk10eUFxOTA2d3habjZIak9nNEgzd3NjTE5TWmJZVE1HM0tkcjl6TXFrSmh6ekdGQkRwdDY4ZnF2OVRLZFM2MUdKV21DVjQ5ZVp4QjNBelpDc2pWSVgzNjFwdWNJV2VjNUVBZFRyS1RPQTRwT19lU3BiMDVLdlVCTVVxWmFqaDU1NW9QWVlyZWVPY3Bj?oc=5": {},
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVZPaG4ta2Yyd1BQbzF6NDBvT3g3RjNwTHJ4MmEyMkNuclpvWG1HelpJS25zUFI1eExHUTBoSE9mMGN0dmhIdU5ZNlFpVG16WEZfdGlDYTl4RmpUMjQtR2M1b0tUcFRHa0l6Y2pmZzNKZ1NqTDlzTnZHYkltVU1IVk1kanhGRm1XTDVMbDlKNk82VGPSAZMBQVVfeXFMTV9EZF9LTC1mVFlucllqbWNGMy1zQ1laeXh3a2IwUldrZEx6a0x0NnNVdnJLWjVTYXQ4RU9xNE90Z29BWmZVVHNsREdaTmd4aTdRS0NkWXFWdUF0MDR6aWJsMG5EZzUwUzd6ZmxlUklWek9FUjRSeDhMS3I5d1pnNC1lQmN4RFFpYUxYWjNsN1RVYzlZ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeEs1M0dwZVBBd2tneDFnSEhNSng4VWI1ZW5qSHBXNFJubUZyTE9jN0FsclFDdDdpNE03SlRfbDJncDV5UmNFQmNLQmI0d3N4c1Q0M0dUMElQeVVkLXJtLWdXMFFpaXhCZzZVTi1BQTFMT2I0QlFpdzdxZ1g5cmoteFdYdk5wWXkzamV3RXVKaFA3OTdrTUNPQnhoMk1IX0p6WVU1RzI4bGhVTHdRRDZpRjhaWDFTLWVRdGt5aEpLak1YMWFzY1lTQWo1Y01SeHhhOFpPYWZEb0V6dw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmY5blZfMlo1WmJFWkR0WWluMVZPZm5yRVFka1JvWHlyMHRTeU5fUE5aQl9tSmkzTXd6RDU5SEZYUzAyWjNRYUxuVzVNTGxNZHZfXzVsRFlHUy1DSG1iZU8zTzY5dUIwbFJjRk9NaG1DRUxMVVNiNUxOa2hvQWg2MFpCLTAtQl9kTFFJODVNZFR6eWJPMnhrVllwZlVLWEd2UEdmMlhrcFlfcHYzVGtvUDFDTTUtMlJUMzhWRWN6MW01X1dhanBSaXpoT2c5RWJPU2c?oc=5": {},
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWm5YY3VtcXpUeFptWUVFdkFUWXNDbGlSSDc1Zl9wNEFuRVdTLWFrdE5iczJEdWdXNXU1VC1Xc2I5Z1U4aFY2MWg2bjJCc0c2cDJpRjJnOTQ4dXA4Y3VzUnJwRjFtTFJQWGM4R1hTMmlLd0ZnaExYQVRRWHBfcHJmendyUEJpXzNFODZwemQ2ZzRGN25QbkI1YXdxc0FzVG5ZdEVV?oc=5": {},
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUm5vMk9oZ2Z2VmV5OS1KRGxHY1kxbDU0Wk5RVURSX1FOenZKV3Rjb1FhTndPdnZaN3RlcnZqRmRQaGxoUmlPMldHM1BJdGpFMENNVzlFRFc2NGVHSzB6VmFtdUdmSXl3dl9NNXNlYkhDWXR1Q28xcWZ5ODhLbVp0N20zTGVfM1BvY0VDYmVlTjNZZw?oc=5": {},
@@ -834,13 +868,6 @@
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVRGXzdzRmxXX0s1bDZPSkE5UUhmMGc1ZnBjNTlLdXB1X0lrbFI0d2FkbXJMQ0lIZWMyRE1BVzh1eHZYVHNndnFYZEgxRWRBYUEyT291THpPMWRWUUNmUmdLVmpNMXdZcWxUQTlROWhjSEFZVS16c1RCTVF1VE1RSDJmcV9nUlpNckxzb1NsWG5hOHVMZ0Y3bWJiVlBrUjRJUFh4TnlQRW9pdWRHaldIMG5hMUhlNDdObE9Pb193akJIcUJWU2o1bkFIZUg?oc=5": {},
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlhsTER3Zk95bVBETVIzNjNMem1JbEdGSkk1eUNUT3FoZVlVNmR1czE4WTZOXzVCdXowR2dWZHJJMlBISkk0YS1fbVJXNl9QakUyNzNCQ0Q4cEVPY2J1Rjg1d3p6NjRCenliRjgwcTEwaHJfZmRNWG9ZSkt1YThLVS1Cenc5bUtMN3NNdTZ1VQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZCX3ZVbGFSUEpMcGRNS0RLWXNMaGdzWXdQOE9hQ3FCWk1UdDh5aGFiRm5WNmpFNGFjQXdlWkIwU1MzOWU3eVplRjJRLWxqLVVfYkZneDJFcGlmUzhfTEhJQWNRZndDb2xYQURFVldiaTNVMm1mN0tsd0hQOWNwY3pybXpjYjdSdDI4dmd4dW0?oc=5": {},
-  "https://globalnews.ca/news/12194100/kelownas-top-cop-replaced/": {},
-  "https://globalnews.ca/news/12194217/bjorck-scores-shootout-winner-skinner-stands-tall-in-net-as-winnipeg-jets-edge-blues-2-1/": {},
-  "https://globalnews.ca/news/12194270/laguardia-controllers-fired-air-canada-crash/": {},
-  "https://globalnews.ca/news/12193298/enmax-surprised-by-74m-city-of-calgary-contract-for-billing-services/": {},
-  "https://globalnews.ca/news/12194077/icemakers-film-explores-challenges-of-making-outdoor-rinks-in-time-of-changing-climate/": {},
-  "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/": {},
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnRPYlRDVFJhVGdBeGJhbW5CRE1zZjN5bkRtN3NXMzlYWkQ1VmpPTm1oU3ozU25iQ2FGSWhoblFrQndxM3RWQzhUNnNVdFJ2RnZDUmhCYk1hNDA0eElWbkRPWnpDN0kyamNDa29RalVKUmd0M3lLbHBDUjNtTE1ZS01XXy1NcE5Jb0dOZA?oc=5": {},
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdU5jbGNfNEFCcEFXNTJIZWF3MGowNGI0UEx5UHA0WEJjZFZZMHB0RmxkR1Qza09NQ2d6UC1WS3ozZ1RQZ0JpaFZFUDhkNzFKcXRNQXJ1X0FRcGk1Z1FMR2hwZmtvRlkwRHZCWEpydFE5MGFveE03R2VWWDNnUk1acnNld3FWRDh5Mm9ZWE5MWlBRNTRpeVFtUWp3c1NsTGF1RkF2V3dGclFLR0xaN29mOXgxUVJPdw?oc=5": {},
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ1hXa0gzUDlfN1JSQk9jMGR4Y1V0UHZUVFpITVNzNkI4QmszRkJvUFNxM2NtU1Z4bEdXR3NxSXNPTnBwSWN1QmJGWW5fYVZQRzVXSGhia1BSVy05dWVsdzQ5X3cyaEVKeGg3R0llYTV0VE50Q1BoLTNXdkRueEFDQ0duTGFXSkxyeUhyMmFxVHhZVkppSzhacHZ5MGN0NHNZVWxxWUNHS3VYVWxDUkZLLWpOR1U5UzBPV0Fvd0dBOHdEZUtWYkIwa0tENThGWmU4?oc=5": {},
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEJObzBia1FQRUFPeVVjdkdMbjRJZmY5Z3RxcWh6UzJ4ZWJUajNmUFEyZEhfZVpnTGlsckQyOWhQQXd2U1VXVFh1c1g4MmFkbW5Ua1I0d2lTZ0c4WTJPWHFpc2d4dHlrNWpFWlZYVFRqcDY4dU5tTXhRbzFJdEVzZm1FVzNneGtPTTBvZA?oc=5": {},
@@ -874,7 +901,6 @@
   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html": {},
   "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html": {},
   "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html": {},
-  "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html": {},
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWVxWjNKbmM0LVAtYjJCY2RPV2tLajRram1TekU2VGhSdjJMdmw3SVFGcE9WNTNmNWE5VnBsMWVuNEVpMHRZdEZvUl9KRS1OSFRWa0VkcWZjdW5KaEkwRk9mTEV6RE10SllkaThnWTByYXBYWjJlaGdwX0h5d2NCb2hwWjREdGRnMkRnR090NFZzRVVmTzBHeTloWE5tNVdIQkVoWUFLNDh1UVpjeUU4ag?oc=5": {},
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTllWNXlleHlQa3Z1TUxqOWhYak8zclpVWjl5S3B1MWg5NVRzTk5yQkxLblQ0ZmpiQWhYZGJJM18tQjctRkh6QXVmOEVUNU5nekdZcDRKZDE4cmQtYWF3U3p0OGRiSXVxQnNsZGJwRUdIVHo3OXZfYWRkTlg3WkEwTGFRZ2F3Z9IBhgFBVV95cUxQcFBBYVotYlFyVWdqeVBtVm9DSHlTMy1EVHRqWkd6TmItU2d5NlpfYnM0OWxJcUNtMndhdndld1JVc3ZrTVBZVTR0X2otRW9DazhRb2dWVWZ6NkRydEFob0dQb0poZW1nQktkMjIwYWRRYS1DTzQxS1hMVElqZ1dQemxJaGNIZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBma3c2YmJZNnEwdVlxRmRjS1VIeGVDNjR0TG1SQWppOHhqejd6WS1zRjE1U3drREtFT3ZFRUNMM0JUbHRfeUgwM05MbkZ0dFAzX2hPaHVvQkZCZ3BVdVlxQ0liMXNZZmxxSGFOOFZpR2FhdV92RUh3?oc=5": {},
@@ -900,9 +926,6 @@
   "https://www.france24.com/fr/vid%C3%A9o/20261214-france-s%C3%A9bastien-lecornu-face-%C3%A0-quatre-motions-de-censures-d%C3%A9pos%C3%A9es-par-la-gauche": {},
   "https://www.france24.com/fr/vid%C3%A9o/20261214-france-apr%C3%A8s-126-ans-d-existence-la-ratp-met-fin-au-ticket-de-m%C3%A9tro-en-carton": {},
   "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne": {},
-  "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi": {},
-  "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard": {},
-  "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi": {},
   "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRHdNWFpYOURWZ3NzOUtVeUxaV3hwX3lTd3NzazR0UHcyZ0dVM2plUmVKSWNOTS01TUZUbl8yRHVyWWI1ZkpyUHh1bWhxSi02bVBtbVpRc2kxX3JnaFlpOGJkc3NxTHZ2anNERHpkd1JvVFZpb0tKQ2NvRWJWMXQ0SnZReGZLMHdqSEpJN3VEQXM3dzJPakhONjhXQk1nTVNaMllJQTliUjgxMmdqTkxBUlZqTFdRLWVOdF9hTE1aem8wVXo5NjlScG91alNkOEw0TWZTUncxeXJ3RW1HTUg1QXQ0Ym1LbFN3d19Pb0RWQmFOVGxncnVjZldZU0stT3pnbG4tUktlUlJuX1BOb2hjcg?oc=5": {},
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQeUZFSlZpcHFHSlNPSnBaOFZHMHlDdGs4SXRHb20ybzRzTTBobHZicGRGc2EtZTVick9WUDBtUFRsRm94YTNGeUNNNzFHMDJ1bGh1Q0V3SWI5Q2NJNlZscDlmWFRWN0V5UURXWF9nRTBqa0hERDVYUFZBN0ZSSTRwWGFJVFJ6NTNEWksxMUJuZ1lKQWVlTXFQb0hJb1kxbXE1RlZWeVhJdHRRYXN6bTR1SGx5dzJMZ19WbUlOcHlXV3FCT0VLVDVKUDlLYkxmZF80aFBJNXBIQmRseTZtbGZWNWVQTGpMdFRwdlExbUpqYTl2RDhkRW1FbzdtMDVjRjk2T1UxQWF6VC1jYm1sX2xPLUhST1lQSU9taVFoWmZ3RENQak01U05NcjRlWXp1TmtUT0xZZS1BOU0?oc=5": {},
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSkQxR3FENmFZOHYxVElfa2x6a3ltM0R5Nml1TDZmZHRWendEZ3dPTzdJSV9Nd0s4MFY5Wl9jWjNnN05heHZOSFJpbmNxYW95MkxGTVJmSEdIUXo1MmRYTGR5YU45RU0xMmtnZUoyNGN0Z0t4YWV2MndhNzQ5aDlMeEFXQm9xd2kwWXcwVVdGLVZWM3M0T2FIZWVhT0V5NWJ5QlpacTNoTDgxdjFzYWFQQVd0MVJ3bEhwbENTTXljZElkUHh3TFNyb01LdEhTX09XSmE5YXdmcFZ1SFdsQzQ2S0tYel9ZQ0N4ZXRlNQ?oc=5": {},
@@ -947,7 +970,6 @@
   "https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390": {},
   "https://www.abc.net.au/news/2026-12-16/super-funds-marketing-spend/107507360": {},
   "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856": {},
-  "https://www.abc.net.au/news/2026-12-16/qld-paedophile-sterling-free-released/107508064": {},
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JaFdtUDdNYXk2OGUxZ3JSdGxOZndmOUZYZ05GLVY2TjlnelJ6RHpQZmc3VVVneDNBZUZMUXdaWDZNMnIxa1lTWmdTb05BeWhtOE1rS0hKVmlueVNRSWloT1JnRTF5REhr?oc=5": {},
   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnZ6eUhwX0gwUG5waUxPY1JqdnFJSUp4aC0wamotZWZLVUpBSm5fOEQ0RjFRb0RBU0NibW9fUEZfUnFZS2c3cjBuWnVuSlFvdERBUHB5OExMcW82NW96M05ZeU5GRlJYRTRXQnQ2c2hFUEpLd0dzcnBZU0F2bXdxcktEZElMRDQ1dUV3ZHk2NktwMDdrSEkxVENhS0xROTNrUjVqOERGYVpWc05iQzk5c29iblFDS1FHY1dMZ2U4XzRtYlRyRElxbWI5YTJpU3dIWmswVGNaRzBjWU51YVp3MHBTbGxycG5KRHUwcA?oc=5": {},
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzBYZElxMzBUajhKLVhndWRYYmJRN0VscUxvS0x3Y1lXV1RzbmdkVkNUa3BlM0hFaW1zVDItek1CWkRRZVN4MkxGaVRXR3haZHNNTTJTMjRRVXZNb1g0YlNQSkdhOGhmVFBWcm44aHp0XzljODIyekxvTFUwcXgwdURuVmFPWWJrekJmcXJLWmtNVEdDNFZlZUVXYnBjY1pBV1VUWm9UVzB2VWRqdnhsNTJRRFQ?oc=5": {},
@@ -983,18 +1005,13 @@
   "https://www.japantimes.co.jp/commentary/2026/12/16/world/china-shock-30/": {},
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84M2NfeG1YQlVPdWVnWE94Ty0xdlo0Ukx0NGRzSkoxcDRuVzBkVURzX0tYQllOZTdJRXRod1Z3S0tEdTlreHVMMHZuOHc0ZDVRRFg0dw?oc=5": {},
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sdmYyNHZ3NzVjWU8weW1OSGpJZVVaNmowVDhxRTIxTHE0Q3pUaHJzcmZXdDQ3c1NQYXh5SGU4NERWSFJlQjJyZ05nZ3pXck9rRzlwVzdhcGZ1YXYzLWpNSVdENlNpV0ZyLTVEVEpyOEpEQkxGZmtwVUVfZjU1dw?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41VEpFb2M4aVFhTWtaTUNZS0NrTjdKZmFUa25pd3JPMWRJQXRGOFR0blZYdlZWWUU1MFVnUnRHaldJOTZjZUVWbXVWZE0tUnBYdi1samo2bmVNSHliWnlLbTVR?oc=5": {},
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GTHFxa0F5elpqdEpNNGt4NHo5S0R1UUdSWnhiekNMWXc3UnJyekwwNTJNMC1CTkVzdEhQaVZ1T3RMTVpaQk1rLUk0cU9RaDd4cnR6QkllZw?oc=5": {},
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZdVBmX3hYNWFOR0E1RVZrNVVUSHlCSXduOEF1Q3VTYjY5UU02bTZTRUtjQmpnSENveDhVc1VSSFpGZUhKQjBfTjFZRU1xbHc2UmNyWXpKN0hCR0hPMXEtVUcyd2dDb0dWZ2c?oc=5": {},
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fY21YRWJxQ19NSF9Tb1ZPcGNPRnhra2tWZ3FKd0FrVHhsNjBMb3JlQVdhNnBROW5DV2NVYTlYVlFfSzZSYUFQTkFtNjZrM25ybV94bEVQUW8?oc=5": {},
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGxOel9KbTROWDljTElKTjdIUFBKcG5saEpIbE5xNk9vQnEwbm92eS1aODd6bUVYRUpxN19yWW9oVnIyMWlYVW50MUxqYm5wX3Jwci1hbHU4Rjk3ZlZNT2hIS2ticmQyWjkzQTN4OS1wb0lHcVJiemtVbWJaQXk1YVp0QjY2MHNfNnMyamtJaVlBTWpF?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUTkR5RWhrTW9UZlJlaUo5M2pxR21BUWpETmhLR3VOWGZhRmNkQ3ZBaVUwTzI4RnZjNVdaMnhzQTRqOGhYbVZYTVY1QUZKZm5CY0h2MTdMVnF0QWE4aGU4?oc=5": {},
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nanBfVkxIbml3U1RkVzZfejR2RDZlRW4zb0s1bUNKcTRodmZnUmdaa2lpVWlfZ2JPQUphTmRVa0tfamNwNUd6RzBObFRnUjRpcEhVaWtVQVAyQ3BGODVYNEpjNjVOTXZRcmc?oc=5": {},
   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzRlg4STZObUdGVUhEUUc0S3I1YkQwNXA3Qms0by13SWQ5bGdIOFBwTHVwZEJDcFVVUUlLRnRuVExtX2Y2X2xHUw?oc=5": {},
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE11MDVSMFRKVS1zd0txekpUdG5XdXpwQ0t6NXFLZ2RNTFVNbmlFVXVyM0JyMF9KQW9oblJXdlljTTN0WDJkSGN2dGlRSE81ZEZOSEtKWE1SNWtlc3QzNV9JUVdHU0U5NHJ6RFpGSmJiOHZTTklfN0pheW9yZlRXTGs?oc=5": {},
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PUTdwWGRRaUZBY2NobV9Ra2x4UnBhZ1FOakVoY2Rlbkk1N1NvcHo3RTJQUUdLenNRR3EzTlJoSkZJRVFmX2JfNmFoWnpmOUVxQmJUby12MHluTWJUY2dtaWtWd0ExTnNLUXZ2M2kxSQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZcmtOMjRzSmNMZjA1MlFxYWp0SnFaS1hYbXBTMmRSb2xKZHdOV0trSjlzTmxhMzhYNVI5R0IwVnJSN0pBZi00NnFHUXBVYzNfeDAyU1piYVNNc09INGxRTDZacWJrTC1BRHVBSQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HdXZnVjRsanJZUEV0RHE1aUlZWUhwRjExYnc0aXBSVWI2UjBUTGUtY3hXVGlJMFZIX0FXei1oZWFCVGQwWFhkSlZzSERwZm9pNldJMw?oc=5": {},
   "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss": {},
   "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss": {},
@@ -1009,13 +1026,6 @@
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT2E1UThJSWtHTzY1SHhRemVDS25UVC1jcTRkYXpuSWd3VGltUzFkNmpEbVljZ2EzWFpWMUwwaV84dzZaS0Q0b21FcTA4WHVXeFVOSGJVMWZKSGotNWNSWFM3NEY5a3BiWVFtSGdDbkFBSlFEdFlFd3pWcmlZSkRqaURsV1c4NW04alBaR1lWeWllNURSdFEwR05VYWljR2tCVHJWeHp2YWdkMnRzT3hfd0ZR?oc=5": {},
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRU1nd1Z6bnM5dDZzUkctMElqQ1VyMUJMbmhKdHAybFRCN0p5NzJqM3BwWjBoU05WTm5SWl9pMUFQdXpMQ1ZJNG1zWUpoQ0o1OVI4NloxMDVjV080TDJNWW02RFlmQ2Y5c1MtdE9YMGRBRk92VzNUS2dld1RMOWlNT2pnRG9zYTlnbWlOS0FsUUN1TkdLWXU4ZE9SM3JHS1NEYVlCOF9fRGtmNDlycnNEMlBfWFphNm96ZFQwTC1FVGR0NFA4SmRyR1lpQQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbFY3aXYyYmdXbnRPU2IyeUZaTUdKQXczVDdfNWs4ajZ0R0dCM2hMSGJuY1NBOGh5UDBGVGkwcVZrbmo1c09XNFZUeVczNk5CSmJFWGgxbGtaQWNhN3RMclRKcFNrTHRoamRkME5KTVdmQmg5ZU5Rd3FPUTlnWE8zakliRmRhZlNoeG5JODhaZ1BFV1hjV1ItQ2QwR2RiVndPS09kQWhRWG5YV3lxYzgzZkgxWWlvZjUxNGRHbmZpVXZSMlJWcTg1UVdXN3pHUWdwbHREcV9wTUdYVkNSV0NPck00Vk1ZT1AwRlF3MGxuNnpzMmZudU1QdHFVZ2MxSkN2NGpEbG0yVkxrdEg0cnlMeGg1R1A0RllfbU0zdGhqOA?oc=5": {},
-  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVGY4NEotUHlmT2Joc3lyN1RockNidE1CN0pEdXF4M1pQNXJwdFRXQW9BVno1TXdiN2x6R2NhdnB5QVRPM2RUZFNlOHNkQW1jWTlYTE5Md2FCNThtY1JsQ3VENTV4YTJtLXo0dElVVkljS0xVVjFuVi12S3kzd3B0eElYVExIWUpiT211R3BOb2NzM3RIZU1hMXoycmVDU2tvcUJHRTJhalFJS2x1S3dlLXpjeEpKaTdCczNBUFJkX3R0cW9CODRYS3prTzktQ1ZKejhOZ2NsMS1GOXExZm56TnBmVHJmNENqZFhYVGthQ1RWYnBt?oc=5": {
-    "pt": {
-      "title": "UE-África do Sul assinalam 30 anos de cooperação em investigação e inovação - Comissão Europeia",
-      "summary": "UE-África do Sul assinalam 30 anos de cooperação em investigação e inovação Comissão Europeia",
-      "article": "Informação disponível: UE-África do Sul assinalam 30 anos de cooperação em investigação e inovação Comissão Europeia"
-    }
-  },
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWpVQXNnXzJTTUlyMGI0NWJKTFE3OFpqZUdWMFp0MmYwN1JyVXFiLUFYczhxVjNqUk9RM2NCUkhPVzdrNlN3alFSR0pOX25kZVZUR1UySWdxd2Y0Q0NycnJEa29Ca1FWd3lrcDRCM1lwaFQtQ01sa2NQU2RGRkJVZkhrUl9hVTBuQjI2Sk42RjdBbWtlRmZMY2pZY3VEYjFKWkRZQUFqcnAzVGF5RFV3V1FrMTByWkczMC02SGF2TU5xTHdTOGc?oc=5": {},
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNW1QYk5Nd0p1TFBXMS1tMmYwcW5jRFc2Ujh3WmtGb2Y3bEk5eWpkdU9OYWxfSmN3eG83Yi1UdlpZcGQ4QWwwYi1QRVAxR21yYm90MEx6Uk82UzF3QlJFM1lKT2U1RXVaMFd3QkJQSmdZLWhNbS1JT01lOVA1c3gzMTFjWGtfNXZkVFUtQ2sxLVg0ZXRSaW5uUHBaVkNEMGRLdVBHekktT0N6LWhLZ0ljVkZjajIycVVMbUQzOEpFcnJ4TXQ0WEV1OGFKNmNoSF9uaXJFZk9wUQ?oc=5": {},
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeEIzcmhkWU82ek9wTEVoVUVRVFYwcnFwVUJiMUVYaHZPa0JHZWM1ZGplZVNuRXZOMERPX3N3V2xINjlpWThjcUc0dTk5bFFBT0hDeFdTMDctd0k2SnJSVTd4Nmk3cnd6ZEZZdVVaVXdTYTFKaWNQbXNWNFBsMjR5R1FnNnBVb2JpTDlnalJKM0VLR1BnNTJ5YXd3Y1Jzb2czUnh0VUMtMlh0Y2pZNDVEdQ?oc=5": {},
@@ -1068,22 +1078,9 @@
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41RnBrLVUtcHZ1a0JSMWhhTlV0YldrSjNaWkZ1Nk0yMjZCdjFvYXFUNkRfM0RpNTRlWkhKckNxbUZ1X2huVDhPcTRuS2VVSjly?oc=5": {},
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zcmlUVDdLbWU5ZjB0U3JTWkxkQkNLcXNJX05DWDJkTFZWMG9jdTE1TF9jcTZjRURsT2RucWozRmZVa1hRYjg5WTl1MUJ4RVRBQkptLVRWZDJrNFlXX2ZILXUzVFM?oc=5": {},
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoWHV4M2VKQ1RMZjhKdFd4RjBLeVNfUlA0MkxIRVc4WTFBdEc3a0tzQnMtcE9lYlBxV0t2MGxocjM3bDhmUWgtc3R2YWVqblRmMWNQR3hmQQ?oc=5": {},
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Bc1phUEw0dTR4N1p1UzlZTEk2R1JObllLNDI0X2Fpb01UX0lMZnpqcF9FdWlpZ2ltOWVvb2kzelJDb1B5M0lDWFJCWHo5dmF1Qmd3YzZoU1IxTXRwVWd5YlNMMDd6bFZaNE5FU3VuNXNLZjJrTGJnOW9lb1hraHc?oc=5": {},
   "https://news.google.com/rss/articles/CBMixAJBVV95cUxQajFfcWNfTGxrd3kyNHdYaDE0OHhpckRkbS1mY2RkV3dnMDNqQk5UX2ZMaU9rUHhINUcwdm5HOWoxckx1b1RXd1g3Y1JKY3ZKam52WHZ2VWZMeDNTX01KcWRVb3hGSlBER1lZWVlmMjFOaDAyOTVEcWVmOXBadGFwcHpDZlN2bkF0SkFtemo3Q3huSUU3XzU3czl3MTZQa2tCcFBxaWZzUm5aZjRaNVRXR2tWd1NCY0JyNnUtSjFNdTEwcDhfU21IRGMzRXBPZ0pjc0E4Uzg0alphRHdaRTRNOVl3bUlwVTd4V1lFOXFGR21wSGZNUmhNWG94NlJjMVRJSC1TRkMtZ0hNSzlySnhzdDl2Y053clNSbVZSS2F0OHRXSWFvQUxMOG80QUxCQ3plcmc4TUdRWHg5M0Q5alFFcFhEYjk?oc=5": {},
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yM0w0UGlLQnpTbVNtd2pYMDA2RF9BaTc5NXdfOWhUV3B1eWpjVFFCdTRDd1hTS3NjV05ZNVRtY29KNnFDSjZtSUtBVTluT19qeVE?oc=5": {},
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdERIUzJFOVVvSWRrNVJERmRpalVqNUZMZnRFUnhaU0pBcTJJdHVqQ1NsOGRFNHl4TVlkOVl5YktCc1hRUzR3Mzdmc01TWWhSSnFzX3p4RjA?oc=5": {},
-  "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/os-grandes-albuns-brasileiros-de-2026.ghtml": {
-    "pt": {
-      "title": "Os grandes álbuns brasileiros de 2026",
-      "summary": "Capas dos dez melhores álbuns brasileiros de 2026, de acordo com o Blog do Mauro Ferreira Divulgação / Montagem g1 ♫ RETROSPECTIVA 2026 ♬ Qualquer lista de melhores discos é um recorte pessoal e subjetivo de quem a elabora. Diante do fato de que milhares de lançamentos fonográficos são despejados semanalmente nas plataformas de streaming, esse recorte se torna, além de subjetivo, também incompleto. Simplesmente porque ninguém ouve todos os álbuns lançados ao longo de um ano. Feita a já tradicional ressalva, o Blog do Mauro Ferreira inicia a retrospectiva de 2026 com a lista de grandes álbuns de artistas brasileiros lançados ao longo do ano. Em vez de apontá-los como os melhores discos de 2026, é mais sensato apresentá-los como grandes álbuns do ano. Ainda que a diferença seja sutil, ela faz sentido. É que o adjetivo melhor sempre carrega um conceito de superioridade, como se um artista valesse mais do que outro. E, de toda forma, o que está em juízo são álbuns, obras que ficarão para a",
-      "article": "Informação disponível: Capas dos dez melhores álbuns brasileiros de 2026, de acordo com o Blog do Mauro Ferreira Divulgação / Montagem g1 ♫ RETROSPECTIVA 2026 ♬ Qualquer lista de melhores discos é um recorte pessoal e subjetivo de quem a elabora. Diante do fato de que milhares de lançamentos fonográficos são despejados semanalmente nas plataformas de streaming, esse recorte se torna, além de subjetivo, também incompleto. Simplesmente porque ninguém ouve todos os álbuns lançados ao longo de um ano. Feita a já tradicional ressalva, o Blog do Mauro Ferreira inicia a retrospectiva de 2026 com a lista de grandes álbuns de artistas brasileiros lançados ao longo do ano. Em vez de apontá-los como os melhores discos de 2026, é mais sensato apresentá-los como grandes álbuns do ano. Ainda que a diferença seja sutil, ela faz sentido. É que o adjetivo melhor sempre carrega um conceito de superioridade, como se um artista valesse mais do que outro. E, de toda forma, o que está em juízo são álbuns, obras que ficarão para a"
-    },
-    "en": {
-      "title": "The great Brazilian albums of 2026",
-      "summary": "Covers of the ten best Brazilian albums of 2026, according to Blog do Mauro Ferreira Publicity / g1 Montage ♫ 2026 RETROSPECTIVE ♬ Any list of best albums is a personal and subjective cut by the person who creates it. Given the fact that thousands of phonographic releases are dumped weekly onto streaming platforms, this cut becomes, besides subjective, also incomplete. Simply because no one listens to all the albums released throughout a year. With the already traditional caveat made, Blog do Mauro Ferreira begins the 2026 retrospective with the list of great albums by Brazilian artists released throughout the year. Instead of pointing them out as the best records of 2026, it is more sensible to present them as great albums of the year. Even if the difference is subtle, it makes sense. That is because the adjective best always carries a concept of superiority, as if one artist were worth more than another. And, anyway, what is under judgment are albums, works that will remain for posterity",
-      "article": "Available information: Covers of the ten best Brazilian albums of 2026, according to Blog do Mauro Ferreira Publicity / g1 Montage ♫ 2026 RETROSPECTIVE ♬ Any list of best albums is a personal and subjective cut by the person who creates it. Given the fact that thousands of phonographic releases are dumped weekly onto streaming platforms, this cut becomes, besides subjective, also incomplete. Simply because no one listens to all the albums released throughout a year. With the already traditional caveat made, Blog do Mauro Ferreira begins the 2026 retrospective with the list of great albums by Brazilian artists released throughout the year. Instead of pointing them out as the best records of 2026, it is more sensible to present them as great albums of the year. Even if the difference is subtle, it makes sense. That is because the adjective best always carries a concept of superiority, as if one artist were worth more than another. And, anyway, what is under judgment are albums, works that will remain for"
-    }
-  },
   "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss": {
     "pt": {
       "title": "Banksy revela nova obra de arte no País de Gales",
@@ -1120,6 +1117,50 @@
       "title": "Lee da Coreia do Sul reúne-se com Takaichi na cimeira do G20 em Miami",
       "summary": "Lee acrescentou na publicação no X que os dois líderes concordaram em trabalhar juntos para expandir ainda mais a cooperação entre as suas nações.",
       "article": "Informação disponível: Lee added in the X post that the two leaders agreed to work together to further expand cooperation between their nations."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakl5NF8wNDdkSlZvaDJmaUlfemx1TGtYTlRSeGE2dE9fVG4tanZSNVh2XzVDaFhmY2NVTldmQU1CLVVJM21WM1RXUzNtcXNMOGthSFBSYnhrajhHUlgwdTg2VnBPblFjb1d2NTlERW9IQURURmUzS3lxbTNOeHQtLWZ5cjlNN1lCREdBQmdIcjdVMnBpSEJId0dLZGE4QllndFFwSHFUdGV3dlJTbVVnaEpOa0VFMUFOVmNnaXZQZk03bFAtVFVPRjhVeVpiM0t1eFNBVg?oc=5": {
+    "pt": {
+      "title": "Desporto - Tico Tico acredita numa CAN histórica para Moçambique e desafia lusófonos - RFI",
+      "summary": "Desporto - Tico Tico acredita numa CAN histórica para Moçambique e desafia lusófonos RFI",
+      "article": "Informação disponível: Desporto - Tico Tico acredita numa CAN histórica para Moçambique e desafia lusófonos RFI"
+    },
+    "en": {
+      "title": "Sports - Tico Tico believes in a historic CAN for Mozambique and challenges Lusophones - RFI",
+      "summary": "Sports - Tico Tico believes in a historic CAN for Mozambique and challenges Lusophones RFI",
+      "article": "Available information: Sports - Tico Tico believes in a historic CAN for Mozambique and challenges Lusophones RFI"
+    },
+    "zh": {
+      "title": "体育 - 蒂科·蒂科相信莫桑比克将迎来历史性的非洲国家杯并向葡语国家发出挑战 - 法广",
+      "summary": "体育 - 蒂科·蒂科相信莫桑比克将迎来历史性的非洲国家杯并向葡语国家发出挑战 法广",
+      "article": "可用信息：体育 - 蒂科·蒂科相信莫桑比克将迎来历史性的非洲国家杯并向葡语国家发出挑战 法广"
+    },
+    "fr": {
+      "title": "Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones - RFI",
+      "summary": "Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones RFI",
+      "article": "Information disponible : Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones RFI"
+    },
+    "de": {
+      "title": "Sport - Tico Tico glaubt an einen historischen Afrika-Cup für Mosambik und fordert Lusophone heraus - RFI",
+      "summary": "Sport - Tico Tico glaubt an einen historischen Afrika-Cup für Mosambik und fordert Lusophone heraus RFI",
+      "article": "Verfügbare Informationen: Sport - Tico Tico glaubt an einen historischen Afrika-Cup für Mosambik und fordert Lusophone heraus RFI"
+    },
+    "ja": {
+      "title": "スポーツ - ティコ・ティコ、モザンビークにとって歴史的なCANを確信し、ポルトガル語圏に挑戦状 - RFI",
+      "summary": "スポーツ - ティコ・ティコ、モザンビークにとって歴史的なCANを確信し、ポルトガル語圏に挑戦状 RFI",
+      "article": "利用可能な情報: スポーツ - ティコ・ティコ、モザンビークにとって歴史的なCANを確信し、ポルトガル語圏に挑戦状 RFI"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeEtCXzRKeVRhWW9yYWJHR2tBMkRtWFJUYi1UTkVJZmNmV25BREtNaDdwUzR2QjdudGVING45ak9Ua1FEbVNXOXYxVDBTUHp6TDdNNzI5OHFVLWJvMlVZQTJTSjYzTUI1NXIycU01ZG1uM1FFMzg1d1E4RWtWWGxxbUZCUWRpdFg2Zk12SXFqR0RrN2NLLUg1Tk9NWjZkZmwwUS13SFhHWmdMMzl6dnNoNXgzeFQzQWcyUnNEMXJyNEVtdjB2?oc=5": {
+    "pt": {
+      "title": "Notícias - Desporto - CAN de Futebol de Praia: Moçambique cai aos pés de Marrocos e falha final - Folha de Maputo",
+      "summary": "Notícias - Desporto - CAN de Futebol de Praia: Moçambique cai aos pés de Marrocos e falha final Folha de Maputo",
+      "article": "Informação disponível: Notícias - Desporto - CAN de Futebol de Praia: Moçambique cai aos pés de Marrocos e falha final Folha de Maputo"
+    },
+    "en": {
+      "title": "News - Sport - Beach Soccer AFCON: Mozambique falls to Morocco and misses the final - Folha de Maputo",
+      "summary": "News - Sport - Beach Soccer AFCON: Mozambique falls to Morocco and misses the final Folha de Maputo",
+      "article": "Available information: News - Sport - Beach Soccer AFCON: Mozambique falls to Morocco and misses the final Folha de Maputo"
     }
   }
 }
