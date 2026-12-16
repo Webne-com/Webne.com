@@ -47,6 +47,24 @@ header strong{color:#0b2b5a;font-size:20px}
 .site-menu a:hover,.site-menu button:hover{background:#edf2ff}
 .site-menu small{display:block;padding:8px 12px;color:#596a82;line-height:1.4}
 .menu-feedback{font-size:13px;color:#596a82;line-height:1.5}
+.auth-dialog{width:min(94vw,490px);max-height:88vh;overflow:auto;padding:22px;border:0;border-radius:15px}
+.auth-dialog::backdrop{background:#081c35bb}
+.auth-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.auth-head h2{margin:0 0 12px;color:#0b2b5a}
+.auth-exit{background:#e5ecff;color:#0b2b5a;border:0;border-radius:50%;width:38px;height:38px;font-size:24px}
+.auth-dialog label{display:block;margin:12px 0 5px;font-size:14px;font-weight:bold}
+.auth-dialog input{width:100%;font-size:16px}
+.auth-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.auth-actions button,.auth-wide{border:0;border-radius:8px;padding:11px 14px;background:#2052dc;color:#fff;font-weight:bold}
+.auth-actions .secondary,.auth-wide.secondary{background:#e5ecff;color:#0b2b5a}
+.auth-wide{width:100%;margin-top:10px}
+.auth-dialog .auth-help{font-size:13px;line-height:1.5;color:#596a82}
+.auth-message{min-height:20px;line-height:1.5;font-size:14px;overflow-wrap:anywhere}
+.auth-message.error{color:#b42318}
+.auth-message.ok{color:#146c43}
+.auth-section[hidden],.auth-dialog[hidden]{display:none}
+#auth-recaptcha{margin:12px 0;min-height:0}
+
 @media(max-width:480px){header{flex-wrap:wrap}header label{font-size:13px}header strong{font-size:18px}}
 select,input{padding:10px;border:1px solid #ccd4df;border-radius:8px;max-width:100%}
 .hero{background:linear-gradient(110deg,#0b2b5a,#2052dc);color:white;padding:30px 22px;border-radius:16px;margin:15px 0}
@@ -143,6 +161,7 @@ a{color:#2052dc}
 <p><button id="clear-preferences" type="button" class="read">Apagar preferências de país e idioma deste navegador</button></p>
 <p id="privacy-feedback" class="menu-feedback" role="status"></p>
 <p>As preferências de consentimento são guardadas neste navegador. Os serviços opcionais de análise e publicidade só são carregados após autorização. Se retirares a autorização, os serviços deixam de ser carregados nas próximas visitas; para interromper serviços já carregados, a página será actualizada. Cookies já criados por terceiros poderão exigir limpeza nas definições do navegador.</p>
+<p>Quando crias uma conta, utilizamos o Firebase Authentication da Google para gerir o acesso. Conforme o método escolhido, podem ser tratados o email, o identificador da conta Google ou o número de telemóvel. A autenticação por telefone utiliza mecanismos de prevenção de abuso, incluindo reCAPTCHA. Para questões sobre a conta, contacta noticiaswebne@gmail.com.</p>
 <p>O Notícias Webne utiliza o Google Analytics para analisar visitas e serviços de publicidade de terceiros, que podem utilizar cookies ou tecnologias semelhantes de acordo com as respectivas políticas. O site consulta o serviço ipwho.is para estimar o país do visitante através do endereço IP, de forma aproximada. As preferências de país e idioma são guardadas no armazenamento local do navegador. Ao enviar um email, o endereço e o conteúdo da mensagem são utilizados para responder ao contacto. Para questões de privacidade, escreve para noticiaswebne@gmail.com. Esta informação não substitui os avisos e mecanismos de consentimento exigidos pela legislação aplicável; esses mecanismos devem ser configurados antes de activar publicidade ou cookies que os exijam.</p>
 </section>
 </main>
@@ -190,6 +209,35 @@ a{color:#2052dc}
 </aside>
 
 <footer>© 2026 Notícias Webne <div><a href="#sobre">Sobre nós</a><a href="#privacidade">Política de Privacidade</a><a href="#contacto">Contacto</a><a href="mailto:noticiaswebne@gmail.com">Email</a></div></footer>
+
+<dialog id="auth-dialog" class="auth-dialog" aria-labelledby="auth-title">
+<div class="auth-head"><h2 id="auth-title">Conta Notícias Webne</h2><button id="auth-exit" class="auth-exit" type="button" aria-label="Fechar">×</button></div>
+<p id="auth-message" class="auth-message" role="status" aria-live="polite"></p>
+<div id="auth-signed-in" class="auth-section" hidden>
+<p>Iniciaste sessão como <strong id="auth-identity"></strong>.</p>
+<button id="auth-logout" class="auth-wide secondary" type="button">Terminar sessão</button>
+</div>
+<div id="auth-signed-out" class="auth-section">
+<form id="auth-email-form">
+<label for="auth-email">Email</label><input id="auth-email" type="email" autocomplete="email" required placeholder="teuemail@exemplo.com">
+<label for="auth-password">Palavra-passe</label><input id="auth-password" type="password" minlength="6" autocomplete="current-password" required placeholder="Pelo menos 6 caracteres">
+<div class="auth-actions"><button id="auth-login" type="submit">Iniciar sessão</button><button id="auth-register" class="secondary" type="button">Criar conta</button></div>
+</form>
+<button id="auth-reset" class="auth-wide secondary" type="button">Esqueci-me da palavra-passe</button>
+<button id="auth-google" class="auth-wide" type="button">Continuar com Google</button>
+<hr>
+<form id="auth-phone-form">
+<label for="auth-phone">Telemóvel (formato internacional)</label><input id="auth-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+258841234567" pattern="\+[1-9][0-9]{7,14}">
+<div id="auth-recaptcha"></div>
+<button id="auth-send-code" class="auth-wide secondary" type="submit">Enviar código por SMS</button>
+</form>
+<form id="auth-code-form" hidden>
+<label for="auth-code">Código recebido por SMS</label><input id="auth-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Código de verificação">
+<button id="auth-verify-code" class="auth-wide" type="submit">Confirmar código</button>
+</form>
+<p class="auth-help">Ao criares uma conta, o Firebase processa os dados necessários à autenticação. O envio de SMS pode estar limitado ou indisponível consoante o país, as quotas e as configurações do projeto.</p>
+</div>
+</dialog>
 
 <dialog id="dialog">
 <button id="close" class="close" type="button" aria-label="Fechar artigo" title="Fechar artigo">&times;</button>
@@ -593,6 +641,128 @@ fetch("./traducoes.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=
 });
 detectarPais();
 })();
+</script>
+
+<!-- Autenticação Firebase. O site continua alojado no GitHub Pages. -->
+<script type="module">
+import {initializeApp, getApps, getApp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, signOut, RecaptchaVerifier, signInWithPhoneNumber} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const firebaseConfig={
+ apiKey:"AIzaSyDW-syWJkEnZfsEh_iArw2f_jBp6I5t4kc",
+ authDomain:"noticias-webne.firebaseapp.com",
+ projectId:"noticias-webne",
+ storageBucket:"noticias-webne.firebasestorage.app",
+ messagingSenderId:"1042794837570",
+ appId:"1:1042794837570:web:d010f7cc2fcf9a15badfdb",
+ measurementId:"G-GE47020J3D"
+};
+const app=getApps().length?getApp():initializeApp(firebaseConfig);
+const auth=getAuth(app);
+auth.languageCode=(navigator.language||"pt").split("-")[0];
+const $=id=>document.getElementById(id);
+const modal=$("auth-dialog"), msg=$("auth-message");
+let confirmation=null, recaptcha=null, busy=false;
+const setMessage=(message,error=false)=>{msg.textContent=message;msg.className="auth-message "+(error?"error":"ok")};
+function readableError(e){
+ const code=e?.code||"";
+ const errors={
+  "auth/invalid-email":"O endereço de email não é válido.",
+  "auth/email-already-in-use":"Este email já está associado a uma conta. Experimenta iniciar sessão.",
+  "auth/weak-password":"Escolhe uma palavra-passe mais segura (pelo menos 6 caracteres).",
+  "auth/invalid-credential":"Email ou palavra-passe incorretos.",
+  "auth/wrong-password":"Email ou palavra-passe incorretos.",
+  "auth/user-not-found":"Não foi encontrada uma conta com estes dados.",
+  "auth/too-many-requests":"Demasiadas tentativas. Aguarda algum tempo antes de tentar novamente.",
+  "auth/network-request-failed":"Falha de ligação à Internet. Tenta novamente.",
+  "auth/unauthorized-domain":"O domínio do site não está autorizado no Firebase Authentication.",
+  "auth/operation-not-allowed":"Este método de autenticação não está disponível na configuração do Firebase.",
+  "auth/invalid-phone-number":"Introduz o número com o indicativo internacional, por exemplo +258.",
+  "auth/invalid-verification-code":"O código de verificação está incorreto.",
+  "auth/code-expired":"O código expirou. Solicita outro.",
+  "auth/quota-exceeded":"Foi atingido o limite de SMS do projeto. Tenta mais tarde.",
+  "auth/captcha-check-failed":"A verificação de segurança falhou. Volta a tentar.",
+  "auth/popup-blocked":"O navegador bloqueou a janela do Google. Tenta novamente.",
+  "auth/popup-closed-by-user":"A entrada com Google foi cancelada."
+ };
+ return errors[code]||"Não foi possível concluir a operação. "+(code?"("+code+")":"Tenta novamente.");
+}
+async function run(task){
+ if(busy)return;
+ busy=true;setMessage("A processar...");
+ try{await task()}catch(e){setMessage(readableError(e),true)}finally{busy=false}
+}
+$("auth-exit").onclick=()=>modal.close();
+modal.addEventListener("close",()=>{msg.textContent="";$("auth-password").value=""});
+onAuthStateChanged(auth,user=>{
+ const signed=Boolean(user);
+ $("auth-signed-in").hidden=!signed;
+ $("auth-signed-out").hidden=signed;
+ $("auth-identity").textContent=user?(user.email||user.phoneNumber||user.displayName||"Utilizador"):"";
+ $("menu-account").textContent=signed?"👤 A minha conta / Terminar sessão":"👤 Criar conta / Iniciar sessão";
+ if(signed)setMessage("Sessão iniciada com sucesso.");
+});
+$("auth-email-form").addEventListener("submit",e=>{
+ e.preventDefault();run(async()=>{
+  await signInWithEmailAndPassword(auth,$("auth-email").value.trim(),$("auth-password").value);
+  setMessage("Sessão iniciada com sucesso.");
+ });
+});
+$("auth-register").onclick=()=>run(async()=>{
+ const email=$("auth-email").value.trim(),password=$("auth-password").value;
+ if(!email||!password){setMessage("Preenche o email e a palavra-passe.",true);return}
+ await createUserWithEmailAndPassword(auth,email,password);
+ setMessage("Conta criada com sucesso.");
+});
+$("auth-reset").onclick=()=>run(async()=>{
+ const email=$("auth-email").value.trim();
+ if(!email){setMessage("Introduz o teu email primeiro.",true);return}
+ await sendPasswordResetEmail(auth,email);
+ setMessage("Se o email estiver associado a uma conta, receberás instruções de recuperação.");
+});
+$("auth-google").onclick=()=>run(async()=>{
+ const provider=new GoogleAuthProvider();
+ try{
+  await signInWithPopup(auth,provider);
+  setMessage("Sessão iniciada com Google.");
+ }catch(e){
+  if(["auth/popup-blocked","auth/operation-not-supported-in-this-environment"].includes(e?.code)){
+   setMessage("A abrir o Google para iniciar sessão...");
+   await signInWithRedirect(auth,provider);
+  }else throw e;
+ }
+});
+getRedirectResult(auth).catch(e=>setMessage(readableError(e),true));
+$("auth-logout").onclick=()=>run(async()=>{await signOut(auth);setMessage("Sessão terminada.")});
+$("auth-phone-form").addEventListener("submit",e=>{
+ e.preventDefault();run(async()=>{
+  const phone=$("auth-phone").value.trim().replace(/[\s()-]/g,"");
+  if(!/^\+[1-9]\d{7,14}$/.test(phone)){setMessage("Introduz um número internacional válido, começando por + e o indicativo.",true);return}
+  if(!recaptcha){
+   recaptcha=new RecaptchaVerifier(auth,"auth-recaptcha",{size:"normal"});
+   await recaptcha.render();
+  }
+  try{
+   confirmation=await signInWithPhoneNumber(auth,phone,recaptcha);
+   $("auth-code-form").hidden=false;
+   setMessage("Código enviado. Introduz o SMS recebido para confirmar.");
+  }catch(e){
+   try{recaptcha.clear()}catch(_){}
+   recaptcha=null;
+   throw e;
+  }
+ });
+});
+$("auth-code-form").addEventListener("submit",e=>{
+ e.preventDefault();run(async()=>{
+  if(!confirmation){setMessage("Solicita primeiro um código por SMS.",true);return}
+  const code=$("auth-code").value.trim();
+  if(!code){setMessage("Introduz o código recebido.",true);return}
+  await confirmation.confirm(code);
+  confirmation=null;$("auth-code-form").hidden=true;
+  setMessage("Número confirmado. Sessão iniciada.");
+ });
+});
 </script>
 </body>
   </html>
