@@ -43,7 +43,9 @@ nav button.active{background:#2052dc;color:white}
 #dialog{width:min(94vw,800px)}
 .meta{font-size:12px;color:#596a82}
 button{cursor:pointer}
-.read,.close,.chat-button{background:#2052dc;color:white;border:0;border-radius:8px;padding:11px 15px}
+.read,.chat-button{background:#2052dc;color:white;border:0;border-radius:8px;padding:11px 15px}
+.close{position:sticky;top:0;float:right;z-index:3;width:42px;height:42px;display:grid;place-items:center;background:#2052dc;color:white;border:0;border-radius:50%;font-size:28px;line-height:1;padding:0;margin:-8px -8px 8px 10px;cursor:pointer}
+#dialog-title{padding-right:48px}
 dialog{width:min(92vw,680px);max-height:85vh;border:0;border-radius:16px;padding:24px}
 dialog::backdrop{background:#081c35bb}
 .chat-button{position:fixed;bottom:18px;right:18px;border-radius:25px;z-index:10}
@@ -122,7 +124,7 @@ a{color:#2052dc}
 <footer>© 2026 Notícias Webne <div><a href="#sobre">Sobre nós</a><a href="#privacidade">Política de Privacidade</a><a href="#contacto">Contacto</a><a href="mailto:noticiaswebne@gmail.com">Email</a></div></footer>
 
 <dialog id="dialog">
-<button id="close" class="close" type="button">Fechar</button>
+<button id="close" class="close" type="button" aria-label="Fechar artigo" title="Fechar artigo">&times;</button>
 <h2 id="dialog-title"></h2>
 <img id="dialog-image" alt="" hidden>
 <p id="dialog-summary"></p>
