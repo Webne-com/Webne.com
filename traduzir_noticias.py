@@ -54,8 +54,12 @@ def main():
           DEST.write_text(json.dumps(cache,ensure_ascii=False,indent=2),encoding="utf-8")
           time.sleep(1)
         except (ValueError,urllib.error.URLError,TimeoutError) as e:
-          print("Tradução falhou:",lang,type(e).__name__)
+          print("Tradução falhou:", lang, "HTTP", getattr(e, "code", "desconhecido"))
+          if isinstance(e, urllib.error.HTTPError):
+            # Evita repetir centenas de pedidos quando a API está indisponível.
+            raise SystemExit("Gemini devolveu HTTP " + str(e.code) + ". Verifica modelo, quota ou acesso à API.")
       if count>=LIMIT:break
     DEST.write_text(json.dumps(cache,ensure_ascii=False,indent=2),encoding="utf-8")
     print("Traduções novas:",count)
 if __name__=="__main__":main()
+    
