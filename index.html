@@ -327,7 +327,9 @@ menuTrigger.addEventListener("click",()=>{
  menuTrigger.setAttribute("aria-expanded",String(!siteMenu.hidden));
 });
 document.getElementById("menu-account").onclick=()=>{
- menuStatus.textContent="O registo de contas está em preparação. Ainda não recolhemos palavras-passe nem dados de registo.";
+ closeMenu();
+ const authDialog=document.getElementById("auth-dialog");
+ if(!authDialog.open)authDialog.showModal();
 };
 document.getElementById("menu-privacy").onclick=closeMenu;
 document.getElementById("menu-contact").onclick=closeMenu;
