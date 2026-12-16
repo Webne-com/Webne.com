@@ -104,10 +104,7 @@ a{color:#2052dc}
 <option value="original">Idioma original</option>
 <option value="pt">Português</option>
 <option value="en">English</option>
-<option value="zh">中文</option>
 <option value="fr">Français</option>
-<option value="de">Deutsch</option>
-<option value="ja">日本語</option>
 </select>
 <p id="language-note" role="status">As traduções disponíveis são preparadas pelo Gemini.</p>
 </section>
@@ -160,11 +157,12 @@ const categories=[
 ];
 
 let news=[],country="mz",category="Início",manuallySelected=false;
-let translations={},translationIndex=new Map(),language="original";
-const allowedLanguages=["original","pt","en","zh","fr","de","ja"];
-const browserLanguage=(navigator.language||"").split("-")[0].toLowerCase();
-if(allowedLanguages.includes(browserLanguage))language=browserLanguage;
-try{const saved=localStorage.getItem("webne-language");if(allowedLanguages.includes(saved))language=saved}catch(e){}
+let translations={},language="original";
+const allowedLanguages=["original","pt","en","fr"];
+let manualLanguage=false;
+const regionalLanguage={mz:"pt",pt:"pt",br:"pt",us:"en",in:"en",gb:"en",ca:"en",fr:"fr",au:"en",za:"en"};
+try{const saved=localStorage.getItem("webne-language");if(allowedLanguages.includes(saved)){language=saved;manualLanguage=true}}catch(e){}
+function syncRegionalLanguage(){if(!manualLanguage){language=regionalLanguage[country]||"original";languageChoice.value=language}}
 const languageChoice=document.getElementById("language-choice");
 const languagePanel=document.getElementById("language-panel");
 const languageToggle=document.getElementById("language-toggle");
@@ -175,30 +173,13 @@ languageToggle.onclick=()=>{
 };
 languageChoice.onchange=()=>{
  language=languageChoice.value;
+ manualLanguage=true;
  try{localStorage.setItem("webne-language",language)}catch(e){}
  render();
 };
-// Normaliza pequenas diferenças de URL sem confundir notícias distintas.
-function normalizedUrl(value){
- try{
-  const u=new URL(value);
-  u.hash="";
-  u.hostname=u.hostname.toLowerCase().replace(/^www\./,"");
-  u.pathname=u.pathname.replace(/\/+$/,"")||"/";
-  // Parâmetros de rastreio não identificam uma notícia diferente.
-  [...u.searchParams.keys()].forEach(k=>{
-   if(/^utm_|^(fbclid|gclid|mc_cid|mc_eid)$/i.test(k))u.searchParams.delete(k);
-  });
-  u.searchParams.sort();
-  return u.toString();
- }catch(e){return String(value||"").trim()}
-}
-function translatedNews(x){
- if(language==="original")return null;
- return (translations[x.url]||translationIndex.get(normalizedUrl(x.url)))?.[language]||null;
-}
 function localized(x,field){
- const translated=translatedNews(x);
+ if(language==="original")return x[field]||"";
+ const translated=translations[x.url]?.[language];
  return translated?.[field]||x[field]||"";
 }
 
@@ -237,6 +218,7 @@ manuallySelected=true;
 }catch(e){}
 
 select.value=country;
+syncRegionalLanguage();
 
 select.onchange=()=>{
 country=select.value;
@@ -276,16 +258,14 @@ nav.appendChild(b);
 
 const term=search.value.toLowerCase().trim();
 
+document.getElementById("language-note").textContent=
+language==="original"?"A mostrar o idioma original.":
+"Traduções Gemini disponíveis quando preparadas; textos ainda não traduzidos mantêm o original.";
 const items=news.filter(x=>
 x.country===country
 &&(category==="Início"||getCategory(x)===category)
 &&(!term||(localized(x,"title")+" "+localized(x,"summary")).toLowerCase().includes(term))
 ).slice(0,20);
-
-const translatedCount=language==="original"?0:items.filter(x=>translatedNews(x)?.title).length;
-document.getElementById("language-note").textContent=language==="original"
- ?"A mostrar o idioma original."
- :`${translatedCount} de ${items.length} notícias desta página têm tradução disponível neste idioma. As restantes mantêm o texto original até serem traduzidas.`;
 
 status.textContent=items.length
 ?items.length+" notícias disponíveis — "+countries.find(c=>c[0]===country)[1]
@@ -331,12 +311,9 @@ const article=document.getElementById("dialog-article");
 article.replaceChildren();
 const paragraphs=String(localized(x,"article")).split(/\n\s*\n/).filter(Boolean);
 paragraphs.forEach(text=>article.appendChild(el("p",text)));
-const untranslated=language!=="original"&&!translatedNews(x)?.article;
-document.getElementById("dialog-note").textContent=(untranslated
- ?"A tradução completa desta notícia ainda não está disponível neste idioma. O texto apresentado é o original. "
- :"")+(x.article
- ?"Artigo produzido automaticamente. Consulta a fonte original para confirmar as informações."
- :"Esta notícia ainda não tem um artigo desenvolvido. Mostramos apenas a informação disponível na fonte.");
+document.getElementById("dialog-note").textContent=x.article
+?"Artigo produzido automaticamente. Consulta a fonte original para confirmar as informações."
+:"Esta notícia ainda não tem um artigo desenvolvido. Mostramos apenas a informação disponível na fonte.";
 const photo=document.getElementById("dialog-image");
 photo.hidden=true;
 photo.removeAttribute("src");
@@ -431,13 +408,6 @@ fetch("./noticias.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Fiche
 fetch("./traducoes.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))
 ]).then(([d,t])=>{
  translations=t&&typeof t==="object"?t:{};
- translationIndex=new Map();
- Object.entries(translations).forEach(([url,byLanguage])=>{
-  if(byLanguage&&typeof byLanguage==="object"){
-   const key=normalizedUrl(url);
-   translationIndex.set(key,{...(translationIndex.get(key)||{}),...byLanguage});
-  }
- });
  news=Array.isArray(d.items)?d.items.filter(x=>x.title&&x.url&&/^https:\/\//i.test(x.url)):[];
  render();
 }).catch(()=>{
