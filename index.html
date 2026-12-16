@@ -9,15 +9,28 @@
 <link rel="canonical" href="https://noticiaswebne.com/">
 <meta name="monetag" content="7a92638e0fa780534fb6d4c79e5f5a6b">
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TQ3VCTEJFE"></script>
+<!-- Analytics e publicidade são carregados apenas depois da escolha do visitante. -->
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-TQ3VCTEJFE');
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+function webneLoadOptionalServices(settings){
+ if(settings.analytics){
+  const analytics=document.createElement("script");
+  analytics.async=true;
+  analytics.src="https://www.googletagmanager.com/gtag/js?id=G-TQ3VCTEJFE";
+  document.head.appendChild(analytics);
+  gtag("js",new Date());
+  gtag("config","G-TQ3VCTEJFE");
+ }
+ if(settings.ads){
+  const ads=document.createElement("script");
+  ads.async=true;
+  ads.crossOrigin="anonymous";
+  ads.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2717103661221517";
+  document.head.appendChild(ads);
+ }
+}
 </script>
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2717103661221517" crossorigin="anonymous"></script>
 
 <style>
 *{box-sizing:border-box}
@@ -69,6 +82,15 @@ dialog::backdrop{background:#081c35bb}
 #chat-log{height:150px;overflow:auto;background:#f4f7ff;padding:10px;white-space:pre-line}
 #chat-input{width:70%}
 footer{text-align:center;padding:25px;line-height:1.8}footer a{display:inline-block;margin:3px 9px} .info:target{outline:2px solid #2052dc;scroll-margin-top:15px}
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:100;background:white;border-top:2px solid #2052dc;box-shadow:0 -8px 30px #0013;padding:18px;max-height:80vh;overflow:auto}
+.cookie-banner[hidden],.cookie-preferences[hidden]{display:none}
+.cookie-inner{max-width:900px;margin:auto}
+.cookie-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.cookie-actions button,.cookie-settings-button{border:1px solid #2052dc;border-radius:8px;padding:10px 14px;background:#fff;color:#2052dc;font-weight:bold}
+.cookie-actions button:first-child{background:#2052dc;color:white}
+.cookie-preferences{margin-top:12px;padding:12px;background:#f4f7ff;border-radius:9px}
+.cookie-preferences label{display:block;margin:10px 0}
+.cookie-banner p{line-height:1.5;margin:9px 0}
 a{color:#2052dc}
 </style>
 </head>
@@ -117,8 +139,10 @@ a{color:#2052dc}
 
 <section class="info" id="privacidade">
 <h2>Política de Privacidade</h2>
+<p><button id="manage-cookies" type="button" class="cookie-settings-button">Gerir preferências de cookies</button></p>
 <p><button id="clear-preferences" type="button" class="read">Apagar preferências de país e idioma deste navegador</button></p>
 <p id="privacy-feedback" class="menu-feedback" role="status"></p>
+<p>As preferências de consentimento são guardadas neste navegador. Os serviços opcionais de análise e publicidade só são carregados após autorização. Se retirares a autorização, os serviços deixam de ser carregados nas próximas visitas; para interromper serviços já carregados, a página será actualizada. Cookies já criados por terceiros poderão exigir limpeza nas definições do navegador.</p>
 <p>O Notícias Webne utiliza o Google Analytics para analisar visitas e serviços de publicidade de terceiros, que podem utilizar cookies ou tecnologias semelhantes de acordo com as respectivas políticas. O site consulta o serviço ipwho.is para estimar o país do visitante através do endereço IP, de forma aproximada. As preferências de país e idioma são guardadas no armazenamento local do navegador. Ao enviar um email, o endereço e o conteúdo da mensagem são utilizados para responder ao contacto. Para questões de privacidade, escreve para noticiaswebne@gmail.com. Esta informação não substitui os avisos e mecanismos de consentimento exigidos pela legislação aplicável; esses mecanismos devem ser configurados antes de activar publicidade ou cookies que os exijam.</p>
 </section>
 </main>
@@ -146,6 +170,25 @@ a{color:#2052dc}
 </form>
 </section>
 
+<aside id="cookie-banner" class="cookie-banner" aria-label="Preferências de privacidade" hidden>
+<div class="cookie-inner">
+<strong>Privacidade e cookies — Notícias Webne</strong>
+<p>Utilizamos armazenamento necessário para as tuas preferências. Com a tua autorização, podemos activar o Google Analytics e publicidade de terceiros. Podes aceitar, rejeitar ou escolher cada finalidade.</p>
+<div id="cookie-preferences" class="cookie-preferences" hidden>
+<label><input type="checkbox" checked disabled> Preferências essenciais (sempre activas)</label>
+<label><input id="cookie-analytics" type="checkbox"> Estatísticas — Google Analytics</label>
+<label><input id="cookie-ads" type="checkbox"> Publicidade — Google AdSense</label>
+</div>
+<div class="cookie-actions">
+<button type="button" id="cookie-accept">Aceitar</button>
+<button type="button" id="cookie-reject">Rejeitar</button>
+<button type="button" id="cookie-customize">Preferências</button>
+<button type="button" id="cookie-save" hidden>Guardar escolhas</button>
+</div>
+<p><a href="#privacidade" id="cookie-policy">Ler Política de Privacidade</a></p>
+</div>
+</aside>
+
 <footer>© 2026 Notícias Webne <div><a href="#sobre">Sobre nós</a><a href="#privacidade">Política de Privacidade</a><a href="#contacto">Contacto</a><a href="mailto:noticiaswebne@gmail.com">Email</a></div></footer>
 
 <dialog id="dialog">
@@ -161,6 +204,42 @@ a{color:#2052dc}
 <script>
 (()=>{
 "use strict";
+
+const consentKey="webne-cookie-consent-v1";
+const cookieBanner=document.getElementById("cookie-banner");
+const cookiePreferences=document.getElementById("cookie-preferences");
+const cookieSave=document.getElementById("cookie-save");
+function readConsent(){
+ try{
+  const value=JSON.parse(localStorage.getItem(consentKey)||"null");
+  if(value&&typeof value.analytics==="boolean"&&typeof value.ads==="boolean")return value;
+ }catch(e){}
+ return null;
+}
+function saveConsent(value){
+ try{localStorage.setItem(consentKey,JSON.stringify(value))}catch(e){}
+ location.reload();
+}
+function openCookiePanel(){
+ const saved=readConsent();
+ document.getElementById("cookie-analytics").checked=Boolean(saved?.analytics);
+ document.getElementById("cookie-ads").checked=Boolean(saved?.ads);
+ cookieBanner.hidden=false;
+ cookiePreferences.hidden=false;
+ cookieSave.hidden=false;
+}
+document.getElementById("cookie-accept").onclick=()=>saveConsent({analytics:true,ads:true});
+document.getElementById("cookie-reject").onclick=()=>saveConsent({analytics:false,ads:false});
+document.getElementById("cookie-customize").onclick=openCookiePanel;
+cookieSave.onclick=()=>saveConsent({
+ analytics:document.getElementById("cookie-analytics").checked,
+ ads:document.getElementById("cookie-ads").checked
+});
+document.getElementById("manage-cookies").onclick=openCookiePanel;
+document.getElementById("cookie-policy").onclick=()=>{cookieBanner.hidden=true};
+const initialConsent=readConsent();
+if(initialConsent){webneLoadOptionalServices(initialConsent)}
+else{cookieBanner.hidden=false}
 
 const countries=[
 ["mz","Moçambique","pt-MZ"],
