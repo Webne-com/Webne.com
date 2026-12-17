@@ -4,7 +4,7 @@ name: Traduzir notícias com Gemini
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 * * * *'
+    - cron: '30 */7 * * *'
 
 permissions:
   contents: write
