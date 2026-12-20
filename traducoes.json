@@ -1224,20 +1224,6 @@
       "article": "Informação disponível: Numa colisão entre um comboio ICE e um carro numa passagem de nível em Brandeburgo, duas pessoas perderam a vida. Ninguém ficou ferido no comboio, segundo a polícia. A importante linha ferroviária está encerrada até nova ordem.[ mais ]"
     }
   },
-  "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576": {
-    "pt": {
-      "title": "A família real poderá visitar a Austrália para o prémio ambiental do Príncipe William",
-      "summary": "O Prémio Earthshot será realizado em Sydney no próximo ano, com o príncipe a recrutar figuras de destaque australianas do mundo do entretenimento e do ambiente para ajudar a anunciar a mudança.",
-      "article": "Informação disponível: The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move."
-    }
-  },
-  "https://globalnews.ca/the-curator/12193576/best-amazon-canada-christmas-gifts-under-100-that-will-arrive-before-christmas/": {
-    "fr": {
-      "title": "Le Conservateur : Les meilleurs cadeaux d'Amazon Canada à moins de 100 $ qui arriveront avant Noël",
-      "summary": "De Summer Fridays et OUAI à JBL, UGG et plus encore, ces trouvailles d'Amazon valent la peine d'être ajoutées à votre liste de courses.",
-      "article": "Information disponible : De Summer Fridays et OUAI à JBL, UGG et plus encore, ces trouvailles d'Amazon valent la peine d'être ajoutées à votre liste de courses."
-    }
-  },
   "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html": {
     "en": {
       "title": "Berlin police detain Islamist threat preventively",
@@ -1267,6 +1253,11 @@
       "title": "Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones - RFI",
       "summary": "Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones RFI",
       "article": "Information disponible : Sport - Tico Tico croit en une CAN historique pour le Mozambique et lance un défi aux lusophones RFI"
+    },
+    "en": {
+      "title": "Sports - Tico Tico believes in a historic AFCON for Mozambique and challenges Lusophones - RFI",
+      "summary": "Sports - Tico Tico believes in a historic AFCON for Mozambique and challenges Lusophones RFI",
+      "article": "Available information: Sports - Tico Tico believes in a historic AFCON for Mozambique and challenges Lusophones RFI"
     }
   },
   "https://www.rtp.pt/noticias/pais/agressao-em-escola-de-ponta-delgada-nao-foi-encontrada-qualquer-substancia-ilicita_v1786748": {
@@ -1290,13 +1281,6 @@
       "article": "Informação disponível: Ten critical questions as South Africa heads into high-stakes poll Daily Maverick"
     }
   },
-  "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492": {
-    "en": {
-      "title": "Cambridge chancellor denies misconduct allegations over kiss with student",
-      "summary": "Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.",
-      "article": "Available information: Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies."
-    }
-  },
   "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html": {
     "fr": {
       "title": "Recherche du Ghana : des armes à l'IA sur commande ?",
@@ -1314,6 +1298,11 @@
       "title": "Le beau-fils de Sir Ranulph Fiennes affirme que d'innombrables personnes ont hâte de le voir après une décision de justice",
       "summary": "Le beau-fils de l'explorateur confie à la BBC qu'il s'attend à ce que toute retrouvaille soit \"émotionnellement bouleversante\".",
       "article": "Informations disponibles : Un proche de l'explorateur déclare à BBC Newsnight qu'une décision de justice ravive l'espoir que sa famille puisse lui rendre visite."
+    },
+    "en": {
+      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+      "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+      "article": "Informação disponível: The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
     }
   },
   "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978": {
@@ -1342,6 +1331,11 @@
       "title": "Hundreds of arrests during nationwide protests in France",
       "summary": "Accompanied by a massive police presence, thousands of people in France again demonstrated against social inequality and high prices. According to Interior Minister Nuñez, almost 700 people were arrested.[ more ]",
       "article": "Available information: Accompanied by a massive police presence, thousands of people in France again demonstrated against social inequality and high prices. According to Interior Minister Nuñez, almost 700 people were arrested.[ more ]"
+    },
+    "fr": {
+      "title": "Des centaines d'arrestations lors de manifestations nationales en France",
+      "summary": "Accompagnées d'un important déploiement policier, des milliers de personnes ont de nouveau manifesté en France contre l'inégalité sociale et la vie chère. Selon le ministre de l'Intérieur Nuñez, près de 700 personnes ont été interpellées.[ plus ]",
+      "article": "Informations disponibles : Accompagnées d'un important déploiement policier, des milliers de personnes ont de nouveau manifesté en France contre l'inégalité sociale et la vie chère. Selon le ministre de l'Intérieur Nuñez, près de 700 personnes ont été interpellées.[ plus ]"
     }
   },
   "https://www.rtp.pt/noticias/pais/cultura-tambem-e-para-oferecer-no-natal_v1786807": {
@@ -1363,6 +1357,11 @@
       "title": "Emotional Root leads England before Ackerman ton",
       "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
       "article": "Informação disponível: Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman."
+    },
+    "pt": {
+      "title": "Emotional Root lidera Inglaterra antes da centena de Ackerman",
+      "summary": "O século emocional de Joe Root empurra a sua equipa da Inglaterra para mais perto de uma vitória significativa no primeiro Teste contra a África do Sul, apesar de uma centena cintilante em resposta de Marques Ackerman.",
+      "article": "**Joe Root lidera Inglaterra com centenária emocional frente à África do Sul**\n\nO primeiro teste de críquete entre a Inglaterra e a África do Sul atingiu um momento de viragem decisivo, com a equipa inglesa a posicionar-se de forma favorável para alcançar uma vitória relevante. O desempenho de Joe Root foi o elemento central desta jornada, ao registar uma centena de corridas marcada por uma carga emocional evidente.\n\nA exibição de Root permitiu que a Inglaterra consolidasse a sua vantagem no marcador, colocando pressão sobre o conjunto sul-africano. A consistência demonstrada pelo jogador inglês foi fundamental para ditar o ritmo da partida e para elevar as expectativas da sua equipa quanto ao desfecho final do confronto.\n\nContudo, a resposta da África do Sul não se fez esperar. Marques Ackerman protagonizou uma exibição de elevado nível técnico, ao conseguir também atingir a marca de uma centena de corridas. A prestação de Ackerman foi descrita como cintilante, servindo como um contraponto necessário à dominância inglesa e mantendo viva a competitividade do encontro.\n\nApesar da resistência oferecida por Ackerman, a situação global do jogo continua a favorecer a Inglaterra. O esforço coletivo da equipa inglesa, liderado pela performance de Root, permitiu que o conjunto se aproximasse do objetivo de garantir um triunfo significativo nesta série.\n\nO desenrolar do jogo reflete um equilíbrio entre a solidez estratégica da Inglaterra e a capacidade de reação individual dos sul-africanos. Enquanto Root se destacou pela resiliência e pelo impacto emocional da sua marca, Ackerman assegurou que a África do Sul permanecesse na disputa, demonstrando qualidade técnica perante o ataque adversário.\n\nÀ medida que o teste avança, a atenção centra-se agora na capacidade de ambas as equipas em manter a consistência. A vantagem conquistada pela Inglaterra coloca-a numa posição de controlo, mas a resposta de Ackerman sublinha que o resultado final ainda depende da gestão das próximas fases do jogo. O desempenho dos dois jogadores, que atingiram a marca das cem corridas, define o tom deste primeiro teste, evidenciando a importância das prestações individuais no contexto de um resultado coletivo que se prevê determinante para o rumo da série."
     }
   },
   "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456": {
@@ -1391,6 +1390,11 @@
       "title": "Berlin : Commémoration et avertissement dix ans après l'attentat de la Breitscheidplatz",
       "summary": "Lors de la commémoration des victimes de l'attentat de la Breitscheidplatz à Berlin, les orateurs ont trouvé des mots touchants aujourd'hui. Le président fédéral critique le manque de structures d'aide à l'époque.[ en savoir plus ]",
       "article": "Informations disponibles : Lors de la commémoration des victimes de l'attentat de la Breitscheidplatz à Berlin, les orateurs ont trouvé des mots touchants aujourd'hui. Le président fédéral critique le manque de structures d'aide à l'époque.[ en savoir plus ]"
+    },
+    "pt": {
+      "title": "Berlim: Homenagem e advertência dez anos após o atentado na Breitscheidplatz",
+      "summary": "Durante a homenagem às vítimas do atentado na Breitscheidplatz em Berlim, os oradores encontraram palavras comoventes. O Presidente Federal criticou a falta de ofertas de apoio na altura.[ mais ]",
+      "article": "Informação disponível: Durante a homenagem às vítimas do atentado na Breitscheidplatz em Berlim, os oradores encontraram hoje palavras comoventes. O Presidente Federal critica a falta de ofertas de apoio na altura.[ mais ]"
     }
   },
   "https://www.france24.com/fr/france/20261218-manifestations-en-france-une-mobilisation-contenue-par-un-important-dispositif-policier": {
@@ -1398,6 +1402,109 @@
       "title": "Protests in France: a turnout contained by a heavy police deployment",
       "summary": "The mobilization against the high cost of living brought together 73,000 demonstrators on Saturday in France, according to the Ministry of the Interior. Despite a lower turnout compared to previous major days of protest, tensions broke out in several cities, where a heavy police deployment had been set up. A total of 662 people were arrested.",
       "article": "Available information: The mobilization against the high cost of living brought together 73,000 demonstrators on Saturday in France, according to the Ministry of the Interior. Despite a lower turnout compared to previous major days of protest, tensions broke out in several cities, where a heavy police deployment had been set up. A total of 662 people were arrested."
+    },
+    "pt": {
+      "title": "Manifestações em França: uma mobilização contida por um importante dispositivo policial",
+      "summary": "A mobilização contra o custo de vida reuniu 73 000 manifestantes no sábado em França, segundo o Ministério do Interior. Apesar de uma afluência em baixa em relação aos anteriores grandes dias de contestação, eclodiram tensões em várias cidades, onde tinha sido implementado um importante dispositivo policial. No total, 662 pessoas foram detidas.",
+      "article": "Informação disponível: La mobilisation contre la vie chère a rassemblé 73 000 manifestants samedi en France, selon le ministère de l’Intérieur. Malgré une affluence en baisse par rapport aux précédentes grandes journées de contestation, des tensions ont éclaté dans plusieurs villes, où un important dispositif policier avait été déployé. Au total, 662 personnes ont été interpellées."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090": {
+    "pt": {
+      "title": "Em direto: Australianos desesperados por wickets enquanto os Black Caps aumentam a vantagem no quarto dia",
+      "summary": "Tendo sobrevivido a um período difícil no final do terceiro dia, os aberturas neozelandeses Tom Latham e Devon Conway procurarão avançar à medida que o quarto dia começa em Adelaide. Acompanhe em direto.",
+      "article": "Informação disponível: Having survived a tricky period late on day three, Kiwi openers Tom Latham and Devon Conway will be looking to kick on as day four gets underway in Adelaide. Follow live."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo": {
+    "en": {
+      "title": "Productive sector praises government postponement of tax reform",
+      "summary": "Representative entities of the economy's main sectors praised the government this Saturday (19) for accepting the postponement of the tax reform's implementation. Earlier, the Ministry of Finance reported that it agreed to delay the implementation schedule by 60 days. \"A responsible gesture that heeds the demands of the productive sector,\" said the national confederations of Industry (CNI), of Goods, Services and Tourism Commerce (CNC), of Agriculture and Livestock of Brazil (CNA), and of Transport (CNT) in a joint note. Related news: Government agrees to increase tax reform test period. Good-faith errors in tax reform will not have a fine, says Revenue. Tax reform: Senate approves 10.5% CBS for 2027. The measure was taken by the government after the Federal Supreme Court (STF) rejected a request from the same confederations to postpone the start of the reform, scheduled for January 1, 2027. By 7 votes to 3, the STF ministers maintai",
+      "article": "Available information: Representative entities of the economy's main sectors praised the government this Saturday (19) for accepting the postponement of the tax reform's implementation. Earlier, the Ministry of Finance reported that it agreed to delay the implementation schedule by 60 days. \"A responsible gesture that heeds the demands of the productive sector,\" said the national confederations of Industry (CNI), of Goods, Services and Tourism Commerce (CNC), of Agriculture and Livestock of Brazil (CNA), and of Transport (CNT) in a joint note. Related news: Government agrees to increase tax reform test period. Good-faith errors in tax reform will not have a fine, says Revenue. Tax reform: Senate approves 10.5% CBS for 2027. The measure was taken by the government after the Federal Supreme Court (STF) rejected a request from the same confederations to postpone the start of the reform, scheduled for January 1, 2027. By 7 votes to 3, the STF ministers maintai"
+    }
+  },
+  "https://globalnews.ca/news/12199526/who-congo-ebola-response/": {
+    "fr": {
+      "title": "Le chef de l'OMS plaide pour une trêve au Congo alors que la violence entrave la riposte contre Ebola",
+      "summary": "Le chef de l'Organisation mondiale de la santé a déclaré samedi que l'épidémie d'Ebola au Congo est sous contrôle dans les zones épargnées par la violence mais persiste dans les zones de conflit.",
+      "article": "Information disponible : Le chef de l'Organisation mondiale de la santé a déclaré samedi que l'épidémie d'Ebola au Congo est sous contrôle dans les zones épargnées par la violence mais persiste dans les zones de conflit."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-18/One-year-on-Hainan-FTP-sees-fresh-momentum-from-expanded-opening-up-1SY5D3GfD2w/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "pt": {
+      "title": "Um ano depois, o FTP de Hainan regista novo impulso com a expansão da abertura",
+      "summary": "O Porto de Yangpu, um importante polo de comércio internacional no Porto de Livre Comércio (FTP) de Hainan, na China, está repleto de atividade. Navios porta-contentores entram e saem enquanto imponentes guindastes de pórtico carregam e descarregam carga, ao passo que camiões circulam entre o cais e os pátios de armazenamento. Um ano após o FTP de Hainan iniciar as operações alfandegárias independentes em toda a ilha, o porto regista uma atividade comercial crescente. Sob os novos acordos alfandegários, a quota de linhas pautais abrangidas pela política de tarifa zero subiu de 21% para 74%, criando novas oportunidades para o comércio internacional. De acordo com os dados divulgados numa conferência de imprensa que assinala o primeiro aniversário das operações alfandegárias independentes do FTP de Hainan na quinta-feira, o comércio de bens e serviços de Hainan atingiu 343,5 mil milhões de yuan (cerca de 51,2 mil milhões de dólares) e 70,22 mil milhões de yuan, respetivamente, nos primeiros 11 meses de 2026, registando um aumento de 40,5% e 12,8% em termos homólogos. Inovações institucionais melhoram o ambiente de negócios de Hainan Hainan introduziu três lotes de inovações institucionali",
+      "article": "**Porto de Yangpu regista crescimento no comércio um ano após reformas aduaneiras em Hainan**\n\nO Porto de Yangpu, um centro de comércio internacional situado no Porto de Livre Comércio (FTP) de Hainan, na China, apresenta um elevado nível de atividade operacional. O cenário portuário é marcado pela movimentação constante de navios porta-contentores, pela operação de guindastes de pórtico e pelo fluxo contínuo de camiões entre as zonas de cais e os parques de armazenamento.\n\nEste dinamismo surge um ano após o início das operações aduaneiras independentes em toda a ilha de Hainan. A implementação destas novas disposições aduaneiras resultou numa alteração significativa na política de isenção de tarifas. A percentagem de linhas pautais abrangidas por esta política de tarifa zero aumentou de 21% para 74%, um fator que, segundo as autoridades, tem gerado novas oportunidades para o comércio internacional na região.\n\nOs dados oficiais, divulgados durante uma conferência de imprensa realizada na quinta-feira para assinalar o primeiro aniversário destas operações aduaneiras, revelam um crescimento expressivo nos indicadores económicos. Nos primeiros 11 meses de 2026, o comércio de bens em Hainan atingiu os 343,5 mil milhões de yuan, o que representa um aumento de 40,5% em comparação com o período homólogo do ano anterior. No mesmo intervalo de tempo, o comércio de serviços totalizou 70,22 mil milhões de yuan, registando uma subida de 12,8% face ao ano anterior.\n\nPara além das alterações nas políticas aduaneiras, a estratégia de desenvolvimento de Hainan tem apostado na implementação de inovações institucionais. O objetivo destas medidas é a melhoria do ambiente de negócios local. Até ao momento, foram introduzidos três conjuntos de inovações institucionais com o intuito de otimizar o funcionamento do Porto de Livre Comércio.\n\nO Porto de Yangpu continua, assim, a consolidar a sua posição como um ponto estratégico para a circulação de mercadorias, beneficiando do novo quadro regulamentar que visa potenciar a abertura económica da região. A combinação entre a modernização das infraestruturas portuárias e a flexibilização das taxas aduaneiras reflete a atual trajetória de crescimento do FTP de Hainan, um ano após a entrada em vigor do novo modelo de gestão aduaneira independente."
+    }
+  },
+  "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece": {
+    "en": {
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+      "article": "Available information: The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17"
+    }
+  },
+  "https://www.japantimes.co.jp/community/2026/12/20/amarone-new-home-ark/": {
+    "fr": {
+      "title": "Amarone trouve un nouveau foyer grâce à ARK",
+      "summary": "Élégant camarade, Amarone venait de la rue et a reçu une seconde chance dans la vie après avoir été adopté par Hana Afiff, résidente de Tokyo.",
+      "article": "Information disponible : Élégant camarade, Amarone venait de la rue et a reçu une seconde chance dans la vie après avoir été adopté par Hana Afiff, résidente de Tokyo."
+    }
+  },
+  "https://www.rtp.pt/noticias/economia/cancelados-centenas-de-comboios-sindicatos-apontam-o-dedo-a-cp_n1786804": {
+    "pt": {
+      "title": "Cancelados centenas de comboios. Sindicatos apontam o dedo à CP",
+      "summary": "Quase 50 por cento dos comboios estiveram parados até às 16 horas por causa da paralisação dos maquinistas. Até quarta-feira estão em greve parcial. O sindicato fala numa adesão a 100 por cento.",
+      "article": "Informação disponível: Quase 50 por cento dos comboios estiveram parados até às 16 horas por causa da paralisação dos maquinistas. Até quarta-feira estão em greve parcial. O sindicato fala numa adesão a 100 por cento."
+    }
+  },
+  "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast": {
+    "fr": {
+      "title": "\"Prenez votre mal en patience\", prévient le DOT, alors que des tempêtes menacent les voyages de vacances",
+      "summary": "Neige, vent et violents orages pourraient perturber le trafic aérien et routier pour des millions de personnes dans le centre et l'est des États-Unis à partir de mardi.",
+      "article": "Informations disponibles : Neige, vent et violents orages pourraient perturber le trafic aérien et routier pour des millions de personnes dans le centre et l'est des États-Unis à partir de mardi."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320": {
+    "en": {
+      "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
+      "summary": "West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser.",
+      "article": "Available information: West Australian grain farmers are on track to produce just over 23 million tonnes this season, despite low rainfall and concerns over the supply of diesel and fertiliser."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio": {
+    "fr": {
+      "title": "Avion monomoteur avec publicité s'abîme en mer et le pilote se sauve à Rio",
+      "summary": "Un avion monomoteur est tombé en mer au début de l'après-midi de ce samedi (19) près du Fort de Copacabana, sur le littoral de la zone sud de Rio de Janeiro. L'appareil volait dans la région avec des annonces publicitaires destinées aux baigneurs et aux habitués des plages. Le corps des sapeurs-pompiers a indiqué avoir été appelé un peu après 12h pour intervenir sur l'événement, qui s'est produit à proximité de la Praia do Diabo, à Arpoador. Actualités associées : Crea-RJ inspecte les préparatifs du réveillon sur la plage de Copacabana. Oscar du Tourisme : Rio est élu meilleur destination de plage sud-américaine. L'accès aux plages de Rio aura un contrôle et des fouilles à partir de dimanche. Des équipes du 3e GMAR et du 17e GBM, tous deux de Copacabana, sont intervinrent avec des moyens terrestres et maritimes. Le pilote, âgé de 28 ans, était seul à bord, a sauté dans la mer et a nagé jusqu'aux environs du Fort de Copacabana. Ensuite, il a reçu les soins des pompiers et a été libéré sur place, sans blessures. L'avion a été repêché de la mer et ramené par les pompiers vers l'",
+      "article": "Information disponible : Un avion monomoteur est tombé en mer au début de l'après-midi de ce samedi (19) près du Fort de Copacabana, sur le littoral de la zone sud de Rio de Janeiro. L'appareil volait dans la région avec des annonces publicitaires destinées aux baigneurs et aux habitués des plages. Le corps des sapeurs-pompiers a indiqué avoir été appelé un peu après 12h pour intervenir sur l'événement, qui s'est produit à proximité de la Praia do Diabo, à Arpoador. Actualités associées : Crea-RJ inspecte les préparatifs du réveillon sur la plage de Copacabana. Oscar du Tourisme : Rio est élu meilleur destination de plage sud-américaine. L'accès aux plages de Rio aura un contrôle et des fouilles à partir de dimanche. Des équipes du 3e GMAR et du 17e GBM, tous deux de Copacabana, sont intervinrent avec des moyens terrestres et maritimes. Le pilote, âgé de 28 ans, était seul à bord, a sauté dans la mer et a nagé jusqu'aux environs du Fort de Copacabana. Ensuite, il a reçu les soins des pompiers et a été libéré sur place, sans blessures. L'avion a été repêché de la mer et ramené par les pompiers vers l'"
+    }
+  },
+  "https://globalnews.ca/news/12199831/theratears-eyedrop-recall-infection-risk/": {
+    "pt": {
+      "title": "Colírio recolhido por preocupações de esterilidade; Saúde do Canadá diz que infeção grave é 'improvável'",
+      "summary": "A Advantage Solutions Inc. está a recolher todos os lotes de TheraTears Lubricant Eye Drops, afirmando que a sua utilização pode correr o risco de infeção.",
+      "article": "Informação disponível: Advantage Solutions Inc. is recalling all lots of TheraTears Lubricant Eye Drops saying use could run the risk of infection."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-17/China-promotes-multilateralism-global-growth-through-G20-says-FM-1SVIq3rE0ec/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "en": {
+      "title": "Xi's new proposals at G20 summit address international concerns: FM",
+      "summary": "Chinese President Xi Jinping attended the 21st G20 summit and put forward a series of new initiatives and proposals in response to the concerns of the international community, Chinese Foreign Minister Wang Yi has said. Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks while briefing reporters on the conclusion of Xi's attendance at the G20 summit in Miami, the US state of Florida. On promoting global growth, Xi stressed the need to build a robust and resilient foundation, foster an open and inclusive environment, and expand cooperative and win-win pathways for global growth, Wang said. Xi noted that protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive, and that the development blueprints of different countries can be aligned and compatible with each other, Wang said. Stressing that energy is the lifeblood of economic development, Wang highlighted the four proposals pu",
+      "article": "Available information: Chinese President Xi Jinping attended the 21st G20 summit and put forward a series of new initiatives and proposals in response to the concerns of the international community, Chinese Foreign Minister Wang Yi has said. Wang, also a member of the Political Bureau of the Communist Party of China Central Committee, made the remarks while briefing reporters on the conclusion of Xi's attendance at the G20 summit in Miami, the US state of Florida. On promoting global growth, Xi stressed the need to build a robust and resilient foundation, foster an open and inclusive environment, and expand cooperative and win-win pathways for global growth, Wang said. Xi noted that protectionism cannot protect or nurture new industries or new jobs, nor can it make any of us more competitive, and that the development blueprints of different countries can be aligned and compatible with each other, Wang said. Stressing that energy is the lifeblood of economic development, Wang highlighted the four proposals pu"
+    }
+  },
+  "https://www.france24.com/fr/vid%C3%A9o/20261218-france-dans-l-attente-de-l-adoption-d%C3%A9finitive-du-budget-de-l-%C3%A9tat": {
+    "fr": {
+      "title": "France : dans l'attente de l'adoption définitive du budget de l'État",
+      "summary": "À l'heure de l'adoption définitive du budget 2027, attendue vendredi 18 décembre dans la soirée, les députés examineront à partir de 16 h 00 quatre ultimes motions de censure, déposées par les socialistes d'un côté, les Insoumis, Les Écologistes et les communistes de l'autre. Leur rejet, attendu en soirée, mettra un terme à un marathon parlementaire marqué par sept recours au 49.3 en moins de deux semaines. Les explications de Thierry Amouroux, porte-parole du syndicat infirmier SNPI.",
+      "article": "Information disponible : À l'heure de l'adoption définitive du budget 2027, attendue vendredi 18 décembre dans la soirée, les députés examineront à partir de 16 h 00 quatre ultimes motions de censure, déposées par les socialistes d'un côté, les Insoumis, Les Écologistes et les communistes de l'autre. Leur rejet, attendu en soirée, mettra un terme à un marathon parlementaire marqué par sept recours au 49.3 en moins de deux semaines. Les explications de Thierry Amouroux, porte-parole du syndicat infirmier SNPI."
+    }
+  },
+  "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss": {
+    "en": {
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "article": "Informação disponível: The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
     }
   }
 }
