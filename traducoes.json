@@ -1171,13 +1171,11 @@
       "title": "Les actions de matériel de puces au Japon chutent en raison des craintes concernant les restrictions à l'exportation des États-Unis",
       "summary": "Les actions de Tokyo Electron et Kokusai Electric, des fabricants d'équipements pour puces très exposés à la Chine, ont chuté respectivement de 2,1 % et de 6,6 %.",
       "article": "Informations disponibles : Les actions de Tokyo Electron et Kokusai Electric, des fabricants d'équipements pour puces très exposés à la Chine, ont chuté respectivement de 2,1 % et de 6,6 %."
-    }
-  },
-  "https://www.rtp.pt/noticias/pais/jornalista-e-historiador-germano-silva-condecorado-pelo-presidente_v1787119": {
-    "fr": {
-      "title": "Le journaliste et historien Germano Silva décoré par le Président",
-      "summary": "Le président de la République qualifie Germano Silva de nom indispensable de la ville de Porto.",
-      "article": "Information disponible : Le président de la République qualifie Germano Silva de nom indispensable de la ville de Porto."
+    },
+    "pt": {
+      "title": "Ações de equipamentos de chips no Japão caem devido a preocupações com restrições de exportação dos EUA",
+      "summary": "As ações da Tokyo Electron e da Kokusai Electric, fabricantes de equipamentos para chips com alta exposição à China, caíram até 2,1% e 6,6%, respectivamente.",
+      "article": "Informação disponível: As ações da Tokyo Electron e da Kokusai Electric, fabricantes de equipamentos para chips com alta exposição à China, caíram até 2,1% e 6,6%, respectivamente."
     }
   },
   "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer": {
@@ -1208,13 +1206,6 @@
       "article": "Informação disponível: A dispendiosa saída de Cameron Green durante a tentativa falhada de perseguição à vitória da Austrália em Adelaide \"mudou o ímpeto\" do Teste, de acordo com o parceiro de batida de Green e capitão Steve Smith."
     }
   },
-  "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-tornar-obsolescencia-programada-uma-pratica-abusiva": {
-    "en": {
-      "title": "Congress approves making planned obsolescence an abusive practice",
-      "summary": "The Chamber of Deputies approved this Monday (21) a proposal to classify planned obsolescence and the refusal to perform maintenance on a product that has been previously repaired outside authorized technical assistance as abusive practices. Bill (PL) 805/2024 includes planned obsolescence in the Consumer Defense Code and will enter into force if it receives the sanction of the President of the Republic, Luiz Inácio Lula da Silva. Related news: Chamber approves requirement for physical education professional in gyms; see rules. Chamber approves bill prohibiting the refusal to open accounts for politicians. Digital Markets Bill is approved in the Senate and goes for sanction. This practice occurs when a manufacturer or supplier artificially manipulates the durability of a product or its components. Consumer Defense Code The Consumer Defense Code will explicitly state as consumer rights the protection against planned obsolescence and free choice regarding the location o",
-      "article": "Available information: The Chamber of Deputies approved this Monday (21) a proposal to classify planned obsolescence and the refusal to perform maintenance on a product that has been previously repaired outside authorized technical assistance as abusive practices. Bill (PL) 805/2024 includes planned obsolescence in the Consumer Defense Code and will enter into force if it receives the sanction of the President of the Republic, Luiz Inácio Lula da Silva. Related news: Chamber approves requirement for physical education professional in gyms; see rules. Chamber approves bill prohibiting the refusal to open accounts for politicians. Digital Markets Bill is approved in the Senate and goes for sanction. This practice occurs when a manufacturer or supplier artificially manipulates the durability of a product or its components. Consumer Defense Code The Consumer Defense Code will explicitly state as consumer rights the protection against planned obsolescence and free choice regarding the location o"
-    }
-  },
   "https://globalnews.ca/news/12201754/kingston-prison-escapee-mason-jenkins-remains-found-ontario/": {
     "fr": {
       "title": "Des restes humains trouvés près d'une prison de l'Ontario identifiés comme étant ceux d'un meurtrier condamné évadé en septembre",
@@ -1227,6 +1218,11 @@
       "title": "After the explosion in an explosives factory, Serbia is in a dilemma",
       "summary": "Following the devastating explosion in a Serbian explosives factory and indications of possible Russian involvement, the Serbian government is behaving remarkably quietly. That is not only for economic reasons. By Oliver Soos. [ more ]",
       "article": "Available information: Following the devastating explosion in a Serbian explosives factory and indications of possible Russian involvement, the Serbian government is behaving remarkably quietly. That is not only for economic reasons. By Oliver Soos. [ more ]"
+    },
+    "pt": {
+      "title": "Após a explosão numa fábrica de explosivos, a Sérvia está num dilema",
+      "summary": "Após a devastadora explosão numa fábrica de explosivos sérvia e indícios de um possível envolvimento russo, o governo sérvio mantém-se visivelmente calmo. Isto não se deve apenas a razões económicas. Por Oliver Soos. [ mais ]",
+      "article": "Informação disponível: Após a devastadora explosão numa fábrica de explosivos sérvia e indícios de um possível envolvimento russo, o governo sérvio mantém-se visivelmente calmo. Isto não se deve apenas a razões económicas. Por Oliver Soos. [ mais ]"
     }
   },
   "https://www.france24.com/fr/france/20261221-march%C3%A9-de-no%C3%ABl-a-t-il-%C3%A9t%C3%A9-attaqu%C3%A9-france-manifestations-19-d%C3%A9cembre-intox": {
@@ -1234,12 +1230,22 @@
       "title": "Un marché de Noël a-t-il été attaqué en France lors des manifestations du 19 décembre ?",
       "summary": "À la suite des mobilisations du samedi 19 décembre, une vidéo montrant des installations de Noël incendiées ont circulé sur les réseaux sociaux. Si des utilisateurs affirment que ces images sont tournées en France, elles ont en réalité été captées dans un autre pays d’Europe.",
       "article": "Informação disponível: À la suite des mobilisations du samedi 19 décembre, une vidéo montrant des installations de Noël incendiées ont circulé sur les réseaux sociaux. Si des utilisateurs affirment que ces images sont tournées en France, elles ont en réalité été captées dans un autre pays d’Europe."
+    },
+    "pt": {
+      "title": "Um mercado de Natal foi atacado em França durante as manifestações de 19 dezembro?",
+      "summary": "Na sequência das mobilizações de sábado, 19 de dezembro, um vídeo que mostra instalações de Natal incendiadas circulou nas redes sociais. Embora alguns utilizadores afirmem que estas imagens foram gravadas em França, na realidade foram captadas noutro país da Europa.",
+      "article": "Informação disponível: Na sequência das mobilizações de sábado, 19 de dezembro, um vídeo que mostra instalações de Natal incendiadas circulou nas redes sociais. Embora alguns utilizadores afirmem que estas imagens foram gravadas em França, na realidade foram captadas noutro país da Europa."
     }
   },
   "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss": {
     "pt": {
       "title": "Joanne Young é 'herói do nosso tempo', diz juiz enquanto ex-marido é condenado a prisão perpétua",
       "summary": "Philip Young foi condenado a uma pena mínima de 25 anos por drogar e violar a sua ex-mulher, e outros quatro homens foram presos pelo seu envolvimento.",
+      "article": "Informação disponível: Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
+    },
+    "en": {
+      "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+      "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
       "article": "Informação disponível: Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement."
     }
   },
@@ -1255,6 +1261,11 @@
       "title": "França-Líbia: Paris reabre consulado-geral em Benghazi após 42 anos de encerramento",
       "summary": "A França reabriu no domingo, 20 de Dezembro, após mais de 40 anos de encerramento, o seu consulado-geral em Benghazi, no Leste da Líbia, território controlado pelo marechal Khalifa Haftar. A reabertura pretende facilitar as relações com as autoridades do Leste, sem comprometer a presença diplomática francesa em Trípoli, capital da Líbia, no Oeste.",
       "article": "Informação disponível: A França reabriu no domingo, 20 de Dezembro, após mais de 40 anos de encerramento, o seu consulado-geral em Benghazi, no Leste da Líbia, território controlado pelo marechal Khalifa Haftar. A reabertura pretende facilitar as relações com as autoridades do Leste, sem comprometer a presença diplomática francesa em Trípoli, capital da Líbia, no Oeste."
+    },
+    "en": {
+      "title": "France-Libya: Paris reopens consul-general in Benghazi after 42 years of closure",
+      "summary": "France reopened on Sunday, December 20, after more than 40 years of closure, its consul-general in Benghazi, in eastern Libya, territory controlled by Marshal Khalifa Haftar. The reopening aims to facilitate relations with the eastern authorities, without compromising the French diplomatic presence in Tripoli, the capital of Libya, in the west.",
+      "article": "**France reopens consul-general in Benghazi after more than four decades**\n\nFrance formalized, last Sunday, December 20, the reopening of its consul-general in the city of Benghazi, located in eastern Libya. This diplomatic move marks the return of the French consular presence in the region, after a period of closure that lasted for more than 42 years.\n\nThe location of the diplomatic structure, in the eastern zone of Libyan territory, is of particular political relevance, since this area is under the control of Marshal Khalifa Haftar. The decision to resume consular activities in Benghazi emerges as a strategy to strengthen ties and facilitate communication with the authorities that exercise power in the east of the country.\n\nDespite this new opening, the French government stressed that the measure does not alter its diplomatic position regarding the Libyan capital. France maintains its representation in Tripoli, located in western Libya, ensuring that the new structure in Benghazi does not compromise the diplomatic presence already established in the capital.\n\nThis reopening is seen as a logistical and diplomatic step for the management of relations with the different factions that make up the Libyan political landscape. By operating in both regions, France seeks to keep channels of dialogue open with the various interlocutors who control distinct parts of the territory.\n\nThe consul-general in Benghazi is thus operational again after four decades of inactivity, in a context in which international diplomacy continues to closely observe Libya's stability and governance. The French presence in the east of the country, under the aegis of Marshal Haftar, represents a change in the configuration of Paris's diplomatic network in the region, aiming for greater proximity to local authorities, without however giving up its official position in Tripoli.\n\nThe reopening, materialized at the end of December, ends a long historical hiatus in direct consular relations between France and the Benghazi region, establishing a new diplomatic contact point in a territory that has been central to Libyan political dynamics in recent years. The continuity of the mission in Tripoli, in parallel with the new structure in Benghazi, reflects the French intention to maintain a balanced approach in view of the country's administrative fragmentation."
     }
   },
   "https://www.rtp.pt/noticias/pais/funeral-de-judite-sousa-realiza-se-esta-terca-feira_v1787178": {
@@ -1276,6 +1287,11 @@
       "title": "Argentina 10-17 África do Sul: Springboks vencem jogo emocionante em Buenos Aires, mas Siya Kolisi sofre lesão antes da série contra a Nova Zelândia - Sky Sports",
       "summary": "Argentina 10-17 África do Sul: Springboks vencem jogo emocionante em Buenos Aires, mas Siya Kolisi sofre lesão antes da série contra a Nova Zelândia Sky Sports",
       "article": "Informação disponível: Argentina 10-17 África do Sul: Springboks vencem jogo emocionante em Buenos Aires, mas Siya Kolisi sofre lesão antes da série contra a Nova Zelândia Sky Sports"
+    },
+    "en": {
+      "title": "Argentina 10-17 South Africa: Springboks win Buenos Aires thriller but Siya Kolisi suffers injury ahead of New Zealand series - Sky Sports",
+      "summary": "Argentina 10-17 South Africa: Springboks win Buenos Aires thriller but Siya Kolisi suffers injury ahead of New Zealand series Sky Sports",
+      "article": "Available information: Argentina 10-17 South Africa: Springboks win Buenos Aires thriller but Siya Kolisi suffers injury ahead of New Zealand series Sky Sports"
     }
   },
   "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494": {
@@ -1283,20 +1299,6 @@
       "title": "Actor Lance Henriksen, star of Millennium and Aliens, dies at 86",
       "summary": "The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died.",
       "article": "Available information: The versatile character actor known for playing the android Bishop in the Alien movies, a homicide detective in The Terminator and a former FBI agent in Millennium, has died."
-    }
-  },
-  "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario": {
-    "fr": {
-      "title": "Anvisa interdit la vente d'un produit anti-moisissure sans enregistrement sanitaire",
-      "summary": "L'Agence nationale de veille sanitaire (Anvisa) a ordonné la saisie du produit Stop Mofo, commercialisé sur des marchés en ligne, tels que des sites de revente et également sur Instagram. Le produit, indiqué pour éliminer la moisissure sur des surfaces telles que les murs, les sols et les placards, n'a pas d'enregistrement sanitaire et le fabricant n'a pas d'autorisation de fonctionnement. Par conséquent, la commercialisation, la distribution, la fabrication et la publicité du produit sont interdites. L'étiquette ne décrit pas les substances exactes qui composent la formule, ne fournissant que des descriptions superficielles. Le fabricant n'a pas de site Internet ni de contact connu. Un autre produit dont l'interdiction a été décidée aujourd'hui est Vulcão Poderoso, indiqué pour déboucher les éviers, les bondes et les cuvettes de toilettes. « Dans ce cas également, la commercialisation, la distribution, la fabrication, la publicité et l'utilisation sont interdites », a déclaré l'autorité dans une note. À l'instar de Stop Mofo, l'entreprise ne dispose pas non plus d'enregistrement et d'autorisation pour la production et la vente.",
-      "article": "Informations disponibles : L'Agence nationale de veille sanitaire (Anvisa) a ordonné la saisie du produit Stop Mofo, commercialisé sur des marchés en ligne, tels que des sites de revente et également sur Instagram. Le produit, indiqué pour éliminer la moisissure sur des surfaces telles que les murs, les sols et les placards, n'a pas d'enregistrement sanitaire et le fabricant n'a pas d'autorisation de fonctionnement. Par conséquent, la commercialisation, la distribution, la fabrication et la publicité du produit sont interdites. L'étiquette ne décrit pas les substances exactes qui composent la formule, ne fournissant que des descriptions superficielles. Le fabricant n'a pas de site Internet ni de contact connu. Un autre produit dont l'interdiction a été décidée aujourd'hui est Vulcão Poderoso, indiqué pour déboucher les éviers, les bondes et les cuvettes de toilettes. « Dans ce cas également, la commercialisation, la distribution, la fabrication, la publicité et l'utilisation sont interdites », a déclaré l'autorité dans une note. À l'instar de Stop Mofo, l'entreprise ne dispose pas non plus d'enregistrement et d'autorisation pour la production et la vente."
-    }
-  },
-  "https://globalnews.ca/news/12201670/halifax-transit-fare-hike/": {
-    "pt": {
-      "title": "Aumento de tarifas do Halifax Transit entra em vigor juntamente com a implementação de pagamento por aproximação",
-      "summary": "O custo de andar de autocarro ou ferry em Halifax está a subir novamente, uma vez que o mais recente aumento de tarifas entrou em vigor na segunda-feira.",
-      "article": "Informação disponível: The cost of taking a bus or ferry in Halifax is on the rise once again, as the latest fare increase took effect Monday."
     }
   },
   "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html": {
@@ -1311,6 +1313,11 @@
       "title": "Projeto de atentado: LFI lamenta falta de comunicação, a procuradoria antiterrorista aguarda",
       "summary": "O partido de Jean-Luc Mélenchon lamentou na segunda-feira não ter sido avisado de um projeto de atentado contra a sua sede e acusou o ministro do Interior Laurent Nuñez de \"minimizar\" as ameaças que o afetam, tendo também visado personalidades do Acampamento Nacional.",
       "article": "O partido La France Insoumise (LFI), liderado por Jean-Luc Mélenchon, manifestou publicamente o seu descontentamento na passada segunda-feira. Em causa está a ausência de comunicação oficial por parte das autoridades sobre a existência de um projeto de atentado que visava a sede da formação política.\n\nOs responsáveis do LFI criticaram a gestão da informação pelas instâncias governamentais. O partido acusou o ministro do Interior, Laurent Nuñez, de estar a desvalorizar as ameaças que têm sido dirigidas à organização. Segundo a posição expressa pelo movimento, a falta de um aviso prévio sobre o risco de segurança constitui uma falha grave na articulação entre o Estado e as forças políticas visadas.\n\nPor seu turno, o Ministério Público antiterrorista francês optou por uma postura de prudência. Perante as críticas levantadas pelo LFI, a instituição responsável pela investigação não confirmou nem detalhou os procedimentos de comunicação adotados, preferindo, por agora, não se precipitar na divulgação de pormenores sobre o estado das diligências em curso.\n\nO contexto destas ameaças não se limita, contudo, ao partido de Jean-Luc Mélenchon. De acordo com as informações disponíveis, o projeto de atentado em questão também teve como alvo diversas figuras ligadas ao Rassemblement National (RN). Esta extensão dos alvos a diferentes espectros do panorama político francês sublinha a complexidade da investigação que está a ser conduzida pelas autoridades antiterroristas.\n\nA tensão entre o LFI e o Ministério do Interior reflete um clima de preocupação quanto à segurança das sedes partidárias e dos seus representantes. Enquanto o partido exige maior transparência e um reconhecimento mais claro da gravidade das ameaças, o Ministério Público mantém o seu ritmo de trabalho, sem ceder à pressão para antecipar informações sobre o caso.\n\nAté ao momento, a controvérsia centra-se essencialmente na gestão da informação e na perceção de risco por parte dos visados. O desenrolar do processo judicial e a eventual comunicação de novos dados pelo Ministério Público serão determinantes para esclarecer a extensão da ameaça e a eficácia das medidas de proteção que foram, ou deveriam ter sido, implementadas pelas autoridades francesas para salvaguardar a integridade das sedes e dos membros dos partidos afetados."
+    },
+    "en": {
+      "title": "Terrorist attack plot: LFI deplores lack of communication, anti-terrorist prosecutor's office delays",
+      "summary": "Jean-Luc Mélenchon's party deplored on Monday not having been warned of a bomb plot against its headquarters and accused Interior Minister Laurent Nuñez of \"minimizing\" the threats concerning it, and which also targeted figures from the National Rally.",
+      "article": "The La France Insoumise (LFI) party, led by Jean-Luc Mélenchon, publicly expressed its dissatisfaction last Monday. At issue is the absence of official communication from the authorities regarding the existence of an attack plot targeting the political party's headquarters.\n\nLFI officials criticized the management of information by government bodies. The party accused the Minister of the Interior, Laurent Nuñez, of downplaying the threats that have been directed at the organization. According to the movement's stance, the lack of prior warning regarding the security risk constitutes a serious failure in the articulation between the State and the targeted political forces.\n\nFor its part, the French anti-terrorist public prosecutor's office opted for a cautious stance. In response to the criticism raised by LFI, the institution responsible for the investigation neither confirmed nor detailed the communication procedures adopted, preferring, for now, not to rush into disclosing details about the state of ongoing proceedings.\n\nThe context of these threats is not limited, however, to Jean-Luc Mélenchon's party. According to available information, the attack plot in question also targeted several figures linked to the Rassemblement National (RN). This extension of targets to different spectrums of the French political landscape underlines the complexity of the investigation being conducted by the anti-terrorism authorities.\n\nTension between LFI and the Ministry of the Interior reflects a climate of concern regarding the security of party headquarters and their representatives. While the party demands greater transparency and a clearer recognition of the seriousness of the threats, the Public Prosecutor's Office maintains its pace of work, without yielding to pressure to anticipate information on the case.\n\nTo date, the controversy centers essentially on information management and the perception of risk by those targeted. The unfolding of the judicial process and the eventual communication of new data by the Public Prosecutor's Office will be decisive in clarifying the extent of the threat and the effectiveness of the protection measures that were, or should have been, implemented by the French authorities to safeguard the integrity of the headquarters and members of the affected parties."
     }
   },
   "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss": {
@@ -1318,6 +1325,95 @@
       "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
       "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
       "article": "Available information: Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her."
+    },
+    "fr": {
+      "title": "'Il y a de l'espoir et il y a une vie après cela' - Joanne Young s'exprime après le prononcé de la sentence",
+      "summary": "Joanne Young s'exprime devant le tribunal après que son mari et quatre autres hommes ont été condamnés pour l'avoir droguée et violée.",
+      "article": "Informations disponibles : Joanne Young s'exprime devant le tribunal après que son mari et quatre autres hommes ont été condamnés pour l'avoir droguée et violée."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-22/todd-murphy-sam-konstas-boxing-day-test-squad/107527020": {
+    "fr": {
+      "title": "Murphy et Konstas appelés dans l'équipe australienne de Test après des blessures",
+      "summary": "Todd Murphy et Sam Konstas sont appelés dans l'équipe australienne pour le Boxing Day Test à Melbourne.",
+      "article": "Informmation disponible : Todd Murphy and Sam Konstas are called into the Australian squad for the Boxing Day Test in Melbourne."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao": {
+    "fr": {
+      "title": "Le TSE va enquêter sur la réduction de la flotte de bus à Salvador pendant l'élection",
+      "summary": "Le Tribunal supérieur électoral (TSE) va enquêter sur la réduction de la flotte de bus en circulation dans la ville de Salvador le 25 octobre, jour où s'est déroulé le second tour des élections de 2026. L'Action d'enquête judiciaire électorale (Aije) a été reçue par le rapporteur général de la Justice électorale, le ministre Ricardo Villas Bôas Cueva, selon l'annonce faite par le TSE ce lundi (21). Actualités associées : Fux accompagne Toffoli, et le STF compte 2 voix pour reporter la réforme fiscale. Des policiers sont dénoncés pour torture lors de l'Opération Contenção, à Rio de Janeiro. Moraes réduit les peines de 27 autres condamnés pour des actes putschistes. Les cibles de l'action sont les candidats à la présidence et à la vice-présidence de la République du Parti libéral (PL), Flávio Bolsonaro et Alfredo Gaspar ; le maire de Salvador, Bruno Reis, et le secrétaire municipal à la Mobilité, Pablo Souza. Selon les auteurs de l'action, la Coalition Brasil Pronto pra Mais et la Fédération Brasil da Esperança (PT, PCdoB et PV), il y a eu pratique d'une conduite interdite par la légi",
+      "article": "Information disponible : Le Tribunal supérieur électoral (TSE) va enquêter sur la réduction de la flotte de bus en circulation dans la ville de Salvador le 25 octobre, jour où s'est déroulé le second tour des élections de 2026. L'Action d'enquête judiciaire électorale (Aije) a été reçue par le rapporteur général de la Justice électorale, le ministre Ricardo Villas Bôas Cueva, selon l'annonce faite par le TSE ce lundi (21). Actualités associées : Fux accompagne Toffoli, et le STF compte 2 voix pour reporter la réforme fiscale. Des policiers sont dénoncés pour torture lors de l'Opération Contenção, à Rio de Janeiro. Moraes réduit les peines de 27 autres condamnés pour des actes putschistes. Les cibles de l'action sont les candidats à la présidence et à la vice-présidence de la République du Parti libéral (PL), Flávio Bolsonaro et Alfredo Gaspar ; le maire de Salvador, Bruno Reis, et le secrétaire municipal à la Mobilité, Pablo Souza. Selon les auteurs de l'action, la Coalition Brasil Pronto pra Mais et la Fédération Brasil da Esperança (PT, PCdoB et PV), il y a eu pratique d'une conduite interdite par la légi"
+    }
+  },
+  "https://globalnews.ca/news/12202088/william-nylander-benched-in-latest-leafs-loss/": {
+    "pt": {
+      "title": "William Nylander sentado no banco na última derrota dos Leafs",
+      "summary": "William Nylander apanhou o disco na sua própria zona e cruzou a linha azul à procura de atacar.",
+      "article": "Informação disponível: William Nylander apanhou o disco na sua própria zona e cruzou a linha azul à procura de atacar."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-18/Report-China-cuts-mobile-source-air-pollutions-by-22-in-five-years-1SYxGma1iN2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "en": {
+      "title": "Report: China cuts mobile source air pollutions by 22% in five years",
+      "summary": "China's mobile-source air pollutions fell 22% between 2020 and 2025 even as the number of motor vehicles on the road rose about 26%, according to an annual report from the Ministry of Ecology and Environment. Mobile sources are equipment or transport that moves and emits pollutants, including vehicles, internal combustion locomotives, ships, aircraft, and machinery, with cars among the most important contributors to air pollution, according to the report. According to the 2026 edition of the report, released on Tuesday, total pollutant emissions from mobile sources reached 17.70 million tonnes last year, down 4.95 million tonnes from 2020, while the national vehicle fleet reached 469 million. \"Even with the industry developing rapidly and vehicle ownership still rising, total emissions from cars have fallen by about 33%. In particular, over the 14th Five-Year Plan period (2021-2025), nitrogen oxides and volatile organic compounds showed a simultaneous decline for the first time, which ",
+      "article": "Available information: China's mobile-source air pollutions fell 22% between 2020 and 2025 even as the number of motor vehicles on the road rose about 26%, according to an annual report from the Ministry of Ecology and Environment. Mobile sources are equipment or transport that moves and emits pollutants, including vehicles, internal combustion locomotives, ships, aircraft, and machinery, with cars among the most important contributors to air pollution, according to the report. According to the 2026 edition of the report, released on Tuesday, total pollutant emissions from mobile sources reached 17.70 million tonnes last year, down 4.95 million tonnes from 2020, while the national vehicle fleet reached 469 million. \"Even with the industry developing rapidly and vehicle ownership still rising, total emissions from cars have fallen by about 33%. In particular, over the 14th Five-Year Plan period (2021-2025), nitrogen oxides and volatile organic compounds showed a simultaneous decline for the first time, which"
+    }
+  },
+  "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html": {
+    "fr": {
+      "title": "Le Conseil de sécurité de l'ONU nomme Pollard au poste de secrétaire générale par intérim",
+      "summary": "Pendant des mois, les États du Conseil de sécurité de l'ONU ont tenté de se mettre d'accord sur un nouveau secrétaire général. Il existe désormais une solution de transition. La diplomate de longue date de l'ONU Pollard devrait assumer ces fonctions à partir de janvier pour une durée de deux mois.[ plus ]",
+      "article": "Informations disponibles : Pendant des mois, les États du Conseil de sécurité de l'ONU ont tenté de se mettre d'accord sur un nouveau secrétaire général. Il existe désormais une solution de transition. La diplomate de longue date de l'ONU Pollard devrait assumer ces fonctions à partir de janvier pour une durée de deux mois.[ plus ]"
+    }
+  },
+  "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece": {
+    "fr": {
+      "title": "Le Congrès critique les tentatives de minimiser la stature de Mahatma Gandhi dans les manuels scolaires du Rajasthan",
+      "summary": "Le nouveau manuel d'histoire de classe XI, publié par le Conseil de l'éducation secondaire du Rajasthan, a réduit Mahatma Gandhi à quelques références dans différentes sections",
+      "article": "Informação disponível: The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections"
+    }
+  },
+  "https://www.rtp.pt/noticias/economia/governo-aprova-plano-de-acao-ate-2030-com-115-medidas-para-combater-a-pobreza_n1787158": {
+    "fr": {
+      "title": "Le gouvernement approuve un plan d'action jusqu'en 2030 comprenant 115 mesures pour lutter contre la pauvreté",
+      "summary": "Le gouvernement a approuvé aujourd'hui le deuxième plan d'action de la Stratégie nationale de lutte contre la pauvreté, qui comprend 115 mesures à mettre en œuvre d'ici 2030, notamment le renforcement du réseau préscolaire et du logement public.",
+      "article": "Information disponible : Le gouvernement a approuvé aujourd'hui le deuxième plan d'action de la Stratégie nationale de lutte contre la pauvreté, qui comprend 115 mesures à mettre en œuvre d'ici 2030, notamment le renforcement du réseau préscolaire et du logement public."
+    }
+  },
+  "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill": {
+    "pt": {
+      "title": "O Congresso acabou de tornar mais difícil vender chips da Nvidia para a China. Eis o que está no projeto de lei",
+      "summary": "A legislação restringe a venda de chips avançados a adversários dos EUA, exige localizadores nesses chips e restringe a venda de equipamento avançado de fabrico de chips. (Crédito da imagem: Brendan Smialowski)",
+      "article": "Informação disponível: A legislação restringe a venda de chips avançados a adversários dos EUA, exige localizadores nesses chips e restringe a venda de equipamento avançado de fabrico de chips. (Crédito da imagem: Brendan Smialowski)"
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792": {
+    "fr": {
+      "title": "Plus de 330 Victoriens âgés bloqués à l'hôpital",
+      "summary": "Les fournisseurs de soins pour personnes âgées en milieu rural affirment qu'ils sont contraints de décider qui obtient un lit et qui n'en obtient pas en raison d'une forte demande.",
+      "article": "Informação disponível: Rural aged care providers say they are forced to decide who gets a bed and who does not amid high demand."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty": {
+    "pt": {
+      "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+      "summary": "O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. A diplomata integrará a equipe do futuro chanceler, Audo Faleiro, escolhido pelo presidente Luiz Inácio Lula da Silva para comandar a pasta a partir de 2027 . Notícias relacionadas: Itamaraty: diplomatas indígenas e quilombolas tomam posse pela 1º vez. Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento. Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros. A Secretaria-Geral é o segundo posto mais importante da hierarquia do Ministério das Relações Exteriores. Atualmente, a função é ocupada pela embaixadora Maria Laura da Rocha, que também atua como ministra interina durante o processo de transição. Atuação em gênero Desde 2023, Vanessa Dolce de Faria ocupa o cargo de alta representante para temas de gênero no Itamaraty . Antes disso, foi assessora especial da ex-presidenta Dilma Rous",
+      "article": "Informação disponível: O Ministério das Relações Exteriores confirmou nesta segunda-feira (21) a indicação da embaixadora Vanessa Dolce de Faria para o cargo de secretária-geral do Itamaraty. A diplomata integrará a equipe do futuro chanceler, Audo Faleiro, escolhido pelo presidente Luiz Inácio Lula da Silva para comandar a pasta a partir de 2027 . Notícias relacionadas: Itamaraty: diplomatas indígenas e quilombolas tomam posse pela 1º vez. Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento. Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros. A Secretaria-Geral é o segundo posto mais importante da hierarquia do Ministério das Relações Exteriores. Atualmente, a função é ocupada pela embaixadora Maria Laura da Rocha, que também atua como ministra interina durante o processo de transição. Atuação em gênero Desde 2023, Vanessa Dolce de Faria ocupa o cargo de alta representante para temas de gênero no Itamaraty . Antes disso, foi assessora especial da ex-presidenta Dilma Rous"
+    }
+  },
+  "https://globalnews.ca/news/12201923/champions-pitch-uncertain-off-it-whats-next-whitecaps/": {
+    "en": {
+      "title": "Champions on the pitch, uncertain off it: What’s next for the Whitecaps?",
+      "summary": "B.C.'s Minister of Economic Development and Tourism, Gavin Dew, said in a statement that the province wants the Whitecaps to succeed both on the field and as a business.",
+      "article": "Available information: B.C.'s Minister of Economic Development and Tourism, Gavin Dew, said in a statement that the province wants the Whitecaps to succeed both on the field and as a business."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-18/Harbin-Ice-Snow-World-is-back-bigger-than-ever-1SYwYzzLeUw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "fr": {
+      "title": "Le Monde de la Glace et de la Neige de Harbin est de retour, plus grand que jamais",
+      "summary": "La 28e édition du Monde de la Glace et de la Neige de Harbin a ouvert ses portes le 16 décembre, s'étendant sur une superficie record de 1,25 million de mètres carrés. De l'architecture de glace imposante aux toboggans palpitants, voici ce qui attend les visiteurs cet hiver.",
+      "article": "Informations disponibles : La 28e édition du Monde de la Glace et de la Neige de Harbin a ouvert ses portes le 16 décembre, s'étendant sur une superficie record de 1,25 million de mètres carrés. De l'architecture de glace imposante aux toboggans palpitants, voici ce qui attend les visiteurs cet hiver."
     }
   }
 }
