@@ -4,7 +4,7 @@ name: Atualizar noticias dos 13 paises
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 */7 * * *'
+    - cron: '0 */2 * * *'
 
 permissions:
   contents: write
