@@ -199,25 +199,6 @@
       "article": "Available information: At least 56 Chadian soldiers were killed and another 145 were injured following an attack by the jihadist group Boko Haram against an army patrol on December 24 in the Lake Chad region. Military authorities claim to have killed more than 200 fighters from the group."
     }
   },
-  "https://www.rtp.pt/noticias/pais/operacoes-de-natal-onze-mortos-nas-estradas-na-primeira-semana_v1787851": {
-    "pt": {
-      "title": "Operações de Natal. Onze mortos nas estradas na primeira semana",
-      "summary": "Morreram 11 pessoas nas estradas portuguesas, nos últimos dias. Até ao fim da noite de Natal foram registados mais de três mil acidentes.",
-      "article": "Informação disponível: Morreram 11 pessoas nas estradas portuguesas, nos últimos dias. Até ao fim da noite de Natal foram registados mais de três mil acidentes."
-    }
-  },
-  "https://www.rtp.pt/noticias/pais/observatorio-mulheres-assassinadas-33-mulheres-mortas-o-numero-mais-alto-desde-2020_v1787854": {
-    "fr": {
-      "title": "Observatoire des Femmes Assassinées. 33 femmes tuées, le chiffre le plus élevé depuis 2020",
-      "summary": "33 femmes ont été tuées en 2026, soit 27 pour cent de plus que l'année dernière. Presque tous les homicides ont été commis dans un contexte de violence domestique.",
-      "article": "Information disponible : 33 femmes ont été tuées en 2026, soit 27 pour cent de plus que l'année dernière. Presque tous les homicides ont été commis dans un contexte de violence domestique."
-    },
-    "pt": {
-      "title": "Observatório Mulheres Assassinadas. 33 mulheres mortas, o número mais alto desde 2020",
-      "summary": "Foram mortas 33 mulheres em 2026, mais 27 por cento do que no ano passado. Quase todos os homicídios foram cometidos no contexto de violência doméstica.",
-      "article": "Informação disponível: Foram mortas 33 mulheres em 2026, mais 27 por cento do que no ano passado. Quase todos os homicídios foram cometidos no contexto de violência doméstica."
-    }
-  },
   "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm": {
     "en": {
       "title": "Nor'easter could disrupt travel as millions head home after Christmas",
@@ -273,13 +254,6 @@
       "article": "Informação disponível: O realizador e antigo jornalista Carlos Brandão Lucas morreu este domingo, aos 83 anos, em Carnaxide, no concelho de Oeiras."
     }
   },
-  "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/": {
-    "pt": {
-      "title": "Projeto de lei de controlo de exportação de chips torna-se lei sem a assinatura de Trump",
-      "summary": "O projeto de lei tinha rapidamente atraído a ira de Pequim, que tinha avisado sobre retaliação em resposta, e Trump optou por não o assinar nem vetar.",
-      "article": "Informação disponível: The bill had quickly drawn the ire of Beijing, which had warned of retaliation in response, and Trump chose neither to sign nor veto it."
-    }
-  },
   "https://www.rtp.pt/noticias/pais/os-guardioes-da-serra-da-lousa-jovens-empreendedores-tentam-travar-abandono_v1787947": {
     "en": {
       "title": "\"The Guardians of Lousã Mountain\". Young entrepreneurs try to halt abandonment",
@@ -287,32 +261,11 @@
       "article": "Available information: In the Lousã Mountain, after fire and storms, abandonment continues to be one of the biggest problems. But there are those who swim against the current."
     }
   },
-  "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/": {
-    "pt": {
-      "title": "Anand diz que o direito internacional deve ser respeitado em meio às tensões entre EUA e Cuba",
-      "summary": "Os canadianos são instados a evitar todas as viagens não essenciais a Cuba e as pessoas na ilha são aconselhadas a acompanhar os meios de comunicação locais e a seguir as instruções das autoridades locais.",
-      "article": "Informação disponível: Os canadianos são instados a evitar todas as viagens não essenciais a Cuba e as pessoas na ilha são aconselhadas a acompanhar os meios de comunicação locais e a seguir as instruções das autoridades locais."
-    }
-  },
   "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss": {
     "fr": {
       "title": "Greaves entre dans l'histoire en s'imposant pour atteindre les 16es de finale",
       "summary": "Beau Greaves entre dans l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde PDC grâce à une victoire impressionnante de 4-2 contre Jack Drayton.",
       "article": "Informations disponibles : Beau Greaves entre dans l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde PDC grâce à une victoire impressionnante de 4-2 contre Jack Drayton."
-    }
-  },
-  "https://www.abc.net.au/news/2026-12-28/tasmanians-protest-florfenicol-use-in-state-waters/107540170": {
-    "en": {
-      "title": "Protesters rally against Tasmanian salmon farms using antibiotics",
-      "summary": "Tasmanians concerned about the use of antibiotics on salmon farms have shared their concerns at a protest on Hobart's waterfront.",
-      "article": "Information available: Tasmanians concerned about the use of antibiotics on salmon farms have shared their concerns at a protest on Hobart's waterfront."
-    }
-  },
-  "https://globalnews.ca/news/12207989/leafs-fire-coach-hiller-gallant-hired-as-interim/": {
-    "fr": {
-      "title": "Les Leafs congédient l'entraîneur Hiller, Gallant embauché par intérim",
-      "summary": "Jim Hiller n'a duré que 40 matchs avec les Maple Leafs.",
-      "article": "Information disponible : Jim Hiller n'a duré que 40 matchs avec les Maple Leafs."
     }
   },
   "https://news.cgtn.com/news/2026-12-25/China-warns-Japan-overturning-war-crimes-sign-of-history-repetition-1Ta8XOYASJy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
@@ -325,6 +278,11 @@
       "title": "La Chine prévient que renverser le signe des crimes de guerre du Japon est une répétition de l'histoire",
       "summary": "La Chine a condamné les tentatives du Japon de glorifier son histoire d'agression, réagissant à l'établissement de structures mémoriales à l'étranger commémorant des criminels de guerre et à un événement récent aux Philippines décrit comme un hommage aux unités kamikazes. Le Japon a formé les unités kamikazes pendant la Seconde Guerre mondiale. Elles ont mené leur première attaque suicide le 25 octobre 1944, partant de Mabalacat aux Philippines et ciblant des navires américains dans le golfe de Leyte. Vendredi, le porte-parole du ministère chinois des Affaires étrangères, Guo Jiakun, a averti que nier l'histoire risque de permettre qu'elle se répète.",
       "article": "Informations disponibles : La Chine a condamné les tentatives du Japon de glorifier son histoire d'agression, réagissant à l'établissement de structures mémoriales à l'étranger commémorant des criminels de guerre et à un événement récent aux Philippines décrit comme un hommage aux unités kamikazes. Le Japon a formé les unités kamikazes pendant la Seconde Guerre mondiale. Elles ont mené leur première attaque suicide le 25 octobre 1944, partant de Mabalacat aux Philippines et ciblant des navires américains dans le golfe de Leyte. Vendredi, le porte-parole du ministère chinois des Affaires étrangères, Guo Jiakun, a averti que nier l'histoire risque de permettre qu'elle se répète."
+    },
+    "pt": {
+      "title": "China avisa que anular crimes de guerra do Japão é sinal de repetição da história",
+      "summary": "A China condenou as tentativas do Japão de glorificar a sua história de agressão, respondendo à criação de instalações memoriais no estrangeiro que comemoram criminosos de guerra e a um evento recente nas Filipinas descrito como uma homenagem a unidades kamikaze. O Japão formou as unidades kamikaze durante a Segunda Guerra Mundial. Realizaram o seu primeiro ataque suicida a 25 de outubro de 1944, partindo de Mabalacat, nas Filipinas, e tendo como alvo embarcações dos EUA no Golfo de Leyte. Na sexta-feira, o porta-voz do Ministério dos Negócios Estrangeiros da China, Guo Jiakun, alertou que negar a história arrisca permitir que ela se repita.",
+      "article": "Informação disponível: A China condenou as tentativas do Japão de glorificar a sua história de agressão, respondendo à criação de instalações memoriais no estrangeiro que comemoram criminosos de guerra e a um evento recente nas Filipinas descrito como uma homenagem a unidades kamikaze. O Japão formou as unidades kamikaze durante a Segunda Guerra Mundial. Realizaram o seu primeiro ataque suicida a 25 de outubro de 1944, partindo de Mabalacat, nas Filipinas, e tendo como alvo embarcações dos EUA no Golfo de Leyte. Na sexta-feira, o porta-voz do Ministério dos Negócios Estrangeiros da China, Guo Jiakun, alertou que negar a história arrisca permitir que ela se repita."
     }
   },
   "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html": {
@@ -344,6 +302,11 @@
       "title": "Doença hepática relacionada com o álcool dispara em maiores de 60 anos em Inglaterra, exigindo mais cuidados hospitalares",
       "summary": "O tratamento para este grupo etário aumentou mais de um terço desde antes da pandemia, de acordo com uma nova análise do NHS.",
       "article": "Informação disponível: Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis."
+    },
+    "fr": {
+      "title": "Les maladies du foie liées à l'alcool explosent chez les plus de 60 ans en Angleterre et nécessitent davantage de soins hospitaliers",
+      "summary": "Les traitements pour cette tranche d'âge ont augmenté de plus d'un tiers depuis le début de la pandémie, selon une nouvelle analyse du NHS.",
+      "article": "Informations disponibles : Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis."
     }
   },
   "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece": {
@@ -370,6 +333,11 @@
       "title": "RDC : Exposition à l'uranium à des niveaux préoccupants pour la population près des mines",
       "summary": "Dans le sud-est de la République démocratique du Congo, plusieurs centaines de personnes vivant près de mines de cobalt dans les provinces du Lualaba et du Haut-Katanga sont exposées à l'uranium, parfois à des niveaux largement supérieurs aux limites autorisées, sans être informées des dangers. Ce sont les conclusions de rapports commandés par des entreprises minières auxquels la RFI a eu accès, dans le cadre d'une enquête conjointe avec d'autres médias, notamment la plateforme Lighthouse Reports.",
       "article": "**Des populations exposées à des niveaux élevés d'uranium près des mines en RDC**\n\nDans les provinces du Lualaba et du Haut-Katanga, situées dans le sud-est de la République démocratique du Congo (RDC), des centaines d'habitants résidant à proximité d'exploitations minières de cobalt se trouvent exposés à des niveaux d'uranium qui suscitent l'inquiétude. Selon les données recueillies, la concentration de cet élément chimique dans ces zones dépasse, dans plusieurs cas, les limites considérées comme autorisées pour la sécurité publique.\n\nLa situation de risque est aggravée par l'absence d'information fournie aux communautés locales. Les populations vivant près des sites d'extraction minière n'ont pas été alertées des dangers associés à cette exposition radioactive, ignorant les impacts potentiels que la présence d'uranium peut avoir sur leur santé et sur l'environnement dans lequel elles évoluent.\n\nCette réalité a été révélée par des rapports techniques qui avaient été initialement commandés par les entreprises minières elles-mêmes qui opèrent dans la région. La documentation, à laquelle la RFI a eu accès, constitue la base d'une enquête journalistique menée en collaboration avec la plateforme Lighthouse Reports et d'autres médias.\n\nLes documents analysés confirment que la contamination par l'uranium est une préoccupation réelle dans les zones d'exploitation du cobalt. La divergence entre les niveaux de radiation détectés et les normes de sécurité établies met en évidence une faille dans la gestion des risques et dans la transparence de la part des entités responsables de l'exploitation minière dans ces provinces congolaises.\n\nL'enquête conjointe souligne que l'exposition n'est pas un phénomène isolé, touchant plusieurs centaines de personnes qui, en raison de leur proximité géographique avec les mines, sont soumises à des niveaux d'uranium qui dépassent les normes de sécurité en vigueur. Le manque de communication sur ces dangers empêche les résidents d'adopter des mesures de protection ou de comprendre la nature de la menace à laquelle ils sont exposés au quotidien.\n\nCe scénario soulève des questions sur la responsabilité des entreprises minières dans le suivi des impacts environnementaux et dans la sauvegarde de l'intégrité physique des populations qui habitent le périmètre de leurs opérations. La divulgation de ces rapports internes expose ainsi une lacune significative entre l'activité industrielle et le devoir d'informer les communautés touchées sur les risques découlant de la présence de matériaux radioactifs dans le sol et l'eau de la région."
+    },
+    "pt": {
+      "title": "RDC: Exposição a urânio com níveis preocupantes para a população junto às minas",
+      "summary": "No sudeste da República Democrática do Congo, várias centenas de pessoas que vivem perto de minas de cobalto nas províncias de Lualaba e Alto Catanga estão expostas a urânio, por vezes a níveis muito superiores aos limites autorizados, sem serem informadas dos perigos. As conclusões são de relatórios encomendados por empresas mineiras a que a RFI teve acesso, numa investigação conjunta com outros meios de comunicação social, nomeadamente a plataforma Lighthouse Reports.",
+      "article": "**Populações expostas a níveis elevados de urânio junto a minas na RDC**\n\nNas províncias de Lualaba e do Alto Catanga, situadas no sudeste da República Democrática do Congo (RDC), centenas de habitantes que residem nas imediações de explorações mineiras de cobalto encontram-se expostos a níveis de urânio que suscitam preocupação. De acordo com dados recolhidos, a concentração deste elemento químico nestas zonas excede, em diversos casos, os limites considerados autorizados para a segurança pública.\n\nA situação de risco é agravada pela ausência de informação prestada às comunidades locais. As populações que vivem junto aos locais de extração mineira não foram alertadas para os perigos associados a esta exposição radioativa, desconhecendo os potenciais impactos que a presença de urânio pode ter na sua saúde e no ambiente em que se inserem.\n\nEsta realidade foi revelada através de relatórios técnicos que foram originalmente encomendados pelas próprias empresas mineiras que operam na região. A documentação, a que a RFI teve acesso, constitui a base de uma investigação jornalística desenvolvida em colaboração com a plataforma Lighthouse Reports e outros meios de comunicação social.\n\nOs documentos analisados confirmam que a contaminação por urânio é uma preocupação real nas áreas de exploração de cobalto. A discrepância entre os níveis de radiação detetados e os padrões de segurança estabelecidos coloca em evidência uma falha na gestão de riscos e na transparência por parte das entidades responsáveis pela exploração mineira nestas províncias congolesas.\n\nA investigação conjunta sublinha que a exposição não é um fenómeno isolado, afetando várias centenas de pessoas que, pela sua proximidade geográfica às minas, estão sujeitas a níveis de urânio que ultrapassam as normas de segurança vigentes. A falta de comunicação sobre estes perigos impede que os residentes possam adotar medidas de proteção ou compreender a natureza da ameaça a que estão expostos no seu quotidiano.\n\nEste cenário levanta questões sobre a responsabilidade das empresas mineiras na monitorização dos impactos ambientais e na salvaguarda da integridade física das populações que habitam o perímetro das suas operações. A divulgação destes relatórios internos expõe, assim, uma lacuna significativa entre a atividade industrial e o dever de informar as comunidades afetadas sobre os riscos decorrentes da presença de materiais radioativos no solo e na água da região."
     }
   },
   "https://www.rtp.pt/noticias/pais/portugal-em-2026-comboios-de-tempestades-mudancas-presidenciais-privatizacao-da-tap-e-um-eclipse-solar_es1787348": {
@@ -377,20 +345,6 @@
       "title": "Le Portugal en 2026 : trains de tempêtes, changements présidentiels, privatisation de la TAP et une éclipse solaire",
       "summary": "Le Portugal a voté et assisté à des changements au Palais de Belém, a affronté des intempéries successives et la traînée de dévastation dans le centre du pays, s'est arrêté pour voir l'éclipse solaire, a vécu des moments de tension politique et s'est uni dans les rues pour des luttes communes. Outre les restructurations gouvernementales, les inondations et les vagues de chaleur, la contestation sociale et les événements à caractère culturel, 2026 a également été une année marquée par des moments de solidarité et par les adieux à des figures incontournables de la scène nationale, telles qu'António Lobo Antunes et Jorge Palma.",
       "article": "L'année 2026 au Portugal a été marquée par une succession d'événements qui ont englobé la sphère politique, la météorologie extrême et le panorama culturel. Le pays a traversé une période de transition au Palais de Belém, avec l'élection d'un nouveau Président de la République, un processus qui s'est déroulé dans un climat de tension politique et de restructurations gouvernementales.\n\nLa gestion de l'État a également été rythmée par des décisions économiques majeures, notamment le processus de privatisation de la TAP. Cette mesure, inscrite dans un contexte de changements structurels, a suscité des débats et des réflexions sur l'avenir de la compagnie aérienne nationale. Parallèlement, la contestation sociale s'est manifestée à plusieurs reprises, des citoyens occupant les rues pour défendre des causes communes, démontrant une mobilisation collective face aux défis auxquels le pays était confronté.\n\nSur le plan météorologique, 2026 a été une année d'instabilité sévère. Le Portugal a été frappé par des tempêtes successives, qui ont provoqué des inondations et laissé un sillage de dévastation, particulièrement visible dans la région du centre du territoire. À ces épisodes de précipitations intenses se sont ajoutées des vagues de chaleur, qui ont mis à l'épreuve la résilience des infrastructures et de la population. Ces phénomènes climatiques ont exigé une réponse constante des autorités et des communautés locales, qui se sont unies dans des gestes de solidarité pour atténuer les dégâts causés par les intempéries.\n\nLe calendrier de 2026 a également réservé un moment d'arrêt collectif pour l'observation d'une éclipse solaire, un phénomène astronomique qui a capté l'attention des Portugais du nord au sud. Cet événement, à caractère scientifique et culturel, a offert une pause dans l'agitation du quotidien.\n\nLa scène culturelle portugaise a subi des pertes significatives au cours de cette année. Le pays a fait ses adieux à des figures incontournables de sa vie intellectuelle et artistique, notamment l'écrivain António Lobo Antunes et le musicien Jorge Palma. Le décès de ces personnalités a marqué la fin d'une era pour beaucoup, générant un sentiment de deuil généralisé et des hommages publics qui ont souligné l'héritage laissé par tous deux dans le panorama national.\n\nEn somme, 2026 a été une année de contrastes, où l'instabilité politique et climatique a cohabité avec des moments d'union sociale et de réflexion culturelle. La succession d'événements, du changement à la tête de l'État jusqu'aux catastrophes naturelles et aux adieux de figures de la culture, a dessiné le portrait d'un pays en constante transformation."
-    }
-  },
-  "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330": {
-    "fr": {
-      "title": "La Première ministre destituée du Bangladesh, Hasina, planifie un retour risqué malgré une condamnation à mort",
-      "summary": "La leader destituée se rend à la frontière indienne lors de sa première apparition publique depuis 2024, en prévision d'un retour prévu dans son pays depuis son exil volontaire.",
-      "article": "Informations disponibles : The ousted leader visits the Indian border in her first public appearance since 2024, ahead of a planned return home from self-imposed exile."
-    }
-  },
-  "https://globalnews.ca/news/12207970/bolduc-plays-ot-hero-again-as-canadiens-sink-stars/": {
-    "en": {
-      "title": "Bolduc plays OT hero again as Canadiens sink Stars",
-      "summary": "Zachary Bolduc scored with nine seconds left in overtime, leading the Montreal Canadiens to a 3-2 win over the Dallas Stars at the Bell Centre on Sunday.",
-      "article": "Informação disponível: Zachary Bolduc scored with nine seconds left in overtime, leading the Montreal Canadiens to a 3-2 win over the Dallas Stars at the Bell Centre on Sunday."
     }
   },
   "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
@@ -402,6 +356,11 @@
     "pt": {
       "title": "Reunião de liderança do PCC sublinha ações para preparar o caminho para o congresso do Partido",
       "summary": "Uma reunião da liderança do Partido Comunista da China (PCC) sublinhou a necessidade de perseverar na auto-governação plena e rigorosa do Partido e tomar ações concretas para preparar o caminho para a realização do 21º Congresso Nacional do PCC. Xi Jinping, secretário-geral do Comité Central do PCC, proferiu um discurso importante enquanto presidia a uma reunião de crítica e autocrítica do Bureau Político do Comité Central do PCC, realizada entre quinta e sexta-feira. Os membros do Bureau Político falaram por turnos, participando em trocas francas e abertas. As suas declarações centraram-se em cinco áreas-chave onde assumiram a liderança, incluindo o fortalecimento da lealdade ao Partido e a defesa da liderança centralizada e unificada do Comité Central do Partido, bem como o estabelecimento e a prática de uma compreensão correta do desempenho da governação, entre outras. A reunião observou que, apesar dos desafios formidáveis a nível interno e externo, novos progressos e realizações foram feitos na causa do Partido e do país est",
+      "article": "Informação disponível: A meeting of the Communist Party of China (CPC) leadership has stressed the need to persevere in full and rigorous Party self-governance and take concrete actions to pave the way for the convening of the 21st CPC National Congress. Xi Jinping, general secretary of the CPC Central Committee, delivered an important speech while chairing a criticism and self-criticism meeting of the Political Bureau of the CPC Central Committee, held from Thursday to Friday. Members of the Political Bureau spoke in turn, engaging in frank and open exchanges. Their remarks focused on five key areas where they took the lead, including strengthening loyalty to the Party and upholding the Party Central Committee's centralized, unified leadership, as well as establishing and practicing a correct understanding of governance performance, among others. The meeting noted that despite formidable challenges at home and abroad, new progress and achievements have been made in the cause of the Party and the country thi"
+    },
+    "en": {
+      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
+      "summary": "A meeting of the Communist Party of China (CPC) leadership has stressed the need to persevere in full and rigorous Party self-governance and take concrete actions to pave the way for the convening of the 21st CPC National Congress. Xi Jinping, general secretary of the CPC Central Committee, delivered an important speech while chairing a criticism and self-criticism meeting of the Political Bureau of the CPC Central Committee, held from Thursday to Friday. Members of the Political Bureau spoke in turn, engaging in frank and open exchanges. Their remarks focused on five key areas where they took the lead, including strengthening loyalty to the Party and upholding the Party Central Committee's centralized, unified leadership, as well as establishing and practicing a correct understanding of governance performance, among others. The meeting noted that despite formidable challenges at home and abroad, new progress and achievements have been made in the cause of the Party and the country thi",
       "article": "Informação disponível: A meeting of the Communist Party of China (CPC) leadership has stressed the need to persevere in full and rigorous Party self-governance and take concrete actions to pave the way for the convening of the 21st CPC National Congress. Xi Jinping, general secretary of the CPC Central Committee, delivered an important speech while chairing a criticism and self-criticism meeting of the Political Bureau of the CPC Central Committee, held from Thursday to Friday. Members of the Political Bureau spoke in turn, engaging in frank and open exchanges. Their remarks focused on five key areas where they took the lead, including strengthening loyalty to the Party and upholding the Party Central Committee's centralized, unified leadership, as well as establishing and practicing a correct understanding of governance performance, among others. The meeting noted that despite formidable challenges at home and abroad, new progress and achievements have been made in the cause of the Party and the country thi"
     }
   },
@@ -426,20 +385,6 @@
       "article": "Available information: A man is missing and three others have been rescued after their boat capsized in the Murray River this evening."
     }
   },
-  "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba": {
-    "pt": {
-      "title": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
-      "summary": "Integrantes ou futuros membros do governo do presidente Luiz Inácio Lula da Silva repudiaram os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana na madrugada desta segunda-feira (28). Donald Trump anunciou o ataque e disse que, mesmo sem provas oficiais, o objetivo foi eliminar o programa “ofensivo” de drones e mísseis cubanos. “Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais poderoso e severo será desferido contra ela”. Notícias relacionadas: Líderes mundiais condenam ataques dos EUA contra Cuba. Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Em seu perfil na rede social X, a deputada federal Gleisi Hoffmann (PT-PR), indicada para assumir o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, citou total repúdio à ação militar estadunidense. Segundo ela, o Brasil já havia alertado que o uso ",
-      "article": "Informação disponível: Integrantes ou futuros membros do governo do presidente Luiz Inácio Lula da Silva repudiaram os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana na madrugada desta segunda-feira (28). Donald Trump anunciou o ataque e disse que, mesmo sem provas oficiais, o objetivo foi eliminar o programa “ofensivo” de drones e mísseis cubanos. “Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais poderoso e severo será desferido contra ela”. Notícias relacionadas: Líderes mundiais condenam ataques dos EUA contra Cuba. Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Em seu perfil na rede social X, a deputada federal Gleisi Hoffmann (PT-PR), indicada para assumir o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, citou total repúdio à ação militar estadunidense. Segundo ela, o Brasil já havia alertado que o uso"
-    }
-  },
-  "https://globalnews.ca/news/12208143/russia-strikes-deaths-before-2nd-ceasefire/": {
-    "en": {
-      "title": "Russian strikes kill 4 in Ukraine ahead of 2nd temporary ceasefire",
-      "summary": "New pauses in fighting between Russia and Ukraine are planned from Dec. 31 to Jan. 2 for New Year’s and from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-      "article": "Available information: New pauses in fighting between Russia and Ukraine are planned from Dec. 31 to Jan. 2 for New Year’s and from Jan. 6 to Jan. 8 for Orthodox Christmas."
-    }
-  },
   "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html": {
     "pt": {
       "title": "Liveblog sobre o ataque dos EUA: ++ Cuba rompe relações diplomáticas com os EUA ++",
@@ -447,25 +392,16 @@
       "article": "Informação disponível: O governo cubano condenou o ataque dos EUA ao seu país. De acordo com o secretário de Estado dos EUA, Rubio, o ataque a Cuba teve como alvo o programa de drones do país.[ mais ]"
     }
   },
-  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaTZzejg0WlZRbWJVcXJDYzVmQUUyc2VjMkJWS0ZPU1p1YjJBM0ZGYm5wbnlJYnd6eTBRTFluX1RWem9SNmo4QVRHdWZaTGRzN2lvdlBHajloS0VJM3JFdjA3cHhwRFQ3QmhuRi1fSHVOYnNnR3JDaEZxRElLUG9fbEtwOFRIbnY0SHVqdnRxXzZrLVZDR081ai1qUUhwS0NQaEF2TE51YmdJY3lLRFJVaUlVcklEU3lLbjlPSngtN3JudkxyV0hwRDNVVFp6VHJXeXdacHk5MEpMSjBrSGx5Wm9HblU3bnI4a3NTVVBJZ21TUHAtaE02QW9wMTJxWW8?oc=5": {
-    "en": {
-      "title": "2027 Presidential Election: what are the powers of the French president compared to other European leaders - Touteleurope.eu",
-      "summary": "2027 Presidential Election: what are the powers of the French president compared to other European leaders Touteleurope.eu",
-      "article": "Available information: 2027 Presidential Election: what are the powers of the French president compared to other European leaders Touteleurope.eu"
-    }
-  },
   "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss": {
     "fr": {
       "title": "Le Royaume-Uni « préoccupé » après une frappe militaire américaine contre Cuba",
       "summary": "Le président américain Donald Trump a déclaré que la frappe de lundi à La Havane visait à détruire le « programme offensif de drones et de missiles » de Cuba.",
       "article": "Informations disponibles : Le président américain Donald Trump a déclaré que la frappe de lundi à La Havane visait à détruire le « programme offensif de drones et de missiles » de Cuba."
-    }
-  },
-  "https://www.thehindu.com/news/national/andhra-pradesh/rajamahendravaram-mp-seeks-29530-crore-for-yerrakaluva-river-rejuvenation/article71865129.ece": {
+    },
     "pt": {
-      "title": "Deputada de Rajamahendravaram pede 295,30 milhões de rupias para a revitalização do rio Yerrakaluva",
-      "summary": "Numa representação apresentada ao Ministro da União, ela afirma que as obras de revitalização serão fundamentais para evitar a submersão de culturas e manter as aldeias ao longo do rio Godavari ligadas ao continente",
-      "article": "Informação disponível: Numa representação apresentada ao Ministro da União, ela afirma que as obras de revitalização serão fundamentais para evitar a submersão de culturas e manter as aldeias ao longo do rio Godavari ligadas ao continente"
+      "title": "Reino Unido 'preocupado' após ataque militar dos EUA a Cuba",
+      "summary": "O presidente dos EUA, Donald Trump, diz que o ataque de segunda-feira a Havana teve como objetivo destruir o \"programa ofensivo de drones e mísseis\" de Cuba.",
+      "article": "Informação disponível: O presidente dos EUA, Donald Trump, diz que o ataque de segunda-feira a Havana teve como objetivo destruir o \"programa ofensivo de drones e mísseis\" de Cuba."
     }
   },
   "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/": {
@@ -473,13 +409,11 @@
       "title": "Man indicted over kidnap of high schooler and abandonment of two bodies",
       "summary": "Police continue to investigate the case, believing the suspect knows how the high school student and a 19-year-old university student each died.",
       "article": "Informação disponível: Police continue to investigate the case, believing the suspect knows how the high school student and a 19-year-old university student each died."
-    }
-  },
-  "https://www.rtp.pt/noticias/mundo/ministro-da-administracao-interna-diz-que-numeros-da-sinistralidade-sao-dramaticamente-elevados_n1788106": {
-    "pt": {
-      "title": "Ministro da Administração Interna diz que números da sinistralidade são dramaticamente elevados",
-      "summary": "O ministro da Administração Interna afirmou hoje que os números da sinistralidade rodoviária continuam a ser \"dramaticamente elevados\" e garantiu que o Governo vai reforçar a prevenção, a fiscalização e a repressão, anunciando novidades para os próximos dias.",
-      "article": "Informação disponível: O ministro da Administração Interna afirmou hoje que os números da sinistralidade rodoviária continuam a ser \"dramaticamente elevados\" e garantiu que o Governo vai reforçar a prevenção, a fiscalização e a repressão, anunciando novidades para os próximos dias."
+    },
+    "fr": {
+      "title": "Un homme inculpé pour l'enlèvement d'une lycéenne et l'abandon de deux corps",
+      "summary": "La police poursuit son enquête sur l'affaire, estimant que le suspect sait comment la lycéenne et un étudiant universitaire de 19 ans sont morts.",
+      "article": "Informations disponibles : Police continue to investigate the case, believing the suspect knows how the high school student and a 19-year-old university student each died."
     }
   },
   "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel": {
@@ -494,6 +428,11 @@
       "title": "Dix questions cruciales alors que l'Afrique du Sud se dirige vers des élections à haut risque - Daily Maverick",
       "summary": "Dix questions cruciales alors que l'Afrique du Sud se dirige vers des élections à haut risque Daily Maverick",
       "article": "Information disponible : Ten critical questions as South Africa heads into high-stakes poll Daily Maverick"
+    },
+    "pt": {
+      "title": "Dez perguntas críticas enquanto a África do Sul caminha para eleições de alto risco - Daily Maverick",
+      "summary": "Dez perguntas críticas enquanto a África do Sul caminha para eleições de alto risco Daily Maverick",
+      "article": "Informação disponível: Ten critical questions as South Africa heads into high-stakes poll Daily Maverick"
     }
   },
   "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536": {
@@ -503,32 +442,100 @@
       "article": "Informação disponível: Sob o manto da noite, jatos militares dos EUA lançam \"ataques de precisão\" contra um estaleiro em Havana que Donald Trump afirma ter abrigado o \"programa ofensivo de drones e mísseis\" da ilha."
     }
   },
-  "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba": {
-    "en": {
-      "title": "World leaders condemn US attacks against Cuba",
-      "summary": "Several global leaders condemned on this Monday (28) the United States military attacks against Cuba. Earlier, Brazil, Russia, and Iran considered the US military action against military installations and a local naval shipyard located in the Cuban capital to be a violation of international law. President Donald Trump announced the attack and said that, even without official evidence, the objective was to eliminate the \"offensive\" Cuban drone and missile program. Related news: Cuba will react with force, but will avoid military escalation, says Díaz-Canel. Brazil condemns US attacks on Cuba: \"flagrant violation\". Russia and Iran condemn United States attacks against Cuba. \"If Cuba makes any offensive movement against the US, a much more powerful and severe attack will be unleashed against it,\" Trump emphasized. China The Chinese government condemned the attacks and classified the action as \"a serious violation\" of international law, Cuba's sovereignty, and the purposes and principles of the United Nations Charter",
-      "article": "Available information: Several global leaders condemned on this Monday (28) the United States military attacks against Cuba. Earlier, Brazil, Russia, and Iran considered the US military action against military installations and a local naval shipyard located in the Cuban capital to be a violation of international law. President Donald Trump announced the attack and said that, even without official evidence, the objective was to eliminate the \"offensive\" Cuban drone and missile program. Related news: Cuba will react with force, but will avoid military escalation, says Díaz-Canel. Brazil condemns US attacks on Cuba: \"flagrant violation\". Russia and Iran condemn United States attacks against Cuba. \"If Cuba makes any offensive movement against the US, a much more powerful and severe attack will be unleashed against it,\" Trump emphasized. China The Chinese government condemned the attacks and classified the action as \"a serious violation\" of international law, Cuba's sovereignty, and the purposes and principles of the United Nations Charter"
-    }
-  },
-  "https://globalnews.ca/news/12207739/call-of-the-wilde-montreal-canadiens-rise-above-injury-updates-to-shade-the-dallas-stars-in-overtime/": {
-    "fr": {
-      "title": "Call of the Wilde : les Canadiens de Montréal surmontent les bulletins de blessures pour battre de justesse les Dallas Stars en prolongation",
-      "summary": "Lors de la première nuit sans Dylan Larkin, Juraj Slafkovsky et Ivan Demidov, les Canadiens ont travaillé dur et ont joué intelligemment. Le match s'est poursuivi en prolongation, les Canadiens l'emportant 3-2.",
-      "article": "Informations disponibles : Lors de la première nuit sans Dylan Larkin, Juraj Slafkovsky et Ivan Demidov, les Canadiens ont travaillé dur et ont joué intelligemment. Le match s'est poursuivi en prolongation, les Canadiens l'emportant 3-2."
-    }
-  },
   "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html": {
     "en": {
       "title": "Liveblog: At least two dead after building collapse in Leverkusen",
       "summary": "In Leverkusen, an apartment building has collapsed following an explosion. So far there are at least two dead and four injured, and several people are still missing. All info in the liveblog, [more]",
       "article": "Available information: In Leverkusen, an apartment building has collapsed following an explosion. So far there are at least two dead and four injured, and several people are still missing. All info in the liveblog, [more]"
+    },
+    "fr": {
+      "title": "Liveblog : les enquêteurs privilégient la piste intentionnelle ou la négligence après l'effondrement d'un immeuble à Leverkusen",
+      "summary": "À Leverkusen, un immeuble résidentiel s'est effondré à la suite d'une explosion. Selon les informations de la WDR, les enquêteurs privilégient la piste intentionnelle ou la négligence. Jusqu'à présent, on dénombre au moins deux morts et quatre blessés. Toutes les informations dans le liveblog, [ en savoir plus ]",
+      "article": "Informations disponibles : À Leverkusen, un immeuble résidentiel s'est effondré à la suite d'une explosion. Jusqu'à présent, on dénombre au moins deux morts et quatre blessés, et plusieurs personnes sont toujours portées manquantes. Toutes les informations dans le liveblog, [ en savoir plus ]"
     }
   },
-  "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRHdNWFpYOURWZ3NzOUtVeUxaV3hwX3lTd3NzazR0UHcyZ0dVM2plUmVKSWNOTS01TUZUbl8yRHVyWWI1ZkpyUHh1bWhxSi02bVBtbVpRc2kxX3JnaFlpOGJkc3NxTHZ2anNERHpkd1JvVFZpb0tKQ2NvRWJWMXQ0SnZReGZLMHdqSEpJN3VEQXM3dzJPakhONjhXQk1nTVNaMllJQTliUjgxMmdqTkxBUlZqTFdRLWVOdF9hTE1aem8wVXo5NjlScG91alNkOEw0TWZTUncxeXJ3RW1HTUg1QXQ0Ym1LbFN3d19Pb0RWQmFOVGxncnVjZldZU0stT3pnbG4tUktlUlJuX1BOb2hjcg?oc=5": {
+  "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058": {
+    "pt": {
+      "title": "A porta dos Socceroos ainda pode estar aberta para Muscat após a saída de Popovic",
+      "summary": "A Federação de Futebol da Austrália pode nomear um treinador interino para os Socceroos para substituir Tony Popovic, permitindo que Kevin Muscat assuma potencialmente o cargo quando estiver disponível.",
+      "article": "Informação disponível: A Federação de Futebol da Austrália pode nomear um treinador interino para os Socceroos para substituir Tony Popovic, permitindo que Kevin Muscat assuma potencialmente o cargo quando estiver disponível."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos": {
+    "pt": {
+      "title": "Réveillon em Copacabana terá espetáculo de drones e 12 minutos de fogo de artifício",
+      "summary": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de fogo de artifício, um bailado de 2.027 drones e concertos de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro. Chamado de Palco Rio, o espaço que receberá os concertos terá 50 metros de frente e 18 metros de altura, cerca de sete metros a mais do que na edição anterior, além de 1.700 metros quadrados de painéis de LED. Segundo os organizadores, será o maior palco alguma vez construído para o Réveillon na praia. Notícias relacionadas: Despedimentos na Sabesp após privatização afetam a qualidade da água. Filmagens indicam que incêndio em loja no Rio foi criminoso. Idosa morre e quatro ficam feridos em incêndio num lar em SP. As apresentações com drones serão divididas em dois momentos. A primeira ocorrerá minutos antes da meia-noite e será inspirada no universo de Harry Potter e a Pedra Filosofal, série de televisão baseada nos livros da escritora J. K. Rowling",
+      "article": "Informação disponível: A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de fogo de artifício, um bailado de 2.027 drones e concertos de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e da escola de samba Unidos do Viradouro. Chamado de Palco Rio, o espaço que receberá os concertos terá 50 metros de frente e 18 metros de altura, cerca de sete metros a mais do que na edição anterior, além de 1.700 metros quadrados de painéis de LED. Segundo os organizadores, será o maior palco alguma vez construído para o Réveillon na praia. Notícias relacionadas: Despedimentos na Sabesp após privatização afetam a qualidade da água. Filmagens indicam que incêndio em loja no Rio foi criminoso. Idosa morre e quatro ficam feridos em incêndio num lar em SP. As apresentações com drones serão divididas em dois momentos. A primeira ocorrerá minutos antes da meia-noite e será inspirada no universo de Harry Potter e a Pedra Filosofal, série de televisão baseada nos livros da escritora J. K. Rowling"
+    }
+  },
+  "https://globalnews.ca/news/12207731/cash-on-hand-cyberattack-polling/": {
+    "en": {
+      "title": "Most Canadians have taken out cash in case of cyberattack: poll",
+      "summary": "Numerous cyberattacks have hit governments, hospitals, banks and other services with the federal government urging Canadians to have cash on hand for emergencies.",
+      "article": "Available information: Numerous cyberattacks have hit governments, hospitals, banks and other services with the federal government urging Canadians to have cash on hand for emergencies."
+    }
+  },
+  "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire": {
+    "en": {
+      "title": "In New Caledonia, hundreds of guests gathered for a solidarity New Year's Eve",
+      "summary": "In New Caledonia, nearly 300 guests participated in the solidarity Christmas Eve dinner. For eight years, the \"bougna of the heart\" has brought together families from throughout the Vallée-du-Tir agglomeration. On the menu: dozens of bougnas, the emblematic Kanak dish cooked slowly in banana leaves.",
+      "article": "Available information: In New Caledonia, nearly 300 guests participated in the solidarity Christmas Eve dinner. For eight years, the \"bougna of the heart\" has brought together families from throughout the Vallée-du-Tir agglomeration. On the menu: dozens of bougnas, the emblematic Kanak dish cooked slowly in banana leaves."
+    }
+  },
+  "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece": {
     "fr": {
-      "title": "France : le gouvernement ouvre la voie à une modification des dates de la présidentielle - Libération",
-      "summary": "France : le gouvernement ouvre la voie à une modification des dates de la présidentielle Libération",
-      "article": "Information disponible : France : le gouvernement ouvre la voie à une modification des dates de la présidentielle Libération"
+      "title": "Le département des forêts intensifie sa surveillance après un signalement de léopard à Panunda, à Kannur",
+      "summary": "Le premier signalement provenait de Panunda, où un résident a affirmé avoir vu un léopard près de chez lui vers minuit dimanche",
+      "article": "Informations disponibles : The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday"
+    }
+  },
+  "https://www.rtp.pt/noticias/pais/mocambique-portugal-condena-extrema-violencia-e-intolerancia-religiosa_n1788214": {
+    "en": {
+      "title": "Mozambique. Portugal condemns \"extreme violence and religious intolerance\"",
+      "summary": "The Minister of State and Foreign Affairs of Portugal today condemned the terrorist attack that killed dozens of people in the Niassa province of Mozambique, criticizing \"this act of extreme violence and religious intolerance\".",
+      "article": "Available information: The Minister of State and Foreign Affairs of Portugal today condemned the terrorist attack that killed dozens of people in the Niassa province of Mozambique, criticizing \"this act of extreme violence and religious intolerance\"."
+    }
+  },
+  "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine": {
+    "en": {
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level. (Image credit: Alex Brandon)",
+      "article": "**The Monroe Doctrine and Donald Trump's foreign policy**\n\nDonald Trump's administration resorted to the Monroe Doctrine to substantiate its stance regarding Cuba. This historical reference, which has served as a basis for United States intervention in Latin America and other regions, has now been elevated to a new level by the current political context.\n\nThe Monroe Doctrine, originally established by President James Monroe, constitutes a fundamental pillar in the history of North American foreign policy. Its initial purpose was to define a sphere of influence that would discourage the interference of foreign powers in the Western Hemisphere. Over the decades, this principle has been interpreted and adapted by various leaders, shaping the way Washington interacts with its geographical neighbors.\n\nOne of the most significant developments of this doctrine occurred with Theodore Roosevelt. President Roosevelt expanded the scope of the original policy, giving it a dimension that facilitated direct United States intervention in the internal affairs of Latin American nations. This interpretation, often associated with the \"Roosevelt Corollary,\" consolidated the idea that the United States could act as a police force in the region, justifying military or diplomatic actions in the name of stability or the protection of its strategic interests.\n\nCurrent use of this doctrine by Donald Trump, specifically regarding Cuba, represents a reactivation of concepts dating back to the 19th and early 20th centuries. By invoking this legacy, the North American administration seeks to legitimize a more assertive and interventionist approach. The strategy reflects a historical continuity in which the Monroe Doctrine is used as an instrument of justification for political and economic pressure on governments that Washington considers contrary to its objectives.\n\nAnalysis of the trajectory of this policy reveals that, although the global context has undergone profound changes since the era of Monroe and Roosevelt, the logic of intervention remains present. The invocation made by Trump is not an isolated event, but rather the application of a long-standing doctrine, adapted to the demands and priorities of the present day. The relationship between the United States and Latin America thus continues to be defined by this conceptual framework, which places regional sovereignty under the aegis of North American influence, as established by its predecessors."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376": {
+    "fr": {
+      "title": "L'insecte sud-américain qui préserve les voies navigables du Queensland des mauvaises herbes",
+      "summary": "Dans de grands réservoirs d'eau sur un terrain vague dans le nord de Brisbane, des scientifiques élèvent des charançons pour empêcher une mauvaise herbe envahissante de se propager.",
+      "article": "Informação disponível: Dans de grands réservoirs d'eau sur un terrain vague dans le nord de Brisbane, des scientifiques élèvent des charançons pour empêcher une mauvaise herbe envahissante de se propager."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba": {
+    "en": {
+      "title": "Protesters burn US flag in protest against attack on Cuba",
+      "summary": "Protesters burned a United States flag in front of the US Embassy in Brasília on Monday morning (28), during a protest rejecting the US military offensive against Havana, announced hours earlier by President Donald Trump. At the protest, observed from a distance by the Military Police of the Federal District, the leader of the Association of Cubans Resident in Brazil (Ancreb), Sol Elena Rodriguez, who has lived in Brazil for 30 years, spoke about the anguish she has felt since early this morning and expressed support for everyone living on the Caribbean island. Related news: UN Secretary-General condemns US military aggression against Cuba. Brazil condemns US attacks on Cuba: \"blatant violation\". At the microphone, she reported that she began receiving local news through relatives and former neighbors she left behind in her homeland. >> Follow the Agência Brasil channel on WhatsApp \"Everyone is very strong there! They will not admit a military intervention and will fight to the last co",
+      "article": "Available information: Protesters burned a United States flag in front of the US Embassy in Brasília on Monday morning (28), during a protest rejecting the US military offensive against Havana, announced hours earlier by President Donald Trump. At the protest, observed from a distance by the Military Police of the Federal District, the leader of the Association of Cubans Resident in Brazil (Ancreb), Sol Elena Rodriguez, who has lived in Brazil for 30 years, spoke about the anguish she has felt since early this morning and expressed support for everyone living on the Caribbean island. Related news: UN Secretary-General condemns US military aggression against Cuba. Brazil condemns US attacks on Cuba: \"blatant violation\". At the microphone, she reported that she began receiving local news through relatives and former neighbors she left behind in her homeland. >> Follow the Agência Brasil channel on WhatsApp \"Everyone is very strong there! They will not admit a military intervention and will fight to the last co"
+    }
+  },
+  "https://globalnews.ca/news/12208408/strathmore-temporary-water-line-warning/": {
+    "fr": {
+      "title": "Strathmore exhorte la population à éviter une conduite d'eau temporaire après l'impact d'une motoneige",
+      "summary": "Strathmore indique que la conduite temporaire est dissimulée par la neige et transporte de l'eau sous forte pression, avertissant que des dommages au tuyau pourraient s'avérer fatals et priver la ville d'eau.",
+      "article": "Information disponible : Strathmore indique que la conduite temporaire est dissimulée par la neige et transporte de l'eau sous forte pression, avertissant que des dommages au tuyau pourraient s'avérer fatals et priver la ville d'eau."
+    }
+  },
+  "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html": {
+    "pt": {
+      "title": "FAQ: Porque é que Trump ataca Cuba exatamente agora",
+      "summary": "Houve especulação durante semanas. Na noite passada, os Estados Unidos atacaram alvos em Cuba. Porquê agora e com que objetivo? [ mais ]",
+      "article": "Informação disponível: Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel? [ mehr ]"
+    }
+  },
+  "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes": {
+    "fr": {
+      "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+      "summary": "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris.",
+      "article": "Informations disponibles : Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris."
     }
   }
 }
