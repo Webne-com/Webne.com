@@ -206,23 +206,6 @@
       "article": "Available information: The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country. (Image credit: Yuki Iwamura)"
     }
   },
-  "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss": {
-    "fr": {
-      "title": "Les passagers ferroviaires de certaines régions du Royaume-Uni invités à ne pas voyager en raison de perturbations et de services « extrêmement chargés »",
-      "summary": "Les autorités ferroviaires ont mis en garde contre de « graves perturbations » sur des lignes populaires dans le nord de l'Angleterre et vers l'Écosse.",
-      "article": "Informação disponível: Services are expected to be \"exceptionally busy\", rail authorities have said."
-    },
-    "pt": {
-      "title": "Passageiros ferroviários em partes do Reino Unido instados a não viajar devido a perturbações e serviços \"extremamente movimentados\"",
-      "summary": "As autoridades ferroviárias avisaram sobre \"perturbações graves\" em rotas populares no norte de Inglaterra e para a Escócia.",
-      "article": "Informação disponível: Services are expected to be \"exceptionally busy\", rail authorities have said."
-    },
-    "en": {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "article": "Available information: Services are expected to be \"exceptionally busy\", rail authorities have said."
-    }
-  },
   "https://www.rfi.fr/pt/%C3%A1frica/20261227-camar%C3%B5es-debandada-provoca-nove-mortos-antes-de-concerto-do-rapper-tiakola": {
     "fr": {
       "title": "Cameroun : Une bousculade fait neuf morts avant un concert du rappeur Tiakola",
@@ -259,13 +242,6 @@
       "title": "\"The Guardians of Lousã Mountain\". Young entrepreneurs try to halt abandonment",
       "summary": "In the Lousã Mountain, after fire and storms, abandonment continues to be one of the biggest problems. But there are those who swim against the current.",
       "article": "Available information: In the Lousã Mountain, after fire and storms, abandonment continues to be one of the biggest problems. But there are those who swim against the current."
-    }
-  },
-  "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss": {
-    "fr": {
-      "title": "Greaves entre dans l'histoire en s'imposant pour atteindre les 16es de finale",
-      "summary": "Beau Greaves entre dans l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde PDC grâce à une victoire impressionnante de 4-2 contre Jack Drayton.",
-      "article": "Informations disponibles : Beau Greaves entre dans l'histoire en devenant la première femme à atteindre les 16es de finale du Championnat du monde PDC grâce à une victoire impressionnante de 4-2 contre Jack Drayton."
     }
   },
   "https://news.cgtn.com/news/2026-12-25/China-warns-Japan-overturning-war-crimes-sign-of-history-repetition-1Ta8XOYASJy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
@@ -378,13 +354,6 @@
       "article": "Informations disponibles : Paul Nowak a déclaré à la BBC que le Premier ministre ne parviendrait pas à offrir aux employés le « répit » promis, à moins de « mettre plus d'argent dans les poches des travailleurs »."
     }
   },
-  "https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674": {
-    "en": {
-      "title": "Man missing after boat capsizes in Murray River, New South Wales",
-      "summary": "A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.",
-      "article": "Available information: A man is missing and three others have been rescued after their boat capsized in the Murray River this evening."
-    }
-  },
   "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html": {
     "pt": {
       "title": "Liveblog sobre o ataque dos EUA: ++ Cuba rompe relações diplomáticas com os EUA ++",
@@ -402,6 +371,11 @@
       "title": "Reino Unido 'preocupado' após ataque militar dos EUA a Cuba",
       "summary": "O presidente dos EUA, Donald Trump, diz que o ataque de segunda-feira a Havana teve como objetivo destruir o \"programa ofensivo de drones e mísseis\" de Cuba.",
       "article": "Informação disponível: O presidente dos EUA, Donald Trump, diz que o ataque de segunda-feira a Havana teve como objetivo destruir o \"programa ofensivo de drones e mísseis\" de Cuba."
+    },
+    "en": {
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+      "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
+      "article": "Available information: US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\"."
     }
   },
   "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/": {
@@ -435,13 +409,6 @@
       "article": "Informação disponível: Ten critical questions as South Africa heads into high-stakes poll Daily Maverick"
     }
   },
-  "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536": {
-    "pt": {
-      "title": "EUA lançam 'ataques de precisão' em Cuba em operação de 32 bombas",
-      "summary": "Sob o manto da noite, jatos militares dos EUA lançam \"ataques de precisão\" contra um estaleiro em Havana que Donald Trump afirma ter abrigado o \"programa ofensivo de drones e mísseis\" da ilha.",
-      "article": "Informação disponível: Sob o manto da noite, jatos militares dos EUA lançam \"ataques de precisão\" contra um estaleiro em Havana que Donald Trump afirma ter abrigado o \"programa ofensivo de drones e mísseis\" da ilha."
-    }
-  },
   "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html": {
     "en": {
       "title": "Liveblog: At least two dead after building collapse in Leverkusen",
@@ -452,6 +419,11 @@
       "title": "Liveblog : les enquêteurs privilégient la piste intentionnelle ou la négligence après l'effondrement d'un immeuble à Leverkusen",
       "summary": "À Leverkusen, un immeuble résidentiel s'est effondré à la suite d'une explosion. Selon les informations de la WDR, les enquêteurs privilégient la piste intentionnelle ou la négligence. Jusqu'à présent, on dénombre au moins deux morts et quatre blessés. Toutes les informations dans le liveblog, [ en savoir plus ]",
       "article": "Informations disponibles : À Leverkusen, un immeuble résidentiel s'est effondré à la suite d'une explosion. Jusqu'à présent, on dénombre au moins deux morts et quatre blessés, et plusieurs personnes sont toujours portées manquantes. Toutes les informations dans le liveblog, [ en savoir plus ]"
+    },
+    "pt": {
+      "title": "Liveblog: Investigadores suspeitam de dolo ou negligência após desabamento de edifício em Leverkusen",
+      "summary": "Em Leverkusen, um prédio de apartamentos desabou após uma explosão. Segundo informações do WDR, os investigadores suspeitam de dolo ou negligência. Até agora, há pelo menos dois mortos e quatro feridos. Toda a informação no liveblog,[ mais ]",
+      "article": "Informação disponível: Em Leverkusen, um prédio de apartamentos desabou após uma explosão. Até agora, há pelo menos dois mortos e quatro feridos, e várias pessoas continuam desaparecidas. Toda a informação no liveblog,[ mais ]"
     }
   },
   "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058": {
@@ -480,6 +452,11 @@
       "title": "In New Caledonia, hundreds of guests gathered for a solidarity New Year's Eve",
       "summary": "In New Caledonia, nearly 300 guests participated in the solidarity Christmas Eve dinner. For eight years, the \"bougna of the heart\" has brought together families from throughout the Vallée-du-Tir agglomeration. On the menu: dozens of bougnas, the emblematic Kanak dish cooked slowly in banana leaves.",
       "article": "Available information: In New Caledonia, nearly 300 guests participated in the solidarity Christmas Eve dinner. For eight years, the \"bougna of the heart\" has brought together families from throughout the Vallée-du-Tir agglomeration. On the menu: dozens of bougnas, the emblematic Kanak dish cooked slowly in banana leaves."
+    },
+    "fr": {
+      "title": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+      "summary": "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas, l'emblématique plat kanak cuit à l'étouffée dans des feuilles de bananier.",
+      "article": "Informação disponível: En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas, l'emblématique plat kanak cuit à l'étouffée dans des feuilles de bananier."
     }
   },
   "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece": {
@@ -487,13 +464,6 @@
       "title": "Le département des forêts intensifie sa surveillance après un signalement de léopard à Panunda, à Kannur",
       "summary": "Le premier signalement provenait de Panunda, où un résident a affirmé avoir vu un léopard près de chez lui vers minuit dimanche",
       "article": "Informations disponibles : The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday"
-    }
-  },
-  "https://www.rtp.pt/noticias/pais/mocambique-portugal-condena-extrema-violencia-e-intolerancia-religiosa_n1788214": {
-    "en": {
-      "title": "Mozambique. Portugal condemns \"extreme violence and religious intolerance\"",
-      "summary": "The Minister of State and Foreign Affairs of Portugal today condemned the terrorist attack that killed dozens of people in the Niassa province of Mozambique, criticizing \"this act of extreme violence and religious intolerance\".",
-      "article": "Available information: The Minister of State and Foreign Affairs of Portugal today condemned the terrorist attack that killed dozens of people in the Niassa province of Mozambique, criticizing \"this act of extreme violence and religious intolerance\"."
     }
   },
   "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine": {
@@ -510,13 +480,6 @@
       "article": "Informação disponível: Dans de grands réservoirs d'eau sur un terrain vague dans le nord de Brisbane, des scientifiques élèvent des charançons pour empêcher une mauvaise herbe envahissante de se propager."
     }
   },
-  "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba": {
-    "en": {
-      "title": "Protesters burn US flag in protest against attack on Cuba",
-      "summary": "Protesters burned a United States flag in front of the US Embassy in Brasília on Monday morning (28), during a protest rejecting the US military offensive against Havana, announced hours earlier by President Donald Trump. At the protest, observed from a distance by the Military Police of the Federal District, the leader of the Association of Cubans Resident in Brazil (Ancreb), Sol Elena Rodriguez, who has lived in Brazil for 30 years, spoke about the anguish she has felt since early this morning and expressed support for everyone living on the Caribbean island. Related news: UN Secretary-General condemns US military aggression against Cuba. Brazil condemns US attacks on Cuba: \"blatant violation\". At the microphone, she reported that she began receiving local news through relatives and former neighbors she left behind in her homeland. >> Follow the Agência Brasil channel on WhatsApp \"Everyone is very strong there! They will not admit a military intervention and will fight to the last co",
-      "article": "Available information: Protesters burned a United States flag in front of the US Embassy in Brasília on Monday morning (28), during a protest rejecting the US military offensive against Havana, announced hours earlier by President Donald Trump. At the protest, observed from a distance by the Military Police of the Federal District, the leader of the Association of Cubans Resident in Brazil (Ancreb), Sol Elena Rodriguez, who has lived in Brazil for 30 years, spoke about the anguish she has felt since early this morning and expressed support for everyone living on the Caribbean island. Related news: UN Secretary-General condemns US military aggression against Cuba. Brazil condemns US attacks on Cuba: \"blatant violation\". At the microphone, she reported that she began receiving local news through relatives and former neighbors she left behind in her homeland. >> Follow the Agência Brasil channel on WhatsApp \"Everyone is very strong there! They will not admit a military intervention and will fight to the last co"
-    }
-  },
   "https://globalnews.ca/news/12208408/strathmore-temporary-water-line-warning/": {
     "fr": {
       "title": "Strathmore exhorte la population à éviter une conduite d'eau temporaire après l'impact d'une motoneige",
@@ -529,6 +492,11 @@
       "title": "FAQ: Porque é que Trump ataca Cuba exatamente agora",
       "summary": "Houve especulação durante semanas. Na noite passada, os Estados Unidos atacaram alvos em Cuba. Porquê agora e com que objetivo? [ mais ]",
       "article": "Informação disponível: Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel? [ mehr ]"
+    },
+    "en": {
+      "title": "FAQ: Why Trump is attacking Cuba right now",
+      "summary": "There has been speculation for weeks. Last night, the US attacked targets in Cuba. Why now and with what goal? [ more ]",
+      "article": "Available information: There has been speculation for weeks. Last night, the US attacked targets in Cuba. Why now and with what goal? [ more ]"
     }
   },
   "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes": {
@@ -536,6 +504,118 @@
       "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
       "summary": "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris.",
       "article": "Informations disponibles : Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258": {
+    "en": {
+      "title": "Why has the US attacked Cuba now?",
+      "summary": "The United States has attacked Cuba using military F-35 fighter jets to launch \"precision strikes\" on a shipyard in the Cuban capital of Havana.",
+      "article": "Available information: The United States has attacked Cuba using military F-35 fighter jets to launch \"precision strikes\" on a shipyard in the Cuban capital of Havana."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar": {
+    "en": {
+      "title": "Moraes denies Silas Malafaia's visit to Bolsonaro under house arrest",
+      "summary": "Supreme Federal Court (STF) Justice Alexandre de Moraes denied a request on Monday (28) by Pastor Silas Malafaia (photo) to visit former President Jair Bolsonaro under house arrest. The justice decided to veto the visit, understanding that the meeting would have a \"political purpose\". Related news: Moraes denies sentence reduction for former congressman Daniel Silveira. Moraes reduces sentence for 47 more convicts of the January 8 attacks. Fachin proposes changing rules to curb injunction war in the STF. Moraes explained that Bolsonaro has his political rights suspended due to his definitive conviction in the coup plot criminal lawsuit and cannot engage in partisan political activity. \"In the present hypothesis, the defense did not present specific grounds for the visits. However, it is a notorious fact that the meeting with Silas Malafaia involves a dispute within the political spectrum linked to the convict, as widely reported by the press,\" he justified. Last year,",
+      "article": "Available information: Supreme Federal Court (STF) Justice Alexandre de Moraes denied a request on Monday (28) by Pastor Silas Malafaia (photo) to visit former President Jair Bolsonaro under house arrest. The justice decided to veto the visit, understanding that the meeting would have a \"political purpose\". Related news: Moraes denies sentence reduction for former congressman Daniel Silveira. Moraes reduces sentence for 47 more convicts of the January 8 attacks. Fachin proposes changing rules to curb injunction war in the STF. Moraes explained that Bolsonaro has his political rights suspended due to his definitive conviction in the coup plot criminal lawsuit and cannot engage in partisan political activity. \"In the present hypothesis, the defense did not present specific grounds for the visits. However, it is a notorious fact that the meeting with Silas Malafaia involves a dispute within the political spectrum linked to the convict, as widely reported by the press,\" he justified. Last year,"
+    }
+  },
+  "https://globalnews.ca/news/12208556/alberta-bc-special-avalanche-warning/": {
+    "pt": {
+      "title": "Aviso especial de avalanches prolongado para Alberta e o interior da Colúmbia Britânica devido ao elevado risco de deslizamento",
+      "summary": "A Avalanche Canada afirma que o aviso inclui Kananaskis Country e todos os parques nacionais de montanha de Alberta, incluindo Waterton, Banff e Jasper.",
+      "article": "Informação disponível: A Avalanche Canada afirma que o aviso inclui Kananaskis Country e todos os parques nacionais de montanha de Alberta, incluindo Waterton, Banff e Jasper."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "en": {
+      "title": "China's top political advisor pays official goodwill visit to Cambodia",
+      "summary": "China's top political advisor Wang Huning led a Communist Party of China (CPC) delegation on an official goodwill visit to Cambodia from Tuesday to Wednesday at the invitation of the Cambodian People's Party (CPP). During his stay in Phnom Penh, Wang, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and chairman of the National Committee of the Chinese People's Political Consultative Conference (CPPCC), met with Cambodian King Norodom Sihamoni, President of the National Assembly Khuon Sudary and Prime Minister Hun Manet separately, and held talks with CPP President and Senate President Samdech Techo Hun Sen. During his meeting with King Sihamoni, Wang said that China is ready to work with Cambodia to implement the important consensus reached by the leaders of the two countries and push for tangible and substantial progress in building an all-weather China-Cambodia community with a shared future in the new era. King Sihamoni affirmed his commitment",
+      "article": "Available information: China's top political advisor Wang Huning led a Communist Party of China (CPC) delegation on an official goodwill visit to Cambodia from Tuesday to Wednesday at the invitation of the Cambodian People's Party (CPP). During his stay in Phnom Penh, Wang, a member of the Standing Committee of the Political Bureau of the CPC Central Committee and chairman of the National Committee of the Chinese People's Political Consultative Conference (CPPCC), met with Cambodian King Norodom Sihamoni, President of the National Assembly Khuon Sudary and Prime Minister Hun Manet separately, and held talks with CPP President and Senate President Samdech Techo Hun Sen. During his meeting with King Sihamoni, Wang said that China is ready to work with Cambodia to implement the important consensus reached by the leaders of the two countries and push for tangible and substantial progress in building an all-weather China-Cambodia community with a shared future in the new era. King Sihamoni affirmed his commitment"
+    }
+  },
+  "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba": {
+    "en": {
+      "title": "Several rallies in France to denounce the American attack on Cuba",
+      "summary": "Demonstrators gathered Monday evening in several cities in France, at the call notably of the French Communist Party and La France insoumise, in support of the Cuban population and to protest against the American attack on the communist island, condemned by the entire political class.",
+      "article": "Available information: Demonstrators gathered Monday evening in several cities in France, at the call notably of the French Communist Party and La France insoumise, in support of the Cuban population and to protest against the American attack on the communist island, condemned by the entire political class."
+    }
+  },
+  "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece": {
+    "fr": {
+      "title": "Année de licenciements, salaires stagnants pour la classe salariée du Keralam",
+      "summary": "Conserver son emploi a été le plus grand défi dans le secteur informatique ; 2027 ne devrait pas être différent, affirment les technologues",
+      "article": "Informations disponibles : Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies"
+    }
+  },
+  "https://www.japantimes.co.jp/business/2026/12/29/markets/japan-ai-stock-small-cap/": {
+    "pt": {
+      "title": "O comércio de IA no Japão migra para software de pequena capitalização e empresas de cibersegurança",
+      "summary": "Os investidores estão a apostar que a crescente adoção da tecnologia irá impulsionar os lucros em empresas de cibersegurança e de software.",
+      "article": "Informação disponível: Investors are betting that growing adoption of the technology will boost earnings at cybersecurity and software firms."
+    }
+  },
+  "https://www.rfi.fr/pt/%C3%A1frica/20261216-pelo-menos-cinco-pessoas-morrem-no-qu%C3%A9nia-ap%C3%B3s-comer-carne-infectada-com-antraz": {
+    "fr": {
+      "title": "Au moins cinq personnes meurent au Kenya après avoir mangé de la viande infectée par l'anthrax",
+      "summary": "Cinq personnes sont décédées après avoir consommé de la viande d'un hippopotame contaminé par l'anthrax, selon des informations publiées ce mercredi par les autorités du comté de Kilifi, sur la côte du Kenya, où il existe actuellement une épidémie provoquée par cette charbonne « à la suite de la manipulation et de la consommation de la viande provenant de cet animal sauvage trouvé mort le 1er décembre 2026 ».",
+      "article": "**Cinq morts au Kenya après la consommation de viande d'hippopotame infectée par l'anthrax**\n\nLes autorités du comté de Kilifi, situé dans la zone côtière du Kenya, ont confirmé ce mercredi la mort de cinq personnes à la suite de la consommation de viande d'un hippopotame. L'animal, trouvé mort le 1er décembre 2026, était contaminé par la bactérie responsable de l'anthrax.\n\nSelon les informations officielles, le décès des victimes est directement lié à la manipulation et à l'ingestion de la viande de cet animal sauvage. L'incident a déclenché une épidémie d'anthrax dans la région, une maladie infectieuse grave qui, dans ce cas précis, a pour origine le contact direct avec le cadavre de l'hippopotame.\n\nL'anthrax, également connu sous le nom de charbonne, est une pathologie qui peut être transmise aux êtres humains par le contact avec des animaux infectés ou avec leurs sous-produits. La situation à Kilifi reflète les risques associés à la consommation de viande d'animaux trouvés morts en milieu sauvage, sans aucun type de contrôle sanitaire ou d'inspection vétérinaire.\n\nLes autorités locales surveillent la propagation de la maladie à la suite de cette épidémie. L'enquête indique que la consommation de la viande a été le facteur déterminant de la contamination des victimes. Jusqu'à présent, la communication officielle des autorités de Kilifi souligne la gravité de la situation, en alertant sur les dangers découlant de la manipulation de carcasses d'animaux sauvages qui meurent de causes inconnues.\n\nLe cas sert d'avertissement pour les communautés locales sur les risques de santé publique inhérents à la consommation de viande d'origine incertaine, en particulier lorsque l'animal est trouvé déjà sans vie. L'épidémie en cours dans le comté de Kilifi est gérée par les entités compétentes, qui cherchent à contenir la propagation de l'anthrax dans la zone côtière kényane, après l'issue tragique qui a fait cinq victimes.\n\nLa confirmation de la cause des morts, divulguée ce mercredi, établit un lien direct entre l'animal trouvé le 1er décembre et l'épidémie qui touche actuellement la population de cette région du Kenya. Les autorités continuent de suivre l'évolution de la situation sur le terrain, en maintenant l'accent sur la prévention de nouveaux cas de contagion."
+    }
+  },
+  "https://www.rtp.pt/noticias/pais/governo-deu-5-dias-ao-ihru-para-encontrar-solucao-para-idosa-despejada_v1788241": {
+    "pt": {
+      "title": "Governo deu 5 dias ao IHRU para encontrar solução para idosa despejada",
+      "summary": "O Governo deu 5 dias ao Instituto da Habitação e da Reabilitação Urbana para encontrar uma solução para o caso da mulher de 90 anos. A idosa tem ordem de despejo da casa onde vivia há mais de 60 anos em Lisboa.",
+      "article": "Informação disponível: O Governo deu 5 dias ao Instituto da Habitação e da Reabilitação Urbana para encontrar uma solução para o caso da mulher de 90 anos. A idosa tem ordem de despejo da casa onde vivia há mais de 60 anos em Lisboa."
+    }
+  },
+  "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike": {
+    "en": {
+      "title": "Cuban community in Miami celebrates U.S. attack on military installation in Cuba",
+      "summary": "Hundreds of members of the Cuban diaspora gathered in the streets of Little Havana, in Miami, to express their support for a recent military action carried out by the United States. The target of the operation was a military installation located on Cuban territory, an event that generated a wave of celebration among residents of that area in Florida.",
+      "article": "**Cuban community in Miami celebrates U.S. attack on military installation in Cuba**\n\nHundreds of members of the Cuban diaspora gathered in the streets of Little Havana, in Miami, to express their support for a recent military action carried out by the United States. The target of the operation was a military installation located on Cuban territory, an event that generated a wave of celebration among residents of that area in Florida.\n\nFor many of those present, this attack represents a sign of hope regarding political change on the island. The Cuban community in Miami has, over the years, demonstrated a feeling of frustration regarding the perception of inaction by North American authorities. Frequently, members of this diaspora have expressed the desire for the United States to adopt more assertive and concrete measures with the aim of bringing about the fall of the government led by the Communist Party in Cuba.\n\nThe gathering in Little Havana served as a stage for these voices, which have long demanded a more interventionist stance from Washington, to publicly express their contentment. The atmosphere in the streets reflected the accumulated despair of those who, for decades, have waited for a gesture they considered decisive to alter the political course of their country of origin.\n\nDespite the sensitive nature of the military operation, the reaction observed in Miami underscores the persistence of a strong emotional and political connection between the exiles and the internal situation in Cuba. The event highlights the divergence between U.S. foreign policy and the expectations of a significant portion of the Cuban-American community, which sees these military actions as a possible turning point.\n\nVisual coverage of the moment, recorded by photographer Rebecca Blackwell, documented the presence of hundreds of people who, through their public gathering, sought to validate the military strategy adopted by the United States. This episode illustrates the complexity of relations between the two countries and the role that the diaspora plays in the political pressure exerted on the U.S. government. The celebration in the streets of Miami is, above all, a reflection of the expectation of change that continues to define the daily lives of many Cubans living in the United States, in the hope that this attack is the first step in a broader process."
+    }
+  },
+  "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss": {
+    "fr": {
+      "title": "Brilliant Bedingham laisse l'Angleterre dans le besoin d'histoire",
+      "summary": "L'Angleterre devra marquer l'histoire pour remporter le deuxième Test contre l'Afrique du Sud après un 182 inspiré de David Bedingham lors du troisième jour à Centurion Park.",
+      "article": "Informação disponível: L'Angleterre devra marquer l'histoire pour remporter le deuxième Test contre l'Afrique du Sud après un 182 inspiré de David Bedingham lors du troisième jour à Centurion Park."
+    }
+  },
+  "https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408": {
+    "pt": {
+      "title": "Seta de besta 'por pouco falhou' agente da polícia após assaltos com aríete durante a noite",
+      "summary": "A Polícia do Território do Norte (NT Police) deteve nove pessoas, incluindo seis jovens, após um arsenal de armas, incluindo bestas e setas, ter sido alegadamente roubado de um estabelecimento em Darwin na sequência de dois assaltos com veículos utilizados como aríete.",
+      "article": "Informação disponível: NT Police have arrested nine people, including six youths, after a cache of weapons including crossbows and arrows were allegedly stolen from a Darwin business following two ram raids."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba": {
+    "en": {
+      "title": "Brazilian communication entities condemn US attacks on Cuba",
+      "summary": "Brazilian journalism and communication entities condemned, this Monday (28), the attack carried out by the United States against Cuba last night. The Brazilian Press Association (ABI) classified the aggression as a \"cowardly and unjustifiable action\". Related news: Ambassador appeals to countries to stop Trump's war against Cuba. Protesters burn US flag in act against attack on Cuba. Opposition wants to restrict Trump's war power after aggression against Cuba. \"Under the pretext of destroying Cuban drones and military equipment, it constitutes a flagrant violation of international law, the United Nations Charter, and the sovereignty of the Cuban people. ABI vehemently condemns this new military onslaught by the Trump administration against Cuba, which adds to the economic, commercial, and financial blockade unilaterally imposed by the United States,\" the entity said in a statement. >> Follow the Agência Brasil channel on WhatsApp ABI highlighted the severe restrictions on access to fuel, the",
+      "article": "Available information: Brazilian journalism and communication entities condemned, this Monday (28), the attack carried out by the United States against Cuba last night. The Brazilian Press Association (ABI) classified the aggression as a \"cowardly and unjustifiable action\". Related news: Ambassador appeals to countries to stop Trump's war against Cuba. Protesters burn US flag in act against attack on Cuba. Opposition wants to restrict Trump's war power after aggression against Cuba. \"Under the pretext of destroying Cuban drones and military equipment, it constitutes a flagrant violation of international law, the United Nations Charter, and the sovereignty of the Cuban people. ABI vehemently condemns this new military onslaught by the Trump administration against Cuba, which adds to the economic, commercial, and financial blockade unilaterally imposed by the United States,\" the entity said in a statement. >> Follow the Agência Brasil channel on WhatsApp ABI highlighted the severe restrictions on access to fuel, the"
+    }
+  },
+  "https://globalnews.ca/news/12208495/bank-of-canada-no-more-interest-hikes-tiff-macklem/": {
+    "fr": {
+      "title": "Macklem de la BoC « plus à l'aise » avec les taux actuels alors que l'inflation se refroidit",
+      "summary": "Tiff Macklem n'a pas voulu dire ce qui l'attendait, mais il a semblé écarter un saut en politique comme l'ancien gouverneur et actuel Premier ministre, Mark Carney.",
+      "article": "Informations disponibles : Tiff Macklem wouldn't say what's next for him, but he appeared to rule out a jump into politics like former governor and current prime minister, Mark Carney."
+    }
+  },
+  "https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China": {
+    "pt": {
+      "title": "Do passado ao presente, porque apoiam o PCC",
+      "summary": "No início de 1932, numa missão de ajuda aos refugiados das cheias para a Sociedade das Nações na província de Hubei, no centro da China, o neozelandês Rewi Alley descobriu que os funcionários do Kuomintang estavam a lucrar com os esforços de socorro destinados às vítimas das inundações. Em Honghu, nas proximidades, uma base revolucionária sob a liderança do Partido Comunista da China (PCC), ele testemunhou um cenário drasticamente diferente. Apesar de enfrentarem ataques militares do Kuomintang, os soldados do Exército Vermelho trabalhavam lado a lado com os aldeões para reconstruir os diques danificados pelas cheias. Para Alley, que tinha testemunhado sofrimento generalizado desde a sua chegada à China em 1927, o contraste ofereceu um vislumbre de um futuro diferente para o país. Ele dedicaria seis décadas da sua vida à revolução, ao desenvolvimento industrial e à educação da China. Hoje, 105 anos após a sua fundação, a ênfase do PCC em colocar o povo em primeiro lugar, que tanto impressionou Alley, continua a moldar a forma como o Partido governa a China e como é percecionado em todo o mundo. Para assinalar o Par",
+      "article": "Informação disponível: No início de 1932, numa missão de ajuda aos refugiados das cheias para a Sociedade das Nações na província de Hubei, no centro da China, o neozelandês Rewi Alley descobriu que os funcionários do Kuomintang estavam a lucrar com os esforços de socorro destinados às vítimas das inundações. Em Honghu, nas proximidades, uma base revolucionária sob a liderança do Partido Comunista da China (PCC), ele testemunhou um cenário drasticamente diferente. Apesar de enfrentarem ataques militares do Kuomintang, os soldados do Exército Vermelho trabalhavam lado a lado com os aldeões para reconstruir os diques danificados pelas cheias. Para Alley, que tinha testemunhado sofrimento generalizado desde a sua chegada à China em 1927, o contraste ofereceu um vislumbre de um futuro diferente para o país. Ele dedicaria seis décadas da sua vida à revolução, ao desenvolvimento industrial e à educação da China. Hoje, 105 anos após a sua fundação, a ênfase do PCC em colocar o povo em primeiro lugar, que tanto impressionou Alley, continua a moldar a forma como o Partido governa a China e como é percecionado em todo o mundo. Para assinalar o Par"
+    }
+  },
+  "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss": {
+    "pt": {
+      "title": "Casal britânico no Irão assina carta a apelar por ajuda",
+      "summary": "O casal está retido no Irão desde janeiro de 2025, após ter sido condenado a 10 anos de prisão.",
+      "article": "Informação disponível: The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail."
     }
   }
 }
