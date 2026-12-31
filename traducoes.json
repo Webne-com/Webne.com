@@ -318,6 +318,11 @@
       "title": "Markram, da África do Sul, multado após bat ter atingido adepto",
       "summary": "O abertura da África do Sul, Aiden Markram, é multado em 20 por cento da sua taxa de jogo depois de ter atirado um bastão que ressaltou e atingiu um apoiante de Inglaterra.",
       "article": "Informação disponível: A África do Sul pede desculpa depois de um bastão atirado pelo abertura Aiden Markram ter ressaltado e atingido um apoiante de Inglaterra no segundo dia do segundo Teste."
+    },
+    "fr": {
+      "title": "L'Sud-Africain Markram sanctionné après qu'une batte a touché un supporter",
+      "summary": "L'ouvreur sud-africain Aiden Markram écope d'une amende de 20 % de ses indemnités de match après avoir jeté une batte qui a rebondi et frappé un supporter anglais.",
+      "article": "Informations disponibles : L'Afrique du Sud présente ses excuses après qu'une batte lancée par l'ouvreur Aiden Markram a rebondi et frappé un supporter anglais le deuxième jour du deuxième Test."
     }
   },
   "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026": {
@@ -337,18 +342,6 @@
       "article": "**Le réveil de la Génération Z : les protestations de la jeunesse traversent les frontières européennes**\n\nL'année 2026 a été marquée par un cycle d'agitation sociale qui a parcouru plusieurs pays du continent européen. Le mouvement, qui a eu sa genèse en France, a été mené par la jeunesse, qui a utilisé la voie de la manifestation publique pour faire entendre ses préoccupations et ses exigences face aux autorités.\n\nL'origine de cette vague de protestations a été liée à des revendications spécifiques des jeunes français. L'objectif initial s'est centré sur la nécessité d'obtenir de meilleures conditions dans le système éducatif, ainsi que sur l'amélioration de la qualité de vie de cette tranche d'âge. Ces questions, qui ont servi de catalyseur à la mobilisation, ont rapidement dépassé les frontières nationales, prenant une dimension continentale.\n\nAu fur et à mesure que le mouvement s'est étendu à plusieurs pays d'Europe, la nature des revendications est devenue plus globale. Ce qui a commencé comme une protestation axée sur le secteur de l'éducation a évolué vers une contestation plus vaste, intégrant des préoccupations transversales à toute la Génération Z européenne. Parmi les thèmes qui ont pris le plus d'importance dans les rues, la question du coût de la vie ressort, un facteur qui a conditionné le quotidien et les perspectives d'avenir des jeunes dans différents États membres.\n\nAu cours des derniers mois, l'Europe a été le théâtre de grandes marches qui ont reflété ce mécontentement généralisé. L'organisation et l'adhésion à ces manifestations ont mis en évidence une capacité de mobilisation qui a uni différentes réalités nationales autour d'un ensemble de causes communes. Le phénomène, qui a été suivi de près par les médias, illustre la manière dont la jeunesse française a réussi, à travers son initiative initiale, à réveiller un mouvement à l'échelle européenne.\n\nCe cycle de protestations, qui a marqué le paysage politique et social de 2026, souligne l'importance que la jeune génération accorde à des thèmes tels que l'éducation et la stabilité économique. La persistance de ces marches au cours des derniers mois démontre que les préoccupations soulevées ne se sont pas épuisées dans des actions isolées, mais dans une séquence d'événements qui ont placé les exigences de la Génération Z au centre du débat public européen. La couverture de ces événements permet d'observer l'évolution d'un mouvement qui, parti de France, s'est consolidé comme une voix active en Europe."
     }
   },
-  "https://www.rtp.pt/noticias/pais/condutor-detido-em-pombal-com-4-36-gl-de-alcool-no-sangue_v1788455": {
-    "fr": {
-      "title": "Conducteur arrêté à Pombal avec 4,36 g/l d'alcool dans le sang",
-      "summary": "L'excès d'alcool est redevenu l'une des infractions les plus courantes sur les routes portugaises pendant la période festive de Noël.",
-      "article": "Information disponible : L'excès d'alcool est redevenu l'une des infractions les plus courantes sur les routes portugaises pendant la période festive de Noël."
-    },
-    "en": {
-      "title": "Driver detained in Pombal with 4.36 g/l of blood alcohol",
-      "summary": "Excess alcohol was once again one of the most common infractions on Portuguese roads during the Christmas festive period.",
-      "article": "Available information: Excess alcohol was once again one of the most common infractions on Portuguese roads during the Christmas festive period."
-    }
-  },
   "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california": {
     "pt": {
       "title": "Tempestades monstruosas apontam à Califórnia com enormes quantidades de chuva e neve possíveis",
@@ -356,25 +349,11 @@
       "article": "Informação disponível: A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter. (Image credit: Brooke Hess-Homeier)"
     }
   },
-  "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html": {
-    "en": {
-      "title": "Another prisoner exchange between Ukraine and Russia started",
-      "summary": "By tomorrow, Ukraine and Russia want to release 1,400 prisoners of war - just in time for New Year's. An exchange had already taken place at the beginning of the month.[ more ]",
-      "article": "Available information: By tomorrow, Ukraine and Russia want to release 1,400 prisoners of war - just in time for New Year's. An exchange had already taken place at the beginning of the month.[ more ]"
-    }
-  },
   "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s": {
     "pt": {
       "title": "Após a pirataria do site da Assembleia, Lecornu denuncia ciberataques \"sem precedentes\"",
       "summary": "Os sites da internet da Assembleia Nacional e das eleições legislativas em França foram alvo de um ciberataque na noite de terça para quarta-feira, e continuavam inacessíveis durante a manhã. Foi o site especializado em fugas de dados FrenchBreaches que detetou o ataque.",
       "article": "Informação disponível: Os sites da internet da Assembleia Nacional e das eleições legislativas em França foram alvo de um ciberataque na noite de terça para quarta-feira, segundo a Agência Radio France, e continuavam inacessíveis durante a manhã. Foi o site especializado em fugas de dados FrenchBreaches que detetou o ataque."
-    }
-  },
-  "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss": {
-    "en": {
-      "title": "New UK-funded French task force to target small boat crossings from remote spots",
-      "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-      "article": "Available information: The unit has been created to stop boats in remote areas amid fears that gangs will move operations."
     }
   },
   "https://www.rfi.fr/pt/programas/ci%C3%AAncia-e-sa%C3%BAde/20261215-sistemas-de-res%C3%ADduo-zero-apostam-na-separa%C3%A7%C3%A3o-dos-res%C3%ADduos-compostagem-e-recupera%C3%A7%C3%A3o-de-materiais": {
@@ -401,13 +380,6 @@
       "article": "Informação disponível: Os valores podem variar entre os dois euros e os 200."
     }
   },
-  "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting": {
-    "en": {
-      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-      "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C. (Image credit: Spencer Platt)",
-      "article": "**Lawmakers question drone threat in Cuba and Trump projects in Washington under judicial scrutiny**\n\nThe United States Congress is analyzing the nature of the threat posed by drones in Cuba. North American lawmakers have questioned whether the activity of these unmanned aerial vehicles effectively constituted an imminent danger to the country's national security. The debate focuses on assessing the severity and proximity of potential risks associated with these operations, at a time when surveillance over airspace and the activities of foreign powers in the region are subject to parliamentary scrutiny.\n\nIn parallel, Donald Trump's administration faces significant legal obstacles related to its construction projects in the federal capital. An ongoing lawsuit threatens to block the approval of real estate and infrastructure developments promoted by the former president in Washington, D.C. The process calls into question the administrative viability and legal compliance of federal authorizations granted for these works, which have been contested by various groups and entities.\n\nThe issue of drones in Cuba arises in a context of growing legislative attention regarding monitoring capabilities and responses to external threats. Members of Congress are seeking clarifications on the extent of the threat and how United States security agencies have interpreted the detected movements. The discussion reflects concern over border security and the need for a clear strategy regarding emerging technologies that can be used for surveillance or hostile purposes.\n\nSimultaneously, the litigation involving Trump's construction projects in Washington, D.C. introduces a dimension of legal uncertainty over the urban development legacy associated with the former president. The possibility of a judicial decision preventing the continuation or final approval of these works represents a direct challenge to construction plans that depend on federal government authorizations. The outcome of this lawsuit could dictate the future of several real estate projects in the capital, depending on the court's interpretation of the legality of the licensing and approval processes followed to date.\n\nBoth topics, although distinct in nature — one focused on external security and the other on internal planning and legality issues —, illustrate the complexity of the challenges facing policymakers and the North American judicial system at the present time."
-    }
-  },
   "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss": {
     "fr": {
       "title": "Comment un adolescent sud-africain s'est retrouvé à jouer avec les vainqueurs de 1966 de l'Angleterre",
@@ -425,35 +397,11 @@
       "article": "Informação disponível: Vários membros da equipa da Inglaterra vencedora do Campeonato do Mundo de 1966 brilharam como jogadores convidados na África do Sul na década de 1970, inspirando o adolescente Colin Gie."
     }
   },
-  "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html": {
-    "en": {
-      "title": "Market Report: DAX ends trading year with significant gains",
-      "summary": "A trading year with many surprises is coming to an end. The DAX worked its way up strongly towards the end. For 2027, experts expect further price gains, albeit on a moderate scale.[ more ]",
-      "article": "Available information: It almost looks as though the DAX could run out of steam by the end of the year. The new US laws against AI exports to China and the US attack on Cuba are weighing on sentiment. [ more ]"
-    }
-  },
   "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice": {
     "fr": {
       "title": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
       "summary": "Le président du BHV, Karl-Stéphane Cottendin, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a déclaré mardi le parquet de Paris. Lui et le BHV, qui a fermé définitivement ses portes dimanche dernier, sont suspectés d'avoir \"eu recours à plusieurs solutions de travail temporaire, notamment la plate-forme Yoojo\" lors du déménagement d'une partie du magasin.",
       "article": "Informação disponível: Le président du BHV, Karl-Stéphane Cottendin, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a déclaré mardi le parquet de Paris. Lui et le BHV, qui a fermé définitivement ses portes dimanche dernier, sont suspectés d'avoir \"eu recours à plusieurs solutions de travail temporaire, notamment la plate-forme Yoojo\" lors du déménagement d'une partie du magasin."
-    }
-  },
-  "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss": {
-    "pt": {
-      "title": "Família condenada por manter 84 cães em condições deploráveis",
-      "summary": "David Parkes, juntamente com a sua esposa e filho, estão proibidos por tempo indeterminado de ter animais.",
-      "article": "Informação disponível: David Parkes, juntamente com a sua esposa e filho, estão proibidos por tempo indeterminado de ter animais."
-    },
-    "fr": {
-      "title": "Une famille condamnée pour avoir gardé 84 chiens dans des conditions insalubres",
-      "summary": "David Parkes, ainsi que sa femme et son fils, sont interdits de posséder des animaux pour une durée indéterminée.",
-      "article": "Information disponible : David Parkes, together with his wife and son, are indefinitely banned from keeping animals."
-    },
-    "en": {
-      "title": "Family sentenced for keeping 84 dogs in squalor",
-      "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-      "article": "Available information: David Parkes, together with his wife and son, are indefinitely banned from keeping animals."
     }
   },
   "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html": {
@@ -478,18 +426,6 @@
       "title": "Most of the 2027 state budget validated by the Constitutional Council",
       "summary": "The Constitutional Council ruled on Wednesday, validating most of the 2027 Social Security and state budgets. This was the final step for them to be promulgated before the end of the year, by Thursday therefore, following a record number of 11 referrals.",
       "article": "Available information: The Constitutional Council ruled on Wednesday by validating most of the 2027 Social Security and state budgets. This was the final step for them to be promulgated before the end of the year, by Thursday therefore, following a record number of eleven referrals."
-    }
-  },
-  "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss": {
-    "en": {
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "article": "Informação disponível: Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
-    },
-    "fr": {
-      "title": "La tempête Eric apportera de la neige le jour de l'An dans certaines régions d'Angleterre et du Pays de Galles",
-      "summary": "Le temps froid fait son retour au Royaume-Uni avec un risque de verglas et de neige au cours des prochains jours en Écosse et dans certaines régions d'Angleterre jusqu'à la Saint-Sylvestre.",
-      "article": "Informations disponibles : Le temps froid fait son retour au Royaume-Uni avec un risque de verglas et de neige au cours des prochains jours en Écosse et dans certaines régions d'Angleterre jusqu'à la Saint-Sylvestre."
     }
   },
   "https://www.rtp.pt/noticias/pais/pj-alerta-para-as-vulnerabilidades-dos-sistemas-informaticos-em-portugal_v1788650": {
@@ -520,27 +456,6 @@
       "article": "**Diretor-geral do grupo Kering pede desculpa após declarações sobre clientes de luxo**\n\nO grupo Kering, detentor de marcas de renome internacional como a Gucci, a Saint Laurent e a Balenciaga, encontra-se no centro de uma controvérsia pública. Em causa estão declarações proferidas pelo diretor-geral da empresa, Luca de Meo, que visaram os clientes de maior dimensão do conglomerado de luxo.\n\nAs palavras utilizadas pelo responsável, que descreveu os clientes como \"loucos\" e \"vacas leiteiras\", geraram uma onda de críticas e indignação. A terminologia empregada, considerada depreciativa para com o público que sustenta o modelo de negócio do grupo, obrigou a uma reação imediata por parte da administração.\n\nPerante a repercussão negativa das suas afirmações, Luca de Meo viu-se forçado a apresentar um pedido de desculpas formal. O diretor-geral admitiu ter ido \"longe demais\" na forma como se referiu aos consumidores que adquirem os produtos das insígnias do grupo. O reconhecimento do erro surge como uma tentativa de mitigar os danos reputacionais causados pelas suas declarações.\n\nApesar da polémica gerada em torno do comportamento do seu diretor-geral, a posição de Luca de Meo parece, para já, salvaguardada. De acordo com as informações disponíveis, o executivo continua a beneficiar da confiança da família Pinault, que detém o controlo do gigante do luxo. A manutenção da confiança por parte dos acionistas maioritários sugere que, apesar do incidente, a liderança do grupo permanece estável no imediato.\n\nO caso ilustra a sensibilidade das relações entre as grandes casas de luxo e a sua base de clientes, num setor onde a imagem e o prestígio são pilares fundamentais. A utilização de termos como \"vacas leiteiras\" para descrever os clientes de topo contrasta com a estratégia de exclusividade e valorização que habitualmente caracteriza o mercado de luxo.\n\nA situação permanece sob observação, enquanto o grupo Kering tenta ultrapassar o impacto mediático destas declarações. O pedido de desculpas de Luca de Meo marca, até ao momento, o ponto de viragem nesta crise de comunicação, num contexto em que a gestão de topo do grupo se mantém alinhada com a família fundadora. A polémica sublinha a importância da prudência na comunicação pública dos responsáveis pelas maiores empresas do setor do luxo a nível mundial."
     }
   },
-  "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082": {
-    "pt": {
-      "title": "Como uma reunião interna sobre o 'momento difícil' da Gucci piorou muito as coisas",
-      "summary": "A marca de moda italiana Gucci e a sua empresa-mãe Kering estão a enfrentar um desastre de relações públicas após vídeos de uma reunião à porta fechada terem sido divulgados ao público.",
-      "article": "Informação disponível: Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public."
-    }
-  },
-  "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios": {
-    "pt": {
-      "title": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
-      "summary": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Silva; e a babá Katia Regina Nunes Pereira. Notícias relacionadas: Corpo de goleiro do Santos é encontrado após acidente em Búzios. Segundo a Polícia Civil, o grupo realizava um passeio marítimo, dividido em duas embarcações. Mar revolto, ventos intensos e condições da maré teriam comprometido a estabilidade de uma das lanchas, que tombou e lançou parte dos ocupantes ao mar. A Polícia Civil também informa que o condutor da lancha foi preso em flagrante pelo crime de homicídio doloso, por não ter ze",
-      "article": "Informação disponível: A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha em Armação dos Búzios, na Região dos Lagos, que deixou quatro mortos. Serão apuradas as causas do acidente e possíveis responsabilidades criminais. Entre as vítimas estão o goleiro do Santos Futebol Clube Diógenes Vinicius da Silva; o filho dele, Miguel Vinícius da Silva Coutinho, de 11 meses; a mãe do goleiro, Vilma Maria da Silva; e a babá Katia Regina Nunes Pereira. Notícias relacionadas: Corpo de goleiro do Santos é encontrado após acidente em Búzios. Segundo a Polícia Civil, o grupo realizava um passeio marítimo, dividido em duas embarcações. Mar revolto, ventos intensos e condições da maré teriam comprometido a estabilidade de uma das lanchas, que tombou e lançou parte dos ocupantes ao mar. A Polícia Civil também informa que o condutor da lancha foi preso em flagrante pelo crime de homicídio doloso, por não ter ze"
-    }
-  },
-  "https://globalnews.ca/news/12210557/quickley-ruled-out-for-raptors-vs-wizards/": {
-    "pt": {
-      "title": "Quickley afastado dos Raptors vs. Wizards",
-      "summary": "Immanuel Quickley não vai jogar pelos Toronto Raptors esta noite contra os Washington Wizards.",
-      "article": "Informação disponível: Immanuel Quickley não vai jogar pelos Toronto Raptors esta noite contra os Washington Wizards."
-    }
-  },
   "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html": {
     "pt": {
       "title": "Estatísticas do ACNUR para 2026: Milhares de desaparecidos e mortos em rotas de fuga pelo mar",
@@ -558,13 +473,6 @@
       "title": "Cyberattaques : la France à la merci des pirates ?",
       "summary": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On vous dit tout.",
       "article": "Information disponible : Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cyberattaques d'une ampleur et d'une intensité sans précédent. Comment faire face ? On vous dit tout."
-    }
-  },
-  "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/": {
-    "en": {
-      "title": "China set to start with measured retaliation over U.S. chip curbs",
-      "summary": "Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2.",
-      "article": "Available information: Measures restricting China's access to advanced artificial intelligence semiconductors and chipmaking equipment are set to become law on Jan. 2."
     }
   },
   "https://www.rtp.pt/noticias/pais/portugal-lembra-compromisso-com-a-paz-de-guterres-enquanto-secretario-geral-da-onu_n1788642": {
@@ -589,27 +497,6 @@
       "title": "Une défaillance institutionnelle a permis les abus d'Epstein dans un ranch du Nouveau-Mexique, selon un nouveau rapport",
       "summary": "Une commission d'État a déclaré que la maison du délinquant sexuel condamné Jeffrey Epstein au Nouveau-Mexique n'avait pas fait l'objet à l'origine du même examen juridique que ses résidences de New York ou de Palm Beach. Son dernier rapport s'efforce d'en comprendre les raisons. (Crédit image : Roberto E. Rosales)",
       "article": "**Un rapport pointe des défaillances institutionnelles dans le contrôle de la propriété de Jeffrey Epstein au Nouveau-Mexique**\n\nUne commission d'État a publié un nouveau rapport qui analyse les circonstances entourant la propriété de Jeffrey Epstein au Nouveau-Mexique. Le document se concentre sur la manière dont les autorités locales ont géré la surveillance de la résidence du délinquant sexuel condamné, établissant un contraste avec l'examen minutieux appliqué à ses propriétés de New York et de Palm Beach.\n\nSelon les conclusions de la commission, la propriété du Nouveau-Mexique n'a pas fait l'objet du même niveau de surveillance juridique que les autres sites associés à Epstein. Le rapport cherche à comprendre les raisons qui ont conduit à cette disparité de traitement institutionnel, en examinant les mécanismes de contrôle qui ont échoué ou qui n'ont pas été correctement appliqués pendant la période où l'individu a utilisé la propriété.\n\nL'enquête souligne que l'absence d'un examen rigoureux a permis à des abus de se produire sans l'intervention appropriée des autorités compétentes de la région. Le texte de la commission détaille comment le manque d'attention institutionnelle a facilité la continuité des activités d'Epstein dans ce lieu spécifique, soulevant des questions sur l'efficacité des entités responsables de la surveillance et de l'application de la loi au Nouveau-Mexique à l'époque.\n\nLe document fonctionne comme une analyse critique des défaillances systémiques qui ont permis à la résidence du Nouveau-Mexique d'opérer hors du radar des autorités, contrairement à ce qui s'est produit dans d'autres juridictions où le passé d'Epstein était mieux connu et surveillé. La commission entend, par ce travail, clarifier les processus administratifs et les omissions qui ont permis au criminel de maintenir son activité sans opposition légale adéquate.\n\nLa publication de ce rapport s'inscrit dans le cadre d'un effort continu visant à établir les responsabilités sur la manière dont les institutions étatiques ont géré l'affaire. L'analyse se concentre strictement sur l'échec de la surveillance, soulignant que le manque de rigueur au Nouveau-Mexique a été un facteur déterminant pour que le lieu devienne un point d'abus. Le rapport ne laisse aucun doute quant à l'existence d'une lacune dans l'action des autorités, qui a permis à la propriété de rester en dehors du foyer d'attention qui, en règle générale, aurait dû être appliqué à un individu ayant le profil de Jeffrey Epstein."
-    }
-  },
-  "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944": {
-    "fr": {
-      "title": "Un SUV volé s'encastre dans une maison de Nouvelle-Galles du Sud avec une mère et ses enfants à l'intérieur",
-      "summary": "Une personne est en garde à vue et une vaste chasse à l'homme de la police se poursuit après qu'un SUV volé s'est encastré dans une maison à Woonona à la suite d'une poursuite policière, évitant de peu de blesser une famille de quatre personnes.",
-      "article": "Informations disponibles : Une personne est en garde à vue et une vaste chasse à l'homme de la police se poursuit après qu'un SUV volé s'est encastré dans une maison à Woonona à la suite d'une poursuite policière, évitant de peu de blesser une famille de quatre personnes."
-    }
-  },
-  "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula": {
-    "en": {
-      "title": "Federal Police prepares security scheme for Lula's inauguration",
-      "summary": "The Federal Police (PF) is preparing a special security scheme for the inauguration of President Luiz Inácio Lula da Silva for his fourth term, which will take place next Tuesday, January 5, in Brasília. According to the corporation, federal agents will participate in the actions to guarantee the safety of national and international authorities who have confirmed their presence at the ceremony. The number of personnel deployed was not disclosed. Related news: EBC will have special programming to cover the inauguration and concerts. Planalto states that security for Lula's inauguration is guaranteed. The police officers will be responsible for escorting heads of State, representatives of international organizations, in addition to federal authorities. The first delegations arrived in Brazil on December 26 and are already under protection. Internet crimes The PF will also combat eventual cyber attacks and will have specialized teams in identifying digital threats. Migration control at",
-      "article": "Available information: The Federal Police (PF) is preparing a special security scheme for the inauguration of President Luiz Inácio Lula da Silva for his fourth term, which will take place next Tuesday, January 5, in Brasília. According to the corporation, federal agents will participate in the actions to guarantee the safety of national and international authorities who have confirmed their presence at the ceremony. The number of personnel deployed was not disclosed. Related news: EBC will have special programming to cover the inauguration and concerts. Planalto states that security for Lula's inauguration is guaranteed. The police officers will be responsible for escorting heads of State, representatives of international organizations, in addition to federal authorities. The first delegations arrived in Brazil on December 26 and are already under protection. Internet crimes The PF will also combat eventual cyber attacks and will have specialized teams in identifying digital threats. Migration control at"
-    }
-  },
-  "https://globalnews.ca/news/12210479/bc-top-baby-names-2026/": {
-    "fr": {
-      "title": "Olivia, Oliver et Theodore en tête de la liste des prénoms de bébé les plus populaires en Colombie-Britannique en 2026",
-      "summary": "Olivia est le prénom de fille le plus populaire dans la province depuis 2016.",
-      "article": "Information disponible : Olivia a été le prénom de fille le plus populaire dans la province depuis 2016."
     }
   },
   "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html": {
@@ -645,6 +532,11 @@
       "title": "Rapport : Le réchauffement climatique et un super El Niño accentuent les risques climatiques",
       "summary": "Un rapport sur le changement climatique publié à Pékin mardi avertit que le réchauffement climatique, combiné à un événement super El Niño, augmente la fréquence des événements météorologiques extrêmes et pose des défis systémiques à la gouvernance climatique mondiale. Le rapport a été co-compilé par l'Institut d'études de la civilisation écologique de l'Académie chinoise des sciences sociales et le Centre national du climat de l'Administration météorologique chinoise. Selon les données de l'Organisation météorologique mondiale, la température moyenne mondiale près de la surface en 2025 était de 1,43 degré Celsius supérieure à la moyenne de 1850-1900. La période de 11 ans allant de 2015 à 2025 a été la plus chaude jamais enregistrée. Au cours des neuf premiers mois de 2026, la température moyenne mondiale près de la surface était de 1,47 degré Celsius supérieure à la moyenne préindustrielle de 1850-1900. Le rapport indique que 2026 pourrait se classer aux côtés de 2023, 2024 et 2025 parmi les quatre années les plus chaudes jamais enregistrées. Les températures moyennes de la surface de la mer à l'échelle mondiale ont également montré une importante",
       "article": "Informations disponibles : Un rapport sur le changement climatique publié à Pékin mardi avertit que le réchauffement climatique, combiné à un événement super El Niño, augmente la fréquence des événements météorologiques extrêmes et pose des défis systémiques à la gouvernance climatique mondiale. Le rapport a été co-compilé par l'Institut d'études de la civilisation écologique de l'Académie chinoise des sciences sociales et le Centre national du climat de l'Administration météorologique chinoise. Selon les données de l'Organisation météorologique mondiale, la température moyenne mondiale près de la surface en 2025 était de 1,43 degré Celsius supérieure à la moyenne de 1850-1900. La période de 11 ans allant de 2015 à 2025 a été la plus chaude jamais enregistrée. Au cours des neuf premiers mois de 2026, la température moyenne mondiale près de la surface était de 1,47 degré Celsius supérieure à la moyenne préindustrielle de 1850-1900. Le rapport indique que 2026 pourrait se classer aux côtés de 2023, 2024 et 2025 parmi les quatre années les plus chaudes jamais enregistrées. Les températures moyennes de la surface de la mer à l'échelle mondiale ont également montré une importante"
+    },
+    "pt": {
+      "title": "Relatório: Aquecimento global e super El Niño agravam riscos climáticos",
+      "summary": "Um relatório sobre as alterações climáticas divulgado em Pequim na terça-feira adverte que o aquecimento global, combinado com um evento de super El Niño, está a aumentar a frequência de eventos climáticos extremos e a colocar desafios sistémicos à governação climática global. O relatório foi elaborado em conjunto pelo Instituto de Estudos da Civilização Ecológica da Academia Chinesa de Ciências Sociais e pelo Centro Climático Nacional da Administração Meteorológica da China. De acordo com dados da Organização Meteorológica Mundial, a temperatura média global perto da superfície em 2025 ficou 1,43 graus Celsius acima da média de 1850-1900. O período de 11 anos de 2015 a 2025 foi o mais quente registado. Durante os primeiros nove meses de 2026, a temperatura média global perto da superfície ficou 1,47 graus Celsius acima da média pré-industrial de 1850-1900. O relatório referiu que 2026 poderá figurar, juntamente com 2023, 2024 e 2025, entre os quatro anos mais quentes de sempre. As temperaturas médias globais à superfície do mar também mostraram um significativo",
+      "article": "Informação disponível: Um relatório sobre as alterações climáticas divulgado em Pequim na terça-feira adverte que o aquecimento global, combinado com um evento de super El Niño, está a aumentar a frequência de eventos climáticos extremos e a colocar desafios sistémicos à governação climática global. O relatório foi elaborado em conjunto pelo Instituto de Estudos da Civilização Ecológica da Academia Chinesa de Ciências Sociais e pelo Centro Climático Nacional da Administração Meteorológica da China. De acordo com dados da Organização Meteorológica Mundial, a temperatura média global perto da superfície em 2025 ficou 1,43 graus Celsius acima da média de 1850-1900. O período de 11 anos de 2015 a 2025 foi o mais quente registado. Durante os primeiros nove meses de 2026, a temperatura média global perto da superfície ficou 1,47 graus Celsius acima da média pré-industrial de 1850-1900. O relatório referiu que 2026 poderá figurar, juntamente com 2023, 2024 e 2025, entre os quatro anos mais quentes de sempre. As temperaturas médias globais à superfície do mar também mostraram um significativo"
     }
   },
   "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html": {
@@ -659,13 +551,11 @@
       "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
       "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
       "article": "Available information: Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
-    }
-  },
-  "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece": {
+    },
     "pt": {
-      "title": "Integrar o CEC no painel de delimitação tem sido a norma desde a Independência, dizem fontes governamentais",
-      "summary": "De acordo com uma notificação oficial, o juiz reformado do Supremo Tribunal Satish Chandra Sharma será o presidente do painel, que terá o CEC Gyanesh Kumar como membro por inerência",
-      "article": "Informação disponível: De acordo com uma notificação oficial, o juiz reformado do Supremo Tribunal Satish Chandra Sharma será o presidente do painel, que terá o CEC Gyanesh Kumar como membro por inerência"
+      "title": "Nick Park de Wallace & Gromit, Shirley Ballas do Strictly e a estrela de F1 Lando Norris lideram a lista de Honras de Ano Novo",
+      "summary": "Também estão a ser reconhecidos atletas olímpicos de inverno, a comediante Sarah Millican, o músico Goldie e a futebolista Fara Williams.",
+      "article": "Informação disponível: Também estão a ser reconhecidos atletas olímpicos de inverno, a comediante Sarah Millican, o músico Goldie e a futebolista Fara Williams."
     }
   },
   "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/": {
@@ -680,6 +570,11 @@
       "title": "La CEDEAO annonce une brigade antiterroriste d'ici mi-2027",
       "summary": "Les chefs d'État et de gouvernement de la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) ont annoncé ce dimanche la création d'une brigade antiterroriste, la reconnaissance de la carte d'identité biométrique comme document de voyage et la poursuite du projet de monnaie unique. Ces conclusions ont été présentées lors de la 70e session ordinaire de la CEDEAO, qui s'est déroulée à Abuja, au Nigeria, ce week-end.",
       "article": "**La CEDEAO définit une feuille de route pour la sécurité régionale et l'intégration économique**\n\nLes dirigeants de la Communauté économique des États de l'Afrique de l'Ouest (CEDEAO) ont officialisé, lors de la 70e session ordinaire de l'organisation, un ensemble de décisions stratégiques visant à renforcer la stabilité et la cohésion entre les États membres. La réunion, qui s'est tenue ce week-end à Abuja, au Nigeria, a servi de cadre à la définition de nouveaux objectifs opérationnels et politiques pour le bloc régional.\n\nL'un des points centraux de l'ordre du jour a été la sécurité. Les chefs d'État et de gouvernement ont annoncé la création d'une brigade dédiée à la lutte contre le terrorisme. Selon le plan établi par l'organisation, la mise en place de cette force devrait être achevée d'ici mi-2027. Cette mesure apparaît comme une réponse structurée aux défis sécuritaires qui affectent la région, cherchant à doter la CEDEAO de moyens plus efficaces pour faire face à la menace terroriste de manière coordonnée.\n\nDans le domaine de la mobilité et de la facilitation de la circulation des personnes, le sommet a apporté des nouveautés significatives pour les citoyens des pays membres du bloc. La carte d'identité biométrique a été reconnue comme un document officiel valide pour les voyages au sein de l'espace CEDEAO. Cette décision vise à simplifier les procédures de contrôle aux frontières et à promouvoir une plus grande intégration entre les populations, consolidant l'engagement de l'organisation en faveur de la libre circulation.\n\nLe volet économique a également été mis en avant dans les conclusions présentées à Abuja. Les dirigeants ont réaffirmé la poursuite du projet de création d'une monnaie unique pour la région. Cet objectif, qui a été l'un des piliers de l'agenda d'intégration économique de la CEDEAO, demeure ainsi une priorité politique pour les États membres, malgré les défis inhérents à un processus d'une telle complexité.\n\nLa 70e session ordinaire de la CEDEAO s'est conclue par ces délibérations, qui reflètent l'intention de l'organisation d'avancer simultanément sur trois fronts distincts : le renforcement de la sécurité collective grâce à des moyens militaires spécialisés, la facilitation de la mobilité par l'harmonisation des documents d'identification et la persistance dans la convergence monétaire. Les décisions prises par les chefs d'État et de gouvernement sur le territoire nigérian marquent ainsi le rythme des politiques régionales pour les années à venir, en fixant des délais et des directives claires pour la concrétisation de ces objectifs stratégiques."
+    },
+    "pt": {
+      "title": "CEDEAO anuncia brigada antiterrorista até meados de 2027",
+      "summary": "Os chefes de Estado e de Governo da Comunidade Económica dos Estados da África Ocidental (CEDEAO) anunciaram este domingo, a criação de uma brigada anti-terrorismo, o reconhecimento do bilhete de identidade biométrico como documento de viagem e a continuidade do projecto de moeda única. As conclusões foram apresentadas na 70ª Sessão Ordinária da CEDEAO, que decorreu em Abuja, na Nigéria, este fim-de-semana.",
+      "article": "**CEDEAO define roteiro para segurança regional e integração económica**\n\nOs líderes da Comunidade Económica dos Estados da África Ocidental (CEDEAO) formalizaram, durante a 70.ª Sessão Ordinária da organização, um conjunto de decisões estratégicas que visam reforçar a estabilidade e a coesão entre os Estados-membros. O encontro, que teve lugar este fim de semana em Abuja, na Nigéria, serviu de palco para a definição de novas metas operacionais e políticas para o bloco regional.\n\nUm dos pontos centrais da agenda foi a segurança. Os chefes de Estado e de Governo anunciaram a criação de uma brigada dedicada ao combate ao terrorismo. De acordo com o plano estabelecido pela organização, a implementação desta força deverá estar concluída até meados de 2027. Esta medida surge como uma resposta estruturada aos desafios de segurança que afetam a região, procurando dotar a CEDEAO de meios mais eficazes para enfrentar a ameaça terrorista de forma coordenada.\n\nNo domínio da mobilidade e da facilitação de circulação de pessoas, a cimeira trouxe novidades significativas para os cidadãos dos países que integram o bloco. Foi reconhecido o bilhete de identidade biométrico como um documento oficial válido para viagens dentro do espaço da CEDEAO. Esta decisão visa simplificar os procedimentos de controlo nas fronteiras e promover uma maior integração entre as populações, consolidando o compromisso da organização com a livre circulação.\n\nA vertente económica também esteve em destaque nas conclusões apresentadas em Abuja. Os líderes reafirmaram a continuidade do projeto de criação de uma moeda única para a região. Este objetivo, que tem sido um dos pilares da agenda de integração económica da CEDEAO, mantém-se, assim, como uma prioridade política para os Estados-membros, apesar dos desafios inerentes a um processo desta complexidade.\n\nA 70.ª Sessão Ordinária da CEDEAO encerrou com estas deliberações, que refletem a intenção da organização em avançar simultaneamente em três frentes distintas: o reforço da segurança coletiva através de meios militares especializados, a facilitação da mobilidade através da harmonização de documentos de identificação e a persistência na convergência monetária. As decisões tomadas pelos chefes de Estado e de Governo em território nigeriano marcam, deste modo, o ritmo das políticas regionais para os próximos anos, estabelecendo prazos e diretrizes claras para a concretização destes objetivos estratégicos."
     }
   },
   "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318": {
@@ -708,6 +603,11 @@
       "title": "A ovelha e os desejos de Ano Novo que ela traz",
       "summary": "O Ano Novo Chinês de 2027 marca o Ano da Ovelha. Na antiguidade, 羊 (yáng), o caractere chinês para ovelha, era por vezes usado para representar 祥 (xiáng), que significa auspiciosidade. Mais do que um animal de quinta e uma oferenda ritual, a ovelha passou a representar a beleza, a bondade, a retidão e a piedade filial. Desde o desejo tradicional de \"três ovelhas trazendo prosperidade\" até às bênçãos de Ano Novo, a ovelha encarna as esperanças chinesas para o ano que se avizinha e um sistema de valores tecido através da linguagem, da arte popular e da vida diária. O caractere 羊 apareceu pela primeira vez nas inscrições em ossos oraculares da Dinastia Shang (1600-1046 a.C.) como um pictograma: a cabeça de uma ovelha vista de frente, representando o animal inteiro, com dois chifres curvos acima, uma linha para o rosto e dois traços curtos abaixo para a barba. Para facilitar a escultura, os chifres foram posteriormente reduzidos a um único traço curto. Hoje, este caractere com 3.000 anos é frequentemente visto em selos e moedas de Ano Novo no estrangeiro. Para o Ano da Ovelha de 2015, os Correios do Japão emitiram 10 stam",
       "article": "Informação disponível: O Ano Novo Chinês de 2027 marca o Ano da Ovelha. Na antiguidade, 羊 (yáng), o caractere chinês para ovelha, era por vezes usado para representar 祥 (xiáng), que significa auspiciosidade. Mais do que um animal de quinta e uma oferenda ritual, a ovelha passou a representar a beleza, a bondade, a retidão e a piedade filial. Desde o desejo tradicional de \"três ovelhas trazendo prosperidade\" até às bênçãos de Ano Novo, a ovelha encarna as esperanças chinesas para o ano que se avizinha e um sistema de valores tecido através da linguagem, da arte popular e da vida diária. O caractere 羊 apareceu pela primeira vez nas inscrições em ossos oraculares da Dinastia Shang (1600-1046 a.C.) como um pictograma: a cabeça de uma ovelha vista de frente, representando o animal inteiro, com dois chifres curvos acima, uma linha para o rosto e dois traços curtos abaixo para a barba. Para facilitar a escultura, os chifres foram posteriormente reduzidos a um único traço curto. Hoje, este caractere com 3.000 anos é frequentemente visto em selos e moedas de Ano Novo no estrangeiro. Para o Ano da Ovelha de 2015, os Correios do Japão emitiram 10 stam"
+    },
+    "en": {
+      "title": "The sheep and the New Year wishes it bears",
+      "summary": "The 2027 Chinese New Year marks the Year of the Sheep. In ancient times, 羊 (yáng), the Chinese character for sheep, was sometimes used to represent 祥 (xiáng), meaning auspiciousness. More than a farm animal and ritual offering, the sheep came to stand for beauty, goodness, righteousness and filial piety. From the traditional wish of \"three sheep bringing prosperity\" to New Year blessings, the sheep embodies Chinese hopes for the year ahead and a value system woven through the language, folk art and daily life. The character 羊 first appeared in Shang Dynasty (1600-1046 BC) oracle bone inscriptions as a pictograph: a sheep's head seen from the front, standing for the whole animal, with two curved horns above, a line for the face and two short strokes below for the beard. For easier carving, the horns were later reduced to a single short stroke. Today, this 3,000-year-old character is often seen on New Year stamps and coins abroad. For the 2015 Year of the Sheep, Japan Post issued 10 stam",
+      "article": "Informação disponível: The 2027 Chinese New Year marks the Year of the Sheep. In ancient times, 羊 (yáng), the Chinese character for sheep, was sometimes used to represent 祥 (xiáng), meaning auspiciousness. More than a farm animal and ritual offering, the sheep came to stand for beauty, goodness, righteousness and filial piety. From the traditional wish of \"three sheep bringing prosperity\" to New Year blessings, the sheep embodies Chinese hopes for the year ahead and a value system woven through the language, folk art and daily life. The character 羊 first appeared in Shang Dynasty (1600-1046 BC) oracle bone inscriptions as a pictograph: a sheep's head seen from the front, standing for the whole animal, with two curved horns above, a line for the face and two short strokes below for the beard. For easier carving, the horns were later reduced to a single short stroke. Today, this 3,000-year-old character is often seen on New Year stamps and coins abroad. For the 2015 Year of the Sheep, Japan Post issued 10 stam"
     }
   },
   "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html": {
@@ -722,6 +622,111 @@
       "title": "Des mères qui ont fait pression pour des changements en matière de sécurité en ligne reçoivent des distinctions honorifiques",
       "summary": "Ruth Moss, Lorin LaFave Gordon et Kim Campbell ont reçu des MBE pour leurs services rendus à la sécurité des enfants en ligne.",
       "article": "Informations disponibles : Ruth Moss, Lorin LaFave Gordon et Kim Campbell ont reçu des MBE pour leurs services rendus à la sécurité des enfants en ligne."
+    }
+  },
+  "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444": {
+    "en": {
+      "title": "The 2006 super 'surprise' that shocked the finance minister",
+      "summary": "It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.",
+      "article": "Available information: It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos": {
+    "en": {
+      "title": "Quilombolas share knowledge about money and defense of rights",
+      "summary": "It is like a countdown. Planting in October, fertilizing, treating the land, and then harvesting in June. From the calabash fruit, handicraft pieces are sold at the front door of Denezita Leite, 69, and Lourenço Sodré, 75, in Povoado do Moinho, a quilombola territory in Alto Paraíso de Goiás (GO). In this place, the 2027 plans of the couple, together since 1973, include simple dreams: tending the farm and themselves, visiting eight children, six grandchildren, and seven great-grandchildren, and saving some money to survive, just as they learned from their ancestors. Related news: Farmers from a village in Bahia denounce threats from land grabbers. Interactive map shows cities with the highest racial segregation in the country. One in three indigenous localities has internet access, says IBGE. On the way for those heading towards the city's waterfalls, the village holds more than just the landscape of the waters. There, time obeys a different logic. In addition to the crafts made from the calabash fruit, they make rugs and the",
+      "article": "Available information: It is like a countdown. Planting in October, fertilizing, treating the land, and then harvesting in June. From the calabash fruit, handicraft pieces are sold at the front door of Denezita Leite, 69, and Lourenço Sodré, 75, in Povoado do Moinho, a quilombola territory in Alto Paraíso de Goiás (GO). In this place, the 2027 plans of the couple, together since 1973, include simple dreams: tending the farm and themselves, visiting eight children, six grandchildren, and seven great-grandchildren, and saving some money to survive, just as they learned from their ancestors. Related news: Farmers from a village in Bahia denounce threats from land grabbers. Interactive map shows cities with the highest racial segregation in the country. One in three indigenous localities has internet access, says IBGE. On the way for those heading towards the city's waterfalls, the village holds more than just the landscape of the waters. There, time obeys a different logic. In addition to the crafts made from the calabash fruit, they make rugs and the"
+    }
+  },
+  "https://globalnews.ca/news/12210966/donald-trump-tariffs-copper/": {
+    "en": {
+      "title": "Trump to slap 15% tariff on all copper imports starting Jan. 1",
+      "summary": "Canada exported $10.7 billion worth of copper in 2024, according to Natural Resources Canada, with more than half (56 per cent) going to the U.S.",
+      "article": "Available information: Canada exported $10.7 billion worth of copper in 2024, according to Natural Resources Canada, with more than half (56 per cent) going to the U.S."
+    }
+  },
+  "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html": {
+    "en": {
+      "title": "Classical Music with New Beats - Experiment at the Gewandhaus Leipzig",
+      "summary": "Techno meets 280 years of orchestra tradition: The Gewandhaus in Leipzig combines symphonic music with electronic music. The experiment aims to attract a younger audience. Even Bach mixed the old with the new. By P. Lakomy and B. Hänchen. [ more ]",
+      "article": "**The Gewandhaus in Leipzig fuses classical and electronic music in a new project**\n\nThe Leipzig Gewandhaus, an institution with 280 years of orchestral tradition, has initiated an experimental project that crosses symphonic music with the techno genre. This initiative, developed by P. Lakomy and B. Hänchen, seeks to integrate electronic sounds into the orchestra's classical repertoire.\n\nThe central objective of this approach is to capture a younger audience for the concert halls. The strategy is based on the premise that the fusion between different musical styles can make the institution's cultural offer more appealing to new generations of listeners.\n\nThe historical justification for this cross of genres refers back to the figure of Johann Sebastian Bach. According to those responsible for the project, the composer, who had a deep historical connection with the city of Leipzig, already practiced the mixing of ancient musical elements with innovations of his time. In this way, the orchestra establishes a parallel between Bach's historical practice and current experimentation with electronic beats.\n\nThe Gewandhaus, recognized for its long trajectory in classical music, thus seeks to adapt to new cultural contexts. The introduction of electronic music elements into the symphonic environment represents an attempt to renew the concert experience while maintaining the orchestra's identity as it explores new sound languages.\n\nThis project, documented by Tagesschau, stands out for its attempt to reconcile the legacy of almost three centuries of history with contemporary electronic music trends. The initiative places the Gewandhaus at the center of a debate on the evolution of classical music and its ability to reinvent itself before a constantly changing audience.\n\nThe experiment, which combines orchestral tradition with techno aesthetics, is presented as a way to invigorate the institution's programming. By resorting to this fusion, the Gewandhaus intends to demonstrate that symphonic music can dialogue with modern genres, while simultaneously seeking to ensure the orchestra's relevance among audiences that do not usually attend classical music concerts. The project underlines the continuity of artistic experimentation within the institution, using Bach's example as a precedent for musical innovation."
+    }
+  },
+  "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s": {
+    "fr": {
+      "title": "Tempête Éric : 56 départements de France en vigilance orange, les transports perturbés",
+      "summary": "La tempête ric avec ses vents violents et ses averses de pluie et de neige abondantes s'apprête à traverser la France vendredi, premier jour de l'année 2027. D’importantes perturbations sont attendues dans les transports.",
+      "article": "**La tempête Éric place 56 départements français en vigilance orange**\n\nLa France se prépare à affronter les effets de la tempête Éric, qui devrait traverser le territoire national ce vendredi 1er janvier 2027. Le phénomène météorologique, caractérisé par des vents de forte intensité ainsi que par des épisodes de pluie et de chutes de neige en quantités significatives, a conduit les autorités à émettre une alerte de niveau orange pour 56 départements du pays.\n\nL'arrivée de cette dépression coïncide avec le premier jour de l'année, une période traditionnellement marquée par une forte circulation de personnes. En raison de la sévérité des conditions météorologiques prévues, des perturbations importantes sont anticipées dans le fonctionnement des services de transport. La conjugaison des vents violents et des précipitations, tant liquides que solides, devrait affecter la normalité des déplacements dans plusieurs régions couvertes par l'alerte.\n\nLes autorités compétentes maintiennent la surveillance sur l'évolution de la tempête, étant donné que la combinaison de vents violents et de précipitations abondantes représente un risque pour la sécurité routière et pour l'exploitation des réseaux de transport public. Il est conseillé aux citoyens se trouvant dans les zones sous vigilance orange de suivre les mises à jour officielles, dans la mesure où l'instabilité atmosphérique pourrait entraîner des interruptions ou des retards significatifs dans les liaisons prévues pour aujourd'hui.\n\nL'étendue de l'alerte, qui englobe plus de la moitié des départements français, reflète la dimension de la zone qui sera frappée par la tempête Éric. Les prévisions de neige, en particulier, pourraient compliquer la circulation dans les zones de plus haute altitude ou sur des axes routiers stratégiques, exigeant une prudence redoublée de la part des conducteurs et des opérateurs de transport.\n\nJusqu'à présent, les informations disponibles soulignent la nécessité de faire preuve de précaution face aux impacts attendus de la tempête. La situation reste en évolution, les entités responsables surveillant l'impact des vents et des précipitations sur le territoire national, tout en cherchant à atténuer les effets des perturbations qui se font sentir dès le début de cette nouvelle année. La priorité des autorités se concentre sur la gestion des risques associés à cet événement météorologique, qui promet de marquer le début de l'année 2027 par des défis logistiques et de sécurité publique considérables sur une grande partie de la géographie française."
+    }
+  },
+  "https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-strays-into-a-political-minefield-over-his-utterances-on-sree-narayana-gurus-message/article71876607.ece": {
+    "en": {
+      "title": "Keralam CM Satheesan strays into a political minefield over his utterances on Sree Narayana Guru’s message",
+      "summary": "CPI(M) slams Satheesan for 'echoing the RSS-BJP line on the Guru’s life and teachings’ through his comment ‘Manava Seva is Madhava Seva.’ Home Minister seemed to disagree with the CM when he said that Guru could not be yoked to any religion",
+      "article": "Informação disponível: CPI(M) slams Satheesan for 'echoing the RSS-BJP line on the Guru’s life and teachings’ through his comment ‘Manava Seva is Madhava Seva.’ Home Minister seemed to disagree with the CM when he said that Guru could not be yoked to any religion"
+    }
+  },
+  "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/": {
+    "fr": {
+      "title": "Trump impose un tarif douanier de 15 % sur les importations de cuivre raffiné",
+      "summary": "Trump a utilisé les tarifs douaniers comme pilier de ses politiques étrangères et commerciales malgré des revers judiciaires et des inquiétudes concernant leur impact inflationniste.",
+      "article": "Informations disponibles : Trump a utilisé les tarifs douaniers comme pilier de ses politiques étrangères et commerciales malgré des revers judiciaires et des inquiétudes concernant leur impact inflationniste."
+    }
+  },
+  "https://www.rtp.pt/noticias/pais/projeto-promove-a-convivencia-entre-geracoes_v1788796": {
+    "en": {
+      "title": "Project promotes coexistence between generations",
+      "summary": "There is a project that promotes coexistence between generations, to combat loneliness and facilitate access to accommodation for students and workers. It is an initiative of the Une.Idades Association.",
+      "article": "Available information: There is a project that promotes coexistence between generations, to combat loneliness and facilitate access to accommodation for students and workers. It is an initiative of the Une.Idades Association."
+    }
+  },
+  "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker": {
+    "fr": {
+      "title": "Une tempête en Californie pertoutbe les projets du Nouvel An. Et des occasions manquées d'enquêter sur Epstein",
+      "summary": "Une puissante tempête bouleverse les projets du Nouvel An dans toute la Californie. Et un nouveau rapport du Nouveau-Mexique révèle comment les abus de Jeffrey Epstein ont échappé à toute surveillance pendant des années. (Crédit image : Benjamin Fanjoy)",
+      "article": "**Une tempête en Californie et des manquements dans l'enquête sur Jeffrey Epstein marquent l'actualité**\n\nLa Californie fait face, en cette période de transition vers la nouvelle année, à des conditions météorologiques défavorables. Une tempête de forte intensité frappe l'État, provoquant des modifications significatives dans les projets de célébration de la population. Le phénomène climatique, qui se fait ressentir dans plusieurs régions, perturbe la normalité des activités prévues pour le réveillon, contraignant les résidents et les autorités locales à des ajustements de dernière minute.\n\nEn parallèle, un nouveau rapport publié au Nouveau-Mexique a révélé des informations sur l'affaire Jeffrey Epstein. Le document détaille comment les abus commis par Epstein n'ont pas été stoppés pendant une période prolongée, mettant en évidence des défaillances au sein des instances qui auraient dû enquêter sur ses actions. Le rapport souligne l'absence d'intervention efficace qui aurait pu interrompre le mode opératoire de l'individu au fil des ans.\n\nLa conjonction de ces deux thèmes domine le paysage actuel de l'actualité. D'une part, l'instabilité atmosphérique en Californie, documentée par des registres visuels qui illustrent la force du système météorologique, impacte directement le quotidien des citoyens. D'autre part, l'analyse documentaire provenant du Nouveau-Mexique met en évidence l'inaction des autorités face aux dénonciations et aux faits liés à Jeffrey Epstein, exposant les lacunes du système judiciaire et de surveillance qui ont permis la continuité des abus.\n\nCes deux sujets, bien que de natures différentes — l'un d'ordre météorologique et l'autre d'ordre judiciaire et institutionnel —, reflètent des préoccupations qui marquent la fin de l'année. Alors que la Californie gère les effets immédiats de la tempête, qui perturbent la logistique et la sécurité des festivités, le rapport sur Epstein soulève des questions sur la responsabilité des institutions dans la protection des victimes et l'application de la loi. La divulgation de ces informations, à un moment où l'attention publique se tourne vers le début d'un nouveau cycle, souligne la persistance de problèmes structurels qui, dans le cas d'Epstein, ont permis aux abus de rester sans l'examen approprié pendant des années. La situation en Californie, quant à elle, reste sous surveillance à mesure que les effets de la tempête continuent de se manifester dans plusieurs parties du territoire."
+    }
+  },
+  "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332": {
+    "pt": {
+      "title": "Ministro do gabinete de Howard, Minchin, questiona o ataque terrorista do 11 de setembro ao Pentágono",
+      "summary": "Nick Minchin, um antigo cônsul-geral da Austrália em Nova Iorque, utiliza um discurso que assinala a mais recente divulgação de documentos do gabinete para manifestar as suas dúvidas sobre a \"suposta\" queda do voo 77 no Pentágono durante os ataques terroristas de 11 de setembro.",
+      "article": "Informação disponível: Nick Minchin, um antigo cônsul-geral da Austrália em Nova Iorque, utiliza um discurso que assinala a mais recente divulgação de documentos do gabinete para manifestar as suas dúvidas sobre a \"suposta\" queda do voo 77 no Pentágono durante os ataques terroristas de 11 de setembro."
+    }
+  },
+  "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira": {
+    "en": {
+      "title": "\"It was my best São Silvestre,\" says Brazilian Núbia de Oliveira",
+      "summary": "Brazilian runner Núbia de Oliveira Silva, who placed third in the 101st edition of the International São Silvestre Road Race, greatly celebrated her achievement. This was the third time in the last three years that she has secured the third position in the race. “I really liked my race. It was my best São Silvestre so far,” said the athlete in a press conference after the competition in São Paulo. Related news: Kenyan Samwel Nyamai Mailu wins São Silvestre. São Silvestre: Núbia de Oliveira repeats 3rd place from recent years. Amateur runners fear heat, but celebrate São Silvestre. “I managed to improve my previous time by 10 seconds. It was 52 minutes and 32 seconds. And it was also a São Silvestre where I managed to hold on as much as possible alongside the African girls.\" She highlights that her performance this year was indeed better than in 2025. \"Last year, the girls started out much faster and this year was a bit calmer.” According to Nubia, not even the heat bothered her",
+      "article": "Available information: Brazilian runner Núbia de Oliveira Silva, who placed third in the 101st edition of the International São Silvestre Road Race, greatly celebrated her achievement. This was the third time in the last three years that she has secured the third position in the race. “I really liked my race. It was my best São Silvestre so far,” said the athlete in a press conference after the competition in São Paulo. Related news: Kenyan Samwel Nyamai Mailu wins São Silvestre. São Silvestre: Núbia de Oliveira repeats 3rd place from recent years. Amateur runners fear heat, but celebrate São Silvestre. “I managed to improve my previous time by 10 seconds. It was 52 minutes and 32 seconds. And it was also a São Silvestre where I managed to hold on as much as possible alongside the African girls.\" She highlights that her performance this year was indeed better than in 2025. \"Last year, the girls started out much faster and this year was a bit calmer.” According to Nubia, not even the heat bothered her"
+    }
+  },
+  "https://globalnews.ca/news/12210949/us-strikes-cuba-trump-congress/": {
+    "pt": {
+      "title": "Ataques dos EUA a Cuba foram 'limitados, medidos, planeados', diz Trump ao Congresso",
+      "summary": "Numa carta enviada na terça-feira e dirigida ao senador Chuck Grassley, republicano pelo Iowa, o presidente dos EUA, Donald Trump, notificou formalmente o Congresso sobre a sua ação militar em Cuba.",
+      "article": "Informação disponível: Numa carta enviada na terça-feira e dirigida ao senador Chuck Grassley, republicano pelo Iowa, o presidente dos EUA, Donald Trump, notificou formalmente o Congresso sobre a sua ação militar em Cuba."
+    }
+  },
+  "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html": {
+    "fr": {
+      "title": "Un rapport de la CIA contredit les motifs de Trump pour l'attaque contre Cuba",
+      "summary": "Un rapport de la CIA réfute apparemment l'argumentation du président américain Trump concernant l'attaque contre Cuba. Selon les médias américains, il n'y avait donc aucun danger immédiat lié à des drones cubains.[ plus ]",
+      "article": "**Un rapport de la CIA conteste les justifications de Donald Trump concernant une attaque contre Cuba**\n\nUn document élaboré par l'Agence centrale de renseignement (CIA) remet en cause les fondements présentés par le président des États-Unis, Donald Trump, pour justifier une action militaire contre Cuba. Selon des informations avancées par des médias nord-américains, les conclusions de l'agence de renseignement contredisent le narratif officiel utilisé par l'administration de la Maison Blanche.\n\nL'argumentation centrale de Donald Trump pour l'attaque reposait sur l'existence d'une menace imminente provenant de Cuba, spécifiquement liée à l'utilisation de véhicules aériens sans pilote, communément appelés drones. Cependant, le rapport de la CIA désormais révélé indique qu'il n'existait aucun danger immédiat qui pouvait être attribué à ces appareils cubains.\n\nCette divergence entre l'évaluation de l'agence de renseignement et la position publique du président nord-américain soulève des questions sur la véracité des motifs invoqués pour l'offensive. L'analyse de la CIA suggère que la menace décrite par le chef de l'État ne trouvait aucun écho dans les données recueillies par les services de renseignement.\n\nLa divulgation de ce rapport intervient à un moment où la transparence des décisions politiques et militaires de l'administration Trump fait l'objet d'un examen minutieux. La divergence entre la version officielle et les conclusions techniques de la CIA met en évidence la fragilité des arguments qui ont servi de base à l'intervention en territoire cubain.\n\nJusqu'à présent, l'administration nord-américaine n'a pas émis de réponse détaillée réconciliant les déclarations présidentielles avec le contenu du document de la CIA. La situation reste sous observation, dans la mesure où le rapport remet en cause la légitimité de la justification présentée pour l'attaque, suggérant que la menace des drones, telle qu'elle a été communiquée, ne correspondait pas à la réalité opérationnelle observée par les spécialistes du renseignement.\n\nCet épisode souligne l'importance de la vérification des faits dans des contextes de décisions de politique étrangère et de sécurité nationale, où la justification des actions militaires est un pilier essentiel de la crédibilité de tout gouvernement. L'analyse de la CIA, en démenti l'existence d'un danger immédiat, modifie significativement la perception publique des événements qui ont conduit à la décision d'attaquer Cuba."
+    }
+  },
+  "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez": {
+    "pt": {
+      "title": "Ciberataque: sites de processamento de cartas de condução e de impostos suspensos",
+      "summary": "Os serviços online do site impots.gouv, o portal da administração para os procedimentos fiscais em França, e o site de processamento de pedidos de carta de condução foram suspensos na quarta-feira à noite de forma preventiva na sequência de uma suspeita de ciberataque, anunciou na quinta-feira Laurent Nuñez.",
+      "article": "Informação disponível: O site de processamento de pedidos de carta de condução foi suspensos na quarta-feira à noite de forma preventiva na sequência de uma suspeita de ciberataque, anunciou na quinta-feira Laurent Nuñez."
+    }
+  },
+  "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss": {
+    "en": {
+      "title": "Teen dead and eight hurt after car crashes with bus",
+      "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
+      "article": "Informação disponível: Two bus passengers are taken to hospital with serious injuries after the Dudley crash, police say."
     }
   }
 }
